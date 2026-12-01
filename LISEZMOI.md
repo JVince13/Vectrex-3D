@@ -20,9 +20,14 @@ nouvelle.
 
 ## Les jeux
 
-| jeu | état | |
-|---|---|---|
-| **Fortress of Narzod 3D** (GCE, 1982) | 0.9.0, essayé sur console | [y jouer](fortress-of-narzod-3d/LISEZMOI.md) · [English](fortress-of-narzod-3d/README.md) |
+| jeu | version | téléchargement | instructions |
+|---|---|---|---|
+| **Fortress of Narzod 3D** (GCE, 1982) | 0.9.0 | [**Télécharger nz3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/narzod-v0.9.0) | [français](fortress-of-narzod-3d/LISEZMOI.md) · [English](fortress-of-narzod-3d/README.md) |
+
+Le fichier prêt à l'emploi (`nz3d.img`) n'est **pas** parmi les fichiers source
+de cette page : il est dans le zip joint à la **Release** de chaque jeu (lien
+ci-dessus, puis *Assets*). Il vous faut aussi votre propre copie de la
+cartouche du jeu.
 
 D'autres jeux suivront.
 
@@ -35,7 +40,7 @@ D'autres jeux suivront.
   ici, et il n'y en aura jamais.
 
 La page de chaque jeu explique son installation, ses commandes et ses réglages
-3D. Les téléchargements sont sur la page **Releases**.
+3D. Les téléchargements sont sur la [page Releases](https://github.com/JVince13/vectrex-3D/releases).
 
 ## Droits et avertissement
 
@@ -51,5 +56,22 @@ l'auteur décline toute responsabilité pour tout dommage à votre matériel ou 
 vos données. Voir l'*Avertissement* de chaque jeu et les articles 15 et 16 de
 la [licence GNU GPL](LICENSE).
 
-Par **Jerome V. (J.Vince)**. Les crédits sont sur la
-page de chaque jeu.
+## Crédits
+
+- **Jerome V. (J.Vince)** : l'idée, la direction artistique, tous les essais sur
+  la console, chaque décision.
+- **Malban** : le SDK bare-metal du PiTrex, la routine des textes, l'émulateur
+  dont la ROM système est utilisée, et de nombreux exemples.
+- **OmberTech** : le matériel du PiTrex.
+- **Valavan Manohararajah** : *vecx*, l'émulateur Vectrex au cœur de ces
+  programmes.
+- **Fred Taft** : le désassemblage de *Narrow Escape*, qui explique comment la
+  roue du 3D Imager est pilotée.
+- **GCE / Milton Bradley** : le Vectrex, le 3D Imager, *Narrow Escape* et les
+  jeux.
+- **Madtronix** : pour avoir fait revenir le 3D Imager.
+- Les auteurs des bibliothèques incluses dans le SDK de Malban, et le projet
+  xPack (compilateur ARM).
+- Toute la communauté Vectrex qui fait vivre cette machine.
+
+La page de chaque jeu donne ses propres crédits en détail.
