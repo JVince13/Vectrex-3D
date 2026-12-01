@@ -1,0 +1,52 @@
+# Vectrex 3D
+
+### A new way to play your classic Vectrex games
+
+*Lisez-moi en français : [LISEZMOI.md](LISEZMOI.md)*
+
+The Vectrex 3D Imager (1983) only ever had a handful of games. **Vectrex 3D**
+brings it to the classics: **your own copy of an original cartridge**, run
+**without changing a single byte**, is shown through the 3D Imager **in relief
+and in color**.
+
+## How it works
+
+The cartridge runs inside an emulated Vectrex on a **PiTrex** (a Raspberry Pi
+inside your Vectrex). Each line the game draws is caught, given a depth and a
+color, and drawn again on your real Vectrex, once for each eye and for each
+color of the 3D Imager's spinning wheel. The game itself is unchanged: same
+levels, same controls, same sound. Only the picture is new.
+
+## The games
+
+| game | status | |
+|---|---|---|
+| **Fortress of Narzod 3D** (GCE, 1982) | 0.9.0, tested on a console | [play it](fortress-of-narzod-3d/README.md) · [français](fortress-of-narzod-3d/LISEZMOI.md) |
+
+More games will follow.
+
+## What you need
+
+- a **Vectrex** with the **3D Imager** (GCE, with the *Narrow Escape* color
+  wheel);
+- a **PiTrex** with a **Raspberry Pi Zero 2 W** and Malban's SD card;
+- **your own image of each cartridge**: no game ROM is provided here, and none
+  ever will be.
+
+Each game's page explains its installation, its controls and its 3D settings.
+Downloads are on the **Releases** page.
+
+## Rights and disclaimer
+
+Free, non-commercial fan projects, **not affiliated** with GCE, Milton Bradley
+or any owner of rights in the Vectrex or its games. The games and the Vectrex
+system ROM belong to their owners: **never share them here.** Code under the
+**GNU GPL version 3 or later** ([LICENSE](LICENSE)).
+
+Everything here is provided **“as is”, without warranty of any kind**. The
+programs may still contain bugs; **you use them at your own risk**, and the
+author accepts no liability for any damage to your hardware or data. See each
+game's *Disclaimer* and sections 15–16 of the [GNU GPL](LICENSE).
+
+By **Jerome V. (J.Vince)**. Credits are on each
+game's page.
