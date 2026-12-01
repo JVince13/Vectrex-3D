@@ -27,8 +27,8 @@ More games will follow.
 
 ## What you need
 
-- a **Vectrex** with the **3D Imager** (GCE, with the *Narrow Escape* color
-  wheel);
+- a **Vectrex** with the **3D Imager** (GCE); its color wheel is the one of
+  *Narrow Escape*, the only wheel these programs drive;
 - a **PiTrex** with a **Raspberry Pi Zero 2 W** and Malban's SD card;
 - **your own image of each cartridge**: no game ROM is provided here, and none
   ever will be.

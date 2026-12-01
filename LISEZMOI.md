@@ -28,8 +28,8 @@ D'autres jeux suivront.
 
 ## Ce qu'il faut
 
-- un **Vectrex** avec le **3D Imager** (GCE, avec la roue de couleurs de
-  *Narrow Escape*) ;
+- un **Vectrex** avec le **3D Imager** (GCE) ; sa roue de couleurs est celle de
+  *Narrow Escape*, la seule que ces programmes pilotent ;
 - un **PiTrex** avec un **Raspberry Pi Zero 2 W** et la carte SD de Malban ;
 - **votre propre image de chaque cartouche** : aucune ROM de jeu n'est fournie
   ici, et il n'y en aura jamais.
