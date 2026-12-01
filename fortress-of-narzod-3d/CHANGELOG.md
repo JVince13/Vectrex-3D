@@ -20,6 +20,11 @@ l'empreinte MD5 de `nz3d.img` est donnée ci-dessous.
   “3D BY J.VINCE” / présentation, logo de Web Warp 3D, signature.
 - Final fight: the city behind the boss in green, which relieves the blue sector
   / combat final : la cité derrière le boss en vert, ce qui soulage le bleu.
+- Documentation: the colour adjustment is reached from the pause menu (button 2,
+  then button 3); the three-button shortcut is no longer documented, it never
+  responded on the console / la mire s'ouvre par le menu de pause (bouton 2,
+  puis bouton 3) ; le geste « trois boutons » n'est plus documenté, il n'a
+  jamais répondu sur la console.
 - Wheel speed predicted from the last 8 turns; faster emulation (bit-identical
   to the previous one) / vitesse de la roue prévue sur 8 tours ; émulation plus
   rapide (identique au bit près).

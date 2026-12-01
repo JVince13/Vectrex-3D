@@ -62,9 +62,8 @@ If a message stays on the screen instead:
   (*in 3D… and in color*), then the **PLAYER / GAME** page: press **button 4**
   to start. Any button skips the presentation.
 - **In the game:** the original controls (joystick, **button 4** to fire).
-- **Button 2 alone** (press and release): pause and settings menu.
-- **Buttons 1+2+3 held + joystick left/right:** quick adjustment of the colors
-  (see [the test pattern](#the-test-pattern)), saved when you let go.
+- **Button 2 alone** (press and release): pause and settings menu. The colour
+  adjustment (the test pattern) is also reached from there, with button 3.
 - **All four buttons together:** back to the PiTrex menu.
 - **Without the headset:** after 4 seconds the normal game starts, in 2D.
 

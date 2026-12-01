@@ -68,9 +68,8 @@ Si un message reste affiché à la place :
   **bouton 4** pour commencer. N'importe quel bouton passe la présentation.
 - **Dans le jeu :** les commandes de l'original (joystick, **bouton 4** pour
   tirer).
-- **Bouton 2 seul** (appuyer puis relâcher) : pause et menu des réglages.
-- **Boutons 1+2+3 tenus + joystick gauche/droite :** réglage rapide des couleurs
-  (voir [la mire](#la-mire)), enregistré en relâchant.
+- **Bouton 2 seul** (appuyer puis relâcher) : pause et menu des réglages. Le
+  réglage des couleurs (la mire) s'y trouve aussi, avec le bouton 3.
 - **Les quatre boutons ensemble :** retour au menu du PiTrex.
 - **Sans le casque :** au bout de 4 secondes, le jeu normal démarre, en 2D.
 
