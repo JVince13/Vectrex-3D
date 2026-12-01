@@ -1,0 +1,29 @@
+# Fortress of Narzod 3D — Changelog / Journal des versions
+
+Versioning: `MAJOR.MINOR.PATCH` ([semver](https://semver.org)). The number is in
+`VERSION`; each release is a git tag `narzod-vX.Y.Z` (the repository holds several
+games) and a zip named
+`NARZOD3D_PiTrex_vX.Y.Z.zip` whose `nz3d.img` checksum is listed below.
+Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro est dans `VERSION`, chaque
+version est un tag git `narzod-vX.Y.Z` (le dépôt contient plusieurs jeux) et un zip `NARZOD3D_PiTrex_vX.Y.Z.zip` dont
+l'empreinte MD5 de `nz3d.img` est donnée ci-dessous.
+
+## 0.9.0 — 2026-12-01 — first public version / première version publique
+
+`nz3d.img` MD5 `f426380a673158271dcd3b76abbd62fc` (PiTrex, tested on a console / essayée sur console).
+
+- Original cartridge run unmodified; 3D and colors added through the 3D Imager
+  wheel / cartouche d'origine non modifiée ; 3D et couleurs par la roue du 3D Imager.
+- Relief 0–10 and convergence −5…+5 in the pause menu, test pattern for the wheel
+  timing / relief 0–10 et convergence −5…+5 dans le menu de pause, mire de calage.
+- Presentation: “in 3D … and in color” (logo from Web Warp 3D), signature
+  “3D BY J.VINCE” / présentation, logo de Web Warp 3D, signature.
+- Final fight: the city behind the boss in green, which relieves the blue sector
+  / combat final : la cité derrière le boss en vert, ce qui soulage le bleu.
+- Wheel speed predicted from the last 8 turns; faster emulation (bit-identical
+  to the previous one) / vitesse de la roue prévue sur 8 tours ; émulation plus
+  rapide (identique au bit près).
+- Journal `nz3dlog.txt` only written if button 1 is pressed before the game
+  / journal écrit seulement si le bouton 1 est pressé avant la partie.
+- No wheel: plain 2D game; four buttons: back to the PiTrex menu
+  / sans roue : jeu 2D ; quatre boutons : retour au menu du PiTrex.
