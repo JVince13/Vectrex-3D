@@ -42,7 +42,16 @@ Le jeu lui-même ne change pas : mêmes niveaux, mêmes commandes, même son.
 
    Pour revenir en arrière, remettez l'ancien fichier. Rien d'autre n'est
    touché sur la carte.
-3. Démarrez le PiTrex et choisissez **GS BASIC** dans son menu.
+
+   Pourquoi renommer ? Le menu du PiTrex ne lance un programme que sous le nom
+   de fichier d'une de ses entrées existantes, et on ne peut pas en ajouter : le
+   jeu doit donc prendre le nom d'une entrée. **GS BASIC** n'est que le choix
+   par défaut : vous pouvez prendre n'importe quelle entrée dont vous n'avez pas
+   besoin (gardez une copie `.bak` du fichier d'origine). Le libellé du menu ne
+   change pas : il affichera toujours « GS BASIC » (ou le nom de l'entrée
+   remplacée).
+3. Démarrez le PiTrex et choisissez **GS BASIC** (ou l'entrée que vous avez
+   remplacée) dans son menu.
 
 Si un message reste affiché à la place :
 

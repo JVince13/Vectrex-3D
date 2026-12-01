@@ -38,7 +38,15 @@ The game itself is unchanged: same levels, same controls, same sound.
    - copy `nz3d.img` into `piZero2/` and rename it `gsbasic.img`.
 
    To undo, put the old file back. Nothing else on the card is touched.
-3. Start the PiTrex and choose **GS BASIC** in its menu.
+
+   Why a rename? The PiTrex menu only launches programs under the file names
+   of its existing entries, and it cannot be given a new one, so the game must
+   take the name of an entry. **GS BASIC** is only the default choice: you can
+   use any entry you do not need (keep a `.bak` copy of the original file).
+   The menu label does not change: it will still read "GS BASIC" (or the name
+   of the entry you replaced).
+3. Start the PiTrex and choose **GS BASIC** (or the entry you replaced) in its
+   menu.
 
 If a message stays on the screen instead:
 
