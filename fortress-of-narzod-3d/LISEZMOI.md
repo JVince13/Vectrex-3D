@@ -34,6 +34,10 @@ Le jeu lui-même ne change pas : mêmes niveaux, mêmes commandes, même son.
 
 ## Installation
 
+Téléchargez `NARZOD3D_PiTrex_v0.9.0.zip` sur la
+[page Releases](https://github.com/JVince13/vectrex-3D/releases) (il contient
+`nz3d.img`), puis :
+
 1. Copiez votre image de *Fortress of Narzod* dans le dossier **`vectrex`** de
    la carte SD. Le nom du fichier n'a pas d'importance (par exemple
    `narzod.bin`).
