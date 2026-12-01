@@ -232,9 +232,10 @@ Réglages et outils
     les combinaisons ci-dessous.
 
   Réglage de la phase (si les couleurs sont décalées : reflets d'une autre couleur sur les traits)
-    Tenez trois boutons (1, 2 et 3) et poussez le joystick à gauche ou à
-    droite. Chaque tour de roue décale d'un
-    demi-degré. Arrêtez quand les couleurs sont nettes. Enregistré dans nz3d.ini en relâchant.
+    Par le menu : bouton 2 seul, puis bouton 3 (la mire), et réglez comme
+    décrit dans le LISEZMOI. Le geste « trois boutons tenus + joystick » existe
+    encore dans le code (platform/pitrex/main.c) mais n'a jamais répondu sur la
+    console : il n'est plus documenté pour les joueurs.
     Un mauvais calage donne exactement ceci en jeu : le début de chaque
     couleur passe encore sous le filtre précédent (reflets bleus sur la
     forteresse verte, points verts dans les tirs rouges).
