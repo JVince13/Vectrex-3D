@@ -1,0 +1,21 @@
+# build output
+*.o
+*.elf
+*.img
+*.um2
+build*/
+# never publish these (not ours): the cartridge, the console ROM, listings of them
+*.bin
+*.rom
+*.vec
+*.lst
+*.sym
+vectrex/
+# written by the program on a card or by the simulators
+nz3d.ini
+nz3dlog.txt
+nz3drom.txt
+# host simulators
+**/host/sim
+**/host/wwsim
+**/host/vxmcheck
