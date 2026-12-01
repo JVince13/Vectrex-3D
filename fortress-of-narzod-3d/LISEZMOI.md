@@ -11,7 +11,7 @@
 *Fortress of Narzod* (GCE, 1982) est un jeu Vectrex plat, en noir et blanc. Ce
 programme fait tourner **votre propre copie de la cartouche, sans en modifier
 un seul octet**, dans un Vectrex émulé sur un PiTrex, et redessine tout ce
-qu'elle affiche à travers le casque **3D Imager** : **en relief**, avec une
+qu'elle affiche à travers le casque **3D Imager** (avec sa roue de couleurs de *Narrow Escape*) : **en relief**, avec une
 image différente pour chaque œil, et **en couleurs**, pas seulement le bleu,
 le vert et le rouge de la roue, mais aussi les couleurs obtenues en les
 mélangeant (bleu ciel, jaune, violet…).
@@ -20,9 +20,11 @@ Le jeu lui-même ne change pas : mêmes niveaux, mêmes commandes, même son.
 
 ## Ce qu'il faut
 
-- **Un Vectrex** avec le **3D Imager** (le casque GCE d'origine, avec la roue de
-  couleurs de *Narrow Escape*) sur la prise manette 2, et un joystick sur la
-  prise 1.
+- **Un Vectrex** avec le **3D Imager** (le casque GCE d'origine) sur la prise
+  manette 2, et un joystick sur la prise 1. Sa **roue de couleurs est celle de
+  *Narrow Escape***, le jeu pour lequel le 3D Imager a été conçu : des filtres
+  bleu, vert et rouge qui tournent devant l'écran. C'est la seule roue que ce
+  programme pilote.
 - **Un PiTrex** (OmberTech) avec un **Raspberry Pi Zero 2 W** et la carte SD de
   Malban (celle du menu du PiTrex, dossier `piZero2/`).
 - **Votre propre image de la cartouche *Fortress of Narzod*.** Elle n'est **pas
