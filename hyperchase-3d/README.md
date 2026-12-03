@@ -60,9 +60,8 @@ Download `HYPERCHASE3D_PiTrex_v0.9.0.zip` from the
 3. Start the PiTrex and choose **ZBLAST** (or the entry you replaced) in its
    menu.
 4. Wheel timing: while there is no `hc3d.ini`, the program takes the timing of
-   *Web Warp 3D* (`ww3d.ini`) or of *Fortress of Narzod 3D* (`nz3d.ini`) if
-   they are on the card: same headset, same wheel. Otherwise use the test
-   pattern below.
+   *Fortress of Narzod 3D* (`nz3d.ini`) if it is on the card: same headset,
+   same wheel. Otherwise use the test pattern below.
 
 If a message stays on the screen instead:
 

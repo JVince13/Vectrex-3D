@@ -63,9 +63,8 @@ Téléchargez `HYPERCHASE3D_PiTrex_v0.9.0.zip` sur la page
 3. Démarrez le PiTrex et choisissez **ZBLAST** (ou l'entrée remplacée) dans son
    menu.
 4. Calage de la roue : tant qu'il n'y a pas de `hc3d.ini`, le programme reprend
-   celui de *Web Warp 3D* (`ww3d.ini`) ou de *Fortress of Narzod 3D*
-   (`nz3d.ini`) s'ils sont sur la carte : même casque, même roue. Sinon,
-   utilisez la mire ci-dessous.
+   celui de *Fortress of Narzod 3D* (`nz3d.ini`) s'il est sur la carte :
+   même casque, même roue. Sinon, utilisez la mire ci-dessous.
 
 Si un message reste affiché à l'écran :
 
