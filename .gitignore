@@ -11,7 +11,10 @@ build*/
 *.lst
 *.sym
 vectrex/
-# written by the program on a card or by the simulators
+# written by the programs on a card or by the simulators
+hc3d.ini
+hc3dlog.txt
+hc3drom.txt
 nz3d.ini
 nz3dlog.txt
 nz3drom.txt

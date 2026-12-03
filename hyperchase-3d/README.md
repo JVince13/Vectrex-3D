@@ -1,0 +1,198 @@
+# Hyperchase 3D
+
+**Stereoscopic 3D and color for the Vectrex, from the original, unmodified cartridge.**
+
+*Lisez-moi en français : [LISEZMOI.md](LISEZMOI.md)*
+
+> Version 0.9 · free, non-commercial · GPL v3 · provided as is, without warranty (see [Disclaimer](#disclaimer))
+
+## What it is
+
+*Hyperchase* (GCE, 1982) is a flat, black-and-white Vectrex racing game. This
+program plays **your own copy of the cartridge, without changing a single
+byte**, inside an emulated Vectrex on a PiTrex, and redraws everything it shows
+through the **3D Imager** headset (with its *Narrow Escape* color wheel): **in relief**, with a different picture for
+each eye, and **in color**, including mixed colors (yellow, pink, orange, violet, brown…).
+
+The game itself is unchanged: same circuit, same controls, same sound. The
+only differences you will notice are the picture, one game picture per wheel
+turn (steadier than the original), and your car, which is enlarged as the
+relief brings it out of the screen.
+
+## What you need
+
+- **A Vectrex** with the **3D Imager** (the original GCE headset) on controller
+  port 2, and a joystick on port 1. Its spinning **color wheel is the one of
+  *Narrow Escape***: blue, green and red filters, turning in front of the
+  screen. It is the only wheel this program drives.
+- **A PiTrex** (OmberTech) with a **Raspberry Pi Zero 2 W** and Malban's SD card
+  (the one with the PiTrex menu, folder `piZero2/`).
+- **Your own image of the *Hyperchase* cartridge** (4096 bytes, CRC32
+  `4BB13472`, usually named `Hyperchase (1982).vec`; not the damaged copy marked
+  `[b1]`). It is **not provided**: you must own the game.
+- The Vectrex system ROM is read from Malban's emulator already on the SD card;
+  nothing else to add.
+
+## Installation
+
+Download `HYPERCHASE3D_PiTrex_v0.9.0.zip` from the
+[Releases page](https://github.com/JVince13/vectrex-3D/releases) (it contains
+`hc3d.img`), then:
+
+1. Copy your *Hyperchase* image into the **`vectrex`** folder of the SD card.
+   Any file name will do (for example `hyperchase.bin`, or `hyper.bin`): the
+   program recognises the game by its content.
+2. The PiTrex menu cannot get a new entry, so the game takes the place of
+   **ZBLAST**:
+   - rename `piZero2/zblast.img` to `zblast.img.bak`;
+   - copy `hc3d.img` into `piZero2/` and rename it `zblast.img`.
+
+   To undo, put the old file back. Nothing else on the card is touched. Your
+   other 3D games (for example *Fortress of Narzod 3D* in place of **GS
+   BASIC**) are not affected.
+
+   Why a rename? The PiTrex menu only launches programs under the file names
+   of its existing entries, and it cannot be given a new one, so the game must
+   take the name of an entry. **ZBLAST** is only the default choice: you can
+   use any entry you do not need (keep a `.bak` copy of the original file).
+   The menu label does not change: it will still read "ZBLAST" (or the name
+   of the entry you replaced).
+3. Start the PiTrex and choose **ZBLAST** (or the entry you replaced) in its
+   menu.
+4. Wheel timing: while there is no `hc3d.ini`, the program takes the timing of
+   *Web Warp 3D* (`ww3d.ini`) or of *Fortress of Narzod 3D* (`nz3d.ini`) if
+   they are on the card: same headset, same wheel. Otherwise use the test
+   pattern below.
+
+If a message stays on the screen instead:
+
+| message | meaning |
+|---|---|
+| `HYPERCHASE ROM MISSING` | no *Hyperchase* image found in `vectrex/` |
+| `UNKNOWN ROM VERSION` | it is the game, but a version the program does not know |
+| `SYSTEM ROM MISSING` | Malban's emulator is missing from `piZero2/` (or put the system ROM in `vectrex/bios.bin`) |
+| `UNKNOWN SYSTEM ROM` | a system ROM was found, but not the expected one |
+
+The last line, `SEE HC3DROM.TXT`, points to the file `hc3drom.txt` written
+on the SD card: it lists the files that were read and why they were rejected.
+
+## Playing
+
+- The wheel spins up, the cartridge's title page and its music appear, then the
+  presentation (*in 3D… and in color*), then the game's own selection page.
+  Any button skips the presentation.
+- **In the game:** the original controls: **button 1** gear up, **button 2**
+  gear down, **button 3** brake, **button 4** accelerate.
+- **Buttons 1 and 2 together** (press both, then release): pause and settings
+  menu. A button 1 or 2 pressed alone still goes to the game (it is held back
+  for a tenth of a second, to see whether the other one follows).
+- **All four buttons together:** back to the PiTrex menu.
+- **Without the headset:** after 4 seconds the normal game starts, in 2D.
+
+### Colors
+
+Road and horizon green; your car red; the other cars blue; fir trees green;
+grass green with some tufts in yellow, pink or orange; poles in series
+(purple, pink, purple, bright orange); barriers alternately red and white;
+street lamps blue with a yellow lamp, then white; round trees in rows (green,
+yellow, orange, with some autumn trees); tunnel and rocks brown.
+
+### The settings menu
+
+```
+              -  3D 8  +
+                CONV 0
+```
+
+| control | setting |
+|---|---|
+| joystick **left / right** | **relief**, 0 to 10 |
+| joystick **up / down** | **convergence**, −5 to +5 |
+| **button 3** | the **test pattern** (color timing) |
+| **button 4** | keep and save the settings, resume |
+| **button 1** | cancel the changes, resume |
+
+The paused picture shows each change immediately. Settings are saved in
+`hc3d.ini` on the SD card.
+
+## The 3D settings
+
+### Relief (0 to 10)
+
+The strength of the 3D effect. **0** = no relief (colors only), **8** = the
+setting the game was tuned for, **10** = the strongest. The bottom of the road
+and your car come out of the screen, the horizon goes deep into it. Lower it if
+your eyes tire or if you see double images.
+
+### Convergence (−5 to +5)
+
+Moves the **whole scene closer or further**, without changing the relief
+itself. **0**: as designed. **Positive** (joystick up): the scene goes
+**behind** the screen, usually the most comfortable. **Negative** (joystick
+down): the scene comes **towards you**, more spectacular but more tiring. The
+bar and the texts stay on the glass. **If your eyes tire, try +2 or +3.**
+
+### The test pattern
+
+The colors must be drawn exactly while the right filter passes in front of the
+screen. If not, lines get **colored fringes**, and the **"3D" logo of the
+presentation shows stray red lines**. The test pattern lets you fix it by eye:
+open the menu (**buttons 1 + 2**), then **button 3**; button 3 again to leave.
+
+Each eye sees **three bars: blue, green, red**.
+
+1. **Close your left eye.** The right eye reads `R x.x (CLOSE L)`. Move the
+   joystick **up / down** until each bar is a **single pure color**, with no
+   fringe of another color on its edges and no bar missing.
+2. **Close your right eye.** The left eye reads `L x.x (CLOSE R)`. Same thing
+   with the joystick **left / right**. **Take your time with the left eye**:
+   its setting is the one that clears the stray lines on the logo.
+3. Stay **in the middle** of the range where the three bars are pure. **Button
+   4** saves, **button 1** cancels.
+
+It is usually done once. Do it again if the colors bleed.
+
+## Credits
+
+- **Jerome V. (J.Vince)**: idea, art direction (colors, relief, presentation),
+  code, all the tests on the console, every decision.
+- **Malban**: the PiTrex bare-metal SDK, the text routine, the emulator whose
+  system ROM is used, and many examples.
+- **OmberTech**: the PiTrex hardware.
+- **Valavan Manohararajah**: *vecx*, the Vectrex emulator at the heart of this
+  program.
+- **Fred Taft**: the disassembly of *Narrow Escape*, which explains how the
+  3D Imager's wheel is driven.
+- **Peer Johannsen**: his analysis of *Hyperchase* (load per picture,
+  vanishing point).
+- **GCE / Milton Bradley**: the Vectrex, the 3D Imager, *Narrow Escape* and
+  *Hyperchase*.
+- **Madtronix**: for bringing the 3D Imager back.
+- The authors of the libraries included in Malban's SDK, and the xPack project
+  (ARM compiler).
+- The same author's earlier PiTrex 3D projects (*Web Warp 3D*, *Fortress of
+  Narzod 3D*, *Star Ship 3D*), from which the logo animation, the settings menu
+  and the signature come.
+- Everyone in the Vectrex community who keeps this machine alive.
+
+## Rights
+
+A free, non-commercial fan project, **not affiliated** with GCE, Milton Bradley
+or any owner of rights in the Vectrex or its games. It contains **neither the
+game's ROM nor the console's**. *Hyperchase* and the Vectrex system ROM belong
+to their owners: **never share them here.**
+
+Code: Copyright © 2026 Jerome V. (J.Vince), **GNU GPL version 3 or later**
+([LICENSE](../LICENSE)). The emulator core comes from *vecx* (GPL v3). To build
+the program yourself: [docs/BUILDING.md](docs/BUILDING.md).
+
+## Disclaimer
+
+This program is provided **“as is”, without warranty of any kind**, express or
+implied, including but not limited to the warranties of merchantability,
+fitness for a particular purpose and non-infringement. It may still contain
+bugs. **You use it at your own risk.** In no event shall the author or the
+contributors be liable for any claim, damage or other liability, including any
+damage to your console, your 3D Imager, your PiTrex, your SD card or its data,
+arising from the use of this program or the inability to use it. See sections
+15 and 16 of the [GNU GPL](../LICENSE).

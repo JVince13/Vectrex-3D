@@ -23,6 +23,7 @@ nouvelle.
 | jeu | version | téléchargement | instructions |
 |---|---|---|---|
 | **Fortress of Narzod 3D** (GCE, 1982) | 0.9.1 | [**Télécharger nz3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/narzod-v0.9.1) | [français](fortress-of-narzod-3d/LISEZMOI.md) · [English](fortress-of-narzod-3d/README.md) |
+| **Hyperchase 3D** (GCE, 1982) | 0.9 | [**Télécharger hc3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/hyperchase-v0.9.0) | [français](hyperchase-3d/LISEZMOI.md) · [English](hyperchase-3d/README.md) |
 
 Le fichier prêt à l'emploi (`nz3d.img`) n'est **pas** parmi les fichiers source
 de cette page : il est dans le zip joint à la **Release** de chaque jeu (lien
