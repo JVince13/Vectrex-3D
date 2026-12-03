@@ -175,9 +175,9 @@ On ne le fait en général qu'une fois. Refaites-le si les couleurs bavent.
 - **Madtronix** : pour avoir fait revivre le 3D Imager.
 - Les auteurs des bibliothèques du SDK de Malban, et le projet xPack
   (compilateur ARM).
-- Les précédents projets 3D du même auteur pour le PiTrex (*Web Warp 3D*,
-  *Fortress of Narzod 3D*, *Star Ship 3D*), d'où viennent l'animation du logo,
-  le menu de réglage et la signature.
+- Les précédents projets 3D du même auteur pour le PiTrex (*Fortress of
+  Narzod 3D*, *Star Ship 3D*), d'où viennent l'animation du logo, le menu de
+  réglage et la signature.
 - Toute la communauté Vectrex qui fait vivre cette machine.
 
 ## Droits
