@@ -4,7 +4,7 @@
 
 *Read this in English: [README.md](README.md)*
 
-> Version 0.9.0 · gratuit, non commercial · GPL v3 · fourni en l'état, sans garantie (voir [Avertissement](#avertissement))
+> Version 0.9.1 · gratuit, non commercial · GPL v3 · fourni en l'état, sans garantie (voir [Avertissement](#avertissement))
 
 ## Ce que c'est
 
@@ -34,7 +34,7 @@ Le jeu lui-même ne change pas : mêmes niveaux, mêmes commandes, même son.
 
 ## Installation
 
-Téléchargez `NARZOD3D_PiTrex_v0.9.0.zip` sur la
+Téléchargez `NARZOD3D_PiTrex_v0.9.1.zip` sur la
 [page Releases](https://github.com/JVince13/vectrex-3D/releases) (il contient
 `nz3d.img`), puis :
 
@@ -63,9 +63,14 @@ Si un message reste affiché à la place :
 
 | message | signification |
 |---|---|
-| `PAS DE ROM NARZOD` | aucune image de *Fortress of Narzod* dans `vectrex/` |
-| `VERSION DE ROM INCONNUE` | c'est bien le jeu, mais une version que le programme ne connaît pas |
-| `PAS DE ROM SYSTEME` | l'émulateur de Malban manque dans `piZero2/` (ou mettez la ROM système dans `vectrex/bios.bin`) |
+| `NO NARZOD ROM` | aucune image de *Fortress of Narzod* dans `vectrex/` |
+| `UNKNOWN ROM VERSION` | c'est bien le jeu, mais une version que le programme ne connaît pas |
+| `NO SYSTEM ROM` | l'émulateur de Malban manque dans `piZero2/` (ou mettez la ROM système dans `vectrex/bios.bin`) |
+| `UNKNOWN SYSTEM ROM` | une ROM système a été trouvée, mais pas celle attendue |
+
+La dernière ligne, `SEE NZ3DROM.TXT`, renvoie au fichier `nz3drom.txt` écrit
+sur la carte SD : il liste les fichiers lus et la raison d'un refus (en
+anglais).
 
 ## Jouer
 
