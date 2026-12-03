@@ -8,6 +8,19 @@ Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro est dans `VERSION`, chaque
 version est un tag git `narzod-vX.Y.Z` (le dépôt contient plusieurs jeux) et un zip `NARZOD3D_PiTrex_vX.Y.Z.zip` dont
 l'empreinte MD5 de `nz3d.img` est donnée ci-dessous.
 
+## 0.9.1 — 2026-12-03
+
+`nz3d.img` MD5 `464a5b82e0abcf71b305f653b1ba0c26` (PiTrex).
+
+- On-screen messages and the `nz3drom.txt` diagnostic file are now in English
+  (`NO NARZOD ROM`, `UNKNOWN ROM VERSION`, `NO SYSTEM ROM`,
+  `UNKNOWN SYSTEM ROM`, `SEE NZ3DROM.TXT`) / messages à l'écran et fichier de
+  diagnostic `nz3drom.txt` en anglais.
+- The French development notes were removed from the repository / les notes
+  de développement en français ont été retirées du dépôt.
+- Nothing else changed: same game, same 3D, same settings / rien d'autre ne
+  change : même jeu, même 3D, mêmes réglages.
+
 ## 0.9.0 — 2026-12-01 — first public version / première version publique
 
 `nz3d.img` MD5 `f426380a673158271dcd3b76abbd62fc` (PiTrex, tested on a console / essayée sur console).

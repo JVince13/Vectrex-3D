@@ -701,7 +701,7 @@ static void message(const char *a, const char *b)
         v_setBrightness(80);
         v_printStringRaster(-60, 40, (char *)a, 40, -5, 0);
         v_printStringRaster(-110, -10, (char *)b, 40, -5, 0);
-        v_printStringRaster(-110, -60, "VOIR NZ3DROM.TXT", 40, -5, 0);
+        v_printStringRaster(-110, -60, "SEE NZ3DROM.TXT", 40, -5, 0);
         if ((v_directReadButtons() & 0x0f) == 0x0f) returnToPiTrex();
     }
 }
@@ -1097,7 +1097,7 @@ static void note_file(const char *path, int n)
         for (; k < 20 && rom[0x11 + k] >= 0x20 && rom[0x11 + k] < 0x7F; k++) title[k] = (char)rom[0x11 + k];
         title[k] = 0;
     }
-    dprint("  %s : %d octets, titre \"%s\"\r\n", path, n, title);
+    dprint("  %s: %d bytes, title \"%s\"\r\n", path, n, title);
 }
 
 static turn_t TT[2];      /* drawn this turn / being composed for the next */
@@ -1145,25 +1145,25 @@ int main(int argc, char **argv)
        the top of the screen was seen as a red and a blue copy side by side) */
     MAX_CONSECUTIVE_DRAWS = 16;
     int ok = 0;
-    dprint("FORTRESS OF NARZOD 3D - fichiers lus\r\n");
+    dprint("FORTRESS OF NARZOD 3D - files read\r\n");
     for (int i = 0; ROMS[i] && !ok; i++) {
         int n = hal_load(ROMS[i], rom, sizeof rom);
         if (n >= 0) note_file(ROMS[i], n);
         if (n >= 4096 && !memcmp(rom + 0x11, "FORTRESS", 8)) { rom_len = (unsigned)n; ok = 1; }
     }
-    if (!ok) { dprint("recherche dans vectrex/ :\r\n"); ok = scan_dir("vectrex", 1); }
-    if (!ok) { dprint("aucune ROM de Fortress of Narzod trouvee\r\n"); diag_save(); message("NARZOD 3D", "PAS DE ROM NARZOD"); }
-    if (!find_bios() && !rom_from_emulator(bios)) { dprint("ROM systeme introuvable\r\n"); diag_save(); message("NARZOD 3D", "PAS DE ROM SYSTEME"); }
+    if (!ok) { dprint("searching vectrex/:\r\n"); ok = scan_dir("vectrex", 1); }
+    if (!ok) { dprint("no Fortress of Narzod ROM found\r\n"); diag_save(); message("NARZOD 3D", "NO NARZOD ROM"); }
+    if (!find_bios() && !rom_from_emulator(bios)) { dprint("system ROM not found\r\n"); diag_save(); message("NARZOD 3D", "NO SYSTEM ROM"); }
     int r = nz3d_init(rom, rom_len, bios, psg_out);
     {
         extern int nz3d_sig_found[16]; extern unsigned nz3d_rom_crc;
-        dprint("ROM retenue : %u octets, CRC des 8135 premiers %08X\r\n", rom_len, nz3d_rom_crc);
-        if (r == 0) { dprint("routines trouvees (1 = bon) :"); for (int k = 0; k < 12; k++) dprint(" %d", nz3d_sig_found[k]); dprint("\r\n"); }
-        dprint(r == 1 ? "ROM acceptee\r\n" : "ROM refusee\r\n");
+        dprint("ROM used: %u bytes, CRC of the first 8135 bytes %08X\r\n", rom_len, nz3d_rom_crc);
+        if (r == 0) { dprint("routines found (1 = ok):"); for (int k = 0; k < 12; k++) dprint(" %d", nz3d_sig_found[k]); dprint("\r\n"); }
+        dprint(r == 1 ? "ROM accepted\r\n" : "ROM rejected\r\n");
     }
     diag_save();
-    if (r == 0) message("NARZOD 3D", "VERSION DE ROM INCONNUE");
-    if (r == 2) message("NARZOD 3D", "ROM SYSTEME INCONNUE");
+    if (r == 0) message("NARZOD 3D", "UNKNOWN ROM VERSION");
+    if (r == 2) message("NARZOD 3D", "UNKNOWN SYSTEM ROM");
     calib_load();
     mute();                                  /* nothing left sounding from the PiTrex menu */
 

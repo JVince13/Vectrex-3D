@@ -25,7 +25,6 @@ L'empreinte de chaque `nz3d.img` publié est dans le CHANGELOG.
 | `core/` | the emulator (from *vecx*), the capture of the game's vectors, colors and depth, the presentation / l'émulateur, la capture, couleurs et relief, la présentation |
 | `platform/pitrex/` | the wheel driver, the menu, the test pattern, the SD card / le pilote de la roue, le menu, la mire, la carte SD |
 | `host/` | PC simulators used for the measurements (see [host/README.md](../host/README.md)) / simulateurs PC |
-| `docs/notes-techniques.fr.txt` | detailed development log (French) / journal de développement détaillé |
 | `docs/alt-logos/` | the two other “3D” logo animations, to put in place of `core/intro.c` / les deux autres logos 3D |
 
 Never add a ROM (game or console) to the repository. / N'ajoutez jamais de ROM au dépôt.
