@@ -169,9 +169,9 @@ It is usually done once. Do it again if the colors bleed.
 - **Madtronix**: for bringing the 3D Imager back.
 - The authors of the libraries included in Malban's SDK, and the xPack project
   (ARM compiler).
-- The same author's earlier PiTrex 3D projects (*Web Warp 3D*, *Fortress of
-  Narzod 3D*, *Star Ship 3D*), from which the logo animation, the settings menu
-  and the signature come.
+- The same author's earlier PiTrex 3D projects (*Fortress of Narzod 3D*,
+  *Star Ship 3D*), from which the logo animation, the settings menu and the
+  signature come.
 - Everyone in the Vectrex community who keeps this machine alive.
 
 ## Rights
