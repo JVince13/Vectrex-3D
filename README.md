@@ -22,6 +22,7 @@ levels, same controls, same sound. Only the picture is new.
 | game | version | download | instructions |
 |---|---|---|---|
 | **Fortress of Narzod 3D** (GCE, 1982) | 0.9.1 | [**Download nz3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/narzod-v0.9.1) | [English](fortress-of-narzod-3d/README.md) · [français](fortress-of-narzod-3d/LISEZMOI.md) |
+| **Hyperchase 3D** (GCE, 1982) | 0.9 | [**Download hc3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/hyperchase-v0.9.0) | [English](hyperchase-3d/README.md) · [français](hyperchase-3d/LISEZMOI.md) |
 
 The ready-to-use file (`nz3d.img`) is **not** among the source files of this
 page: it is in the zip attached to each game's **Release** (link above, then
