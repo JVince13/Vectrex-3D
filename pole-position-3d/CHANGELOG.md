@@ -1,0 +1,48 @@
+# Pole Position 3D — Changelog / Journal des versions
+
+Versioning: `MAJOR.MINOR.PATCH` ([semver](https://semver.org)). The number is in
+`VERSION`; each release is a git tag `pole-position-vX.Y.Z` (the repository
+holds several games) and a zip named `POLEPOSITION3D_PiTrex_vX.Y.Z.zip` whose
+`pp3d.img` checksum is listed below. The game calls this first public version
+“0.9”.
+Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro est dans `VERSION`, chaque
+version est un tag git `pole-position-vX.Y.Z` et un zip
+`POLEPOSITION3D_PiTrex_vX.Y.Z.zip` dont l'empreinte MD5 de `pp3d.img` est
+donnée ci-dessous. Le jeu appelle cette première version publique « 0.9 ».
+
+## 0.9.0 — 2026-12-04 — first public version / première version publique
+
+`pp3d.img` MD5 `dc45f333a5e7c6ba25e5f078b6be7dc3` (PiTrex, tested on a console / essayée sur console).
+
+- Original cartridge run unmodified, at its own speed; 3D and colors added
+  through the 3D Imager wheel (Narrow Escape) / cartouche d'origine non
+  modifiée, à sa vitesse ; 3D et couleurs par la roue du 3D Imager (Narrow
+  Escape).
+- Road blue, horizon and hills green, your car red, start flags red and
+  yellow, billboards green, oil slicks orange / route bleue, horizon et
+  collines verts, votre voiture rouge, drapeaux rouges et jaunes, panneaux
+  verts, taches d'huile orange.
+- Other cars in seven colors, each drawn at random among those the wheel has
+  room for at that moment / autres voitures en sept couleurs, tirées au hasard
+  parmi celles que la roue peut encore tracer.
+- DISPLAY page before each game: COLOR+ (snowy mountain, orange flanks, white
+  snow, sky blue messages; default) or 3D IMAGER BOX (all-green mountain, as
+  on the box) / page DISPLAY avant chaque partie : COLOR+ (par défaut) ou
+  3D IMAGER BOX.
+- Panel in vector digits; messages at full brightness; the scrolling message
+  follows its steady speed / tableau de bord en chiffres vectoriels ; messages
+  à pleine intensité ; le texte qui défile suit sa vitesse régulière.
+- Settings menu opened with buttons 1 + 2 (even while accelerating): relief
+  0–10, convergence −5…+5, test pattern for the wheel timing, log / menu de
+  réglage ouvert par les boutons 1 + 2 (même en accélérant) : relief 0–10,
+  convergence −5…+5, mire de calage, journal.
+- Presentation: “in 3D … and in color” (from Hyperchase 3D 0.9), signature
+  “3D BY J.VINCE” / présentation reprise d'Hyperchase 3D 0.9, signature.
+- Engine sound kept after leaving the menu / bruit du moteur conservé après le
+  menu.
+- On-screen messages and the `pp3drom.txt` diagnostic file in English
+  (`NO POLE POSITION ROM`, `UNKNOWN ROM VERSION`, `NO SYSTEM ROM`,
+  `UNKNOWN SYSTEM ROM`, `SEE PP3DROM.TXT`) / messages à l'écran et fichier de
+  diagnostic en anglais.
+- No wheel: plain 2D game; four buttons: back to the PiTrex menu / sans roue :
+  jeu 2D ; quatre boutons : retour au menu du PiTrex.

@@ -18,6 +18,9 @@ hc3drom.txt
 nz3d.ini
 nz3dlog.txt
 nz3drom.txt
+pp3d.ini
+pp3dlog.txt
+pp3drom.txt
 # host simulators
 **/host/sim
 **/host/wwsim
