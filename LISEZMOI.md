@@ -24,9 +24,10 @@ nouvelle.
 |---|---|---|---|
 | **Fortress of Narzod 3D** (GCE, 1982) | 0.9.1 | [**Télécharger nz3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/narzod-v0.9.1) | [français](fortress-of-narzod-3d/LISEZMOI.md) · [English](fortress-of-narzod-3d/README.md) |
 | **Hyperchase 3D** (GCE, 1982) | 0.9 | [**Télécharger hc3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/hyperchase-v0.9.0) | [français](hyperchase-3d/LISEZMOI.md) · [English](hyperchase-3d/README.md) |
+| **Pole Position 3D** (GCE, 1983) | 0.9 | [**Télécharger pp3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/pole-position-v0.9.0) | [français](pole-position-3d/LISEZMOI.md) · [English](pole-position-3d/README.md) |
 
-Le fichier prêt à l'emploi (`nz3d.img`) n'est **pas** parmi les fichiers source
-de cette page : il est dans le zip joint à la **Release** de chaque jeu (lien
+Les fichiers prêts à l'emploi (`nz3d.img`, `hc3d.img`, `pp3d.img`) ne sont **pas** parmi les fichiers source
+de cette page : ils sont dans le zip joint à la **Release** de chaque jeu (lien
 ci-dessus, puis *Assets*). Il vous faut aussi votre propre copie de la
 cartouche du jeu.
 
@@ -46,7 +47,7 @@ La page de chaque jeu explique son installation, ses commandes et ses réglages
 ## Droits et avertissement
 
 Projets de fan gratuits et non commerciaux, **sans lien** avec GCE, Milton
-Bradley ni aucun détenteur de droits sur le Vectrex ou ses jeux. Les jeux et la
+Bradley, Namco ni aucun détenteur de droits sur le Vectrex ou ses jeux. Les jeux et la
 ROM système du Vectrex appartiennent à leurs ayants droit : **ne les partagez
 jamais ici.** Code sous licence **GNU GPL version 3 ou ultérieure**
 ([LICENSE](LICENSE)).
