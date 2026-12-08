@@ -22,9 +22,9 @@ nouvelle.
 
 | jeu | version | téléchargement | instructions |
 |---|---|---|---|
-| **Fortress of Narzod 3D** (GCE, 1982) | 0.9.1 | [**Télécharger nz3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/narzod-v0.9.1) | [français](fortress-of-narzod-3d/LISEZMOI.md) · [English](fortress-of-narzod-3d/README.md) |
-| **Hyperchase 3D** (GCE, 1982) | 0.9 | [**Télécharger hc3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/hyperchase-v0.9.0) | [français](hyperchase-3d/LISEZMOI.md) · [English](hyperchase-3d/README.md) |
-| **Pole Position 3D** (GCE, 1983) | 0.9 | [**Télécharger pp3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/pole-position-v0.9.0) | [français](pole-position-3d/LISEZMOI.md) · [English](pole-position-3d/README.md) |
+| **Fortress of Narzod 3D** (GCE, 1982) | 0.9.2 | [**Télécharger nz3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/narzod-v0.9.2) | [français](fortress-of-narzod-3d/LISEZMOI.md) · [English](fortress-of-narzod-3d/README.md) |
+| **Hyperchase 3D** (GCE, 1982) | 0.9.1 | [**Télécharger hc3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/hyperchase-v0.9.1) | [français](hyperchase-3d/LISEZMOI.md) · [English](hyperchase-3d/README.md) |
+| **Pole Position 3D** (GCE, 1983) | 0.9.1 | [**Télécharger pp3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/pole-position-v0.9.1) | [français](pole-position-3d/LISEZMOI.md) · [English](pole-position-3d/README.md) |
 | **Star Trek 3D/Star Ship 3D** (GCE, 1982) | 0.9 | [**Télécharger ss3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/star-ship-v0.9.0) | [français](star-ship-3d/LISEZMOI.md) · [English](star-ship-3d/README.md) |
 
 Les fichiers prêts à l'emploi (`nz3d.img`, `hc3d.img`, `pp3d.img`, `ss3d.img`) ne sont **pas** parmi les fichiers source
@@ -43,7 +43,9 @@ D'autres jeux suivront.
   ici, et il n'y en aura jamais.
 
 La page de chaque jeu explique son installation, ses commandes et ses réglages
-3D. Les téléchargements sont sur la [page Releases](https://github.com/JVince13/vectrex-3D/releases).
+3D. Sur le PiTrex, chaque jeu prend la place de **GS BASIC** par exemple, ou de
+tout autre programme du même groupe du menu qui n'est pas un jeu, comme
+**VTERM** : aucun jeu d'un autre auteur n'est remplacé. Les téléchargements sont sur la [page Releases](https://github.com/JVince13/vectrex-3D/releases).
 
 ## Droits et avertissement
 

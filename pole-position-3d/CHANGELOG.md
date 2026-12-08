@@ -10,6 +10,20 @@ version est un tag git `pole-position-vX.Y.Z` et un zip
 `POLEPOSITION3D_PiTrex_vX.Y.Z.zip` dont l'empreinte MD5 de `pp3d.img` est
 donnée ci-dessous. Le jeu appelle cette première version publique « 0.9 ».
 
+## 0.9.1 — 2026-12-06
+
+`pp3d.img` MD5 `7a60d9dfbfd3dd6d5f522eae50b16371` (PiTrex; the button fix is Star Ship 3D's code, checked there in simulation / la correction des boutons est le code de Star Ship 3D, vérifié en simulation).
+
+- Buttons 1 + 2 pressed again while the settings menu is open do nothing (they closed it and wrote the log at the same time, and the game restarted) /
+  les boutons 1 + 2 pressés de nouveau dans le menu des réglages n'ont plus
+  aucun effet (ils le fermaient en écrivant le journal, et le jeu redémarrait).
+- Installation: the game now takes the place of **GS BASIC** (`gsbasic.img`),
+  for example, or of another program of the same group of the menu that is
+  not a game (such as VTERM), so that no one else's game is replaced /
+  installation : le jeu prend désormais la place de **GS BASIC** par exemple,
+  ou d'un autre programme du même groupe du menu qui n'est pas un jeu (comme
+  VTERM), pour ne remplacer le jeu de personne.
+
 ## 0.9.0 — 2026-12-04 — first public version / première version publique
 
 `pp3d.img` MD5 `dc45f333a5e7c6ba25e5f078b6be7dc3` (PiTrex, tested on a console / essayée sur console).

@@ -774,6 +774,7 @@ static int want_save = 0;                 /* settings to write (done between two
 #define BTNLOGN 96
 static struct { uint32_t t; uint8_t b; } btnlog[BTNLOGN]; static int btnlog_n = 0;
 
+static int menu_both = 0;      /* buttons 1 and 2 together in the menu: ignored until both are let go */
 static void read_input(input_t *in, int *calibrating, int *quit_hold)
 {
     motor(0);
@@ -846,6 +847,11 @@ static void read_input(input_t *in, int *calibrating, int *quit_hold)
         }
         /* button 4: keep the new settings (saved); button 1: give them up,
            back to those of when the menu was opened (nothing written) */
+        /* buttons 1 and 2 pressed together in the menu: nothing at all,
+           until both are let go (1 used to close the menu and give up the
+           settings) */
+        if ((now & 0x03) == 0x03) menu_both = 1;
+        if (menu_both) { if (!(now & 0x03)) menu_both = 0; released &= (uint8_t)~0x03; }
         if ((released & 0x08) && !now) { menu_page = 0; test_mode = 0; want_save = 1; }
         else if ((released & 0x01) && !now) {
             menu_page = 0; test_mode = 0;
