@@ -83,8 +83,10 @@ première version publique « 0.9 ».
   la présentation étant retenu jusqu'au relâchement, la page se fermait
   toujours d'elle-même et le jeu semblait bloqué après NEXT SECTOR. Le
   bouton 4 lui est désormais présenté à ce moment.
-- Installation: the game takes the place of **GS BASIC** (`gsbasic.img`), a
-  menu entry that is not a game / installation : le jeu prend la place de
-  **GS BASIC**, une entrée du menu qui n'est pas un jeu.
+- Installation: the game takes the place of **GS BASIC** (`gsbasic.img`), for
+  example, or of another program of the same group of the menu that is not a
+  game (such as VTERM) / installation : le jeu prend la place de **GS BASIC**
+  par exemple, ou d'un autre programme du même groupe du menu qui n'est pas un
+  jeu (comme VTERM).
 - No wheel: plain 2D game; four buttons: back to the PiTrex menu / sans roue :
   jeu 2D ; quatre boutons : retour au menu du PiTrex.

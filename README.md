@@ -21,9 +21,9 @@ levels, same controls, same sound. Only the picture is new.
 
 | game | version | download | instructions |
 |---|---|---|---|
-| **Fortress of Narzod 3D** (GCE, 1982) | 0.9.1 | [**Download nz3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/narzod-v0.9.1) | [English](fortress-of-narzod-3d/README.md) · [français](fortress-of-narzod-3d/LISEZMOI.md) |
-| **Hyperchase 3D** (GCE, 1982) | 0.9 | [**Download hc3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/hyperchase-v0.9.0) | [English](hyperchase-3d/README.md) · [français](hyperchase-3d/LISEZMOI.md) |
-| **Pole Position 3D** (GCE, 1983) | 0.9 | [**Download pp3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/pole-position-v0.9.0) | [English](pole-position-3d/README.md) · [français](pole-position-3d/LISEZMOI.md) |
+| **Fortress of Narzod 3D** (GCE, 1982) | 0.9.2 | [**Download nz3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/narzod-v0.9.2) | [English](fortress-of-narzod-3d/README.md) · [français](fortress-of-narzod-3d/LISEZMOI.md) |
+| **Hyperchase 3D** (GCE, 1982) | 0.9.1 | [**Download hc3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/hyperchase-v0.9.1) | [English](hyperchase-3d/README.md) · [français](hyperchase-3d/LISEZMOI.md) |
+| **Pole Position 3D** (GCE, 1983) | 0.9.1 | [**Download pp3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/pole-position-v0.9.1) | [English](pole-position-3d/README.md) · [français](pole-position-3d/LISEZMOI.md) |
 | **Star Trek 3D/Star Ship 3D** (GCE, 1982) | 0.9 | [**Download ss3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/star-ship-v0.9.0) | [English](star-ship-3d/README.md) · [français](star-ship-3d/LISEZMOI.md) |
 
 The ready-to-use files (`nz3d.img`, `hc3d.img`, `pp3d.img`, `ss3d.img`) are **not** among the source files of this
@@ -41,6 +41,9 @@ More games will follow.
   ever will be.
 
 Each game's page explains its installation, its controls and its 3D settings.
+On the PiTrex, each game takes the place of **GS BASIC**, for example, or of any
+other program of the same group of the menu that is not a game, such as
+**VTERM**: no other author's game is replaced.
 Downloads are on the [Releases page](https://github.com/JVince13/vectrex-3D/releases).
 
 ## Rights and disclaimer

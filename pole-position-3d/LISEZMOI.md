@@ -34,7 +34,7 @@ même son. Seule l'image est nouvelle.
 
 ## Installation
 
-Téléchargez `POLEPOSITION3D_PiTrex_v0.9.0.zip` sur la page
+Téléchargez `POLEPOSITION3D_PiTrex_v0.9.1.zip` sur la page
 [Releases](https://github.com/JVince13/vectrex-3D/releases) (il contient
 `pp3d.img`), puis :
 
@@ -42,28 +42,30 @@ Téléchargez `POLEPOSITION3D_PiTrex_v0.9.0.zip` sur la page
    carte SD. Le nom importe peu (par exemple `pole.bin`, en `.bin` ou `.vec`) :
    le programme reconnaît le jeu à son contenu.
 2. Le menu du PiTrex ne peut pas recevoir de nouvelle entrée : le jeu prend la
-   place de **HYPEROIDS** (juste à droite de ZBLAST, où se trouve *Hyperchase
-   3D*) :
-   - renommez `piZero2/vhyperoid.img` en `vhyperoid.img.bak` ;
-   - copiez `pp3d.img` dans `piZero2/` et renommez-le `vhyperoid.img`.
+   place d'une entrée existante, **GS BASIC** (`gsbasic.img`) par exemple, ou
+   tout autre programme du même groupe du menu (l'icône de l'ordinateur) qui
+   n'est pas un jeu, comme **VTERM** (`vterm.img`). Pour GS BASIC :
+   - renommez `piZero2/gsbasic.img` en `gsbasic.img.bak` ;
+   - copiez `pp3d.img` dans `piZero2/` et renommez-le `gsbasic.img`.
 
-   Pour revenir en arrière, remettez l'ancien fichier. Rien d'autre n'est
-   touché sur la carte. Vos autres jeux 3D (*Fortress of Narzod 3D* à la place
-   de **GS BASIC**, *Hyperchase 3D* à la place de **ZBLAST**) ne sont pas
-   concernés.
+   Pour une autre entrée, faites de même avec son nom de fichier. Pour revenir
+   en arrière, remettez l'ancien fichier. Rien d'autre n'est touché sur la
+   carte.
 
-   Pourquoi renommer ? Le menu du PiTrex ne lance que les programmes portant
-   le nom de fichier d'une de ses entrées, et on ne peut pas lui en ajouter :
-   le jeu doit donc prendre le nom d'une entrée. **HYPEROIDS** n'est que le
-   choix par défaut : n'importe quelle entrée dont vous ne vous servez pas
-   convient (gardez une copie `.bak` du fichier d'origine). L'intitulé du menu
-   ne change pas : il affichera toujours « HYPEROIDS » (ou le nom de l'entrée
-   remplacée).
-3. Démarrez le PiTrex et choisissez **HYPEROIDS** (ou l'entrée remplacée) dans
+   Pourquoi ces entrées ? Le menu du PiTrex ne lance un programme que sous le
+   nom de fichier d'une de ses entrées, et on ne peut pas en ajouter : le jeu
+   doit donc en emprunter une. GS BASIC et VTERM sont des outils, pas des
+   jeux : les jeux du menu sont l'œuvre de leurs auteurs et on n'y touche pas.
+   Pour garder plusieurs jeux 3D sur la carte, gardez chaque `.img` sous son
+   propre nom dans `piZero2/` et copiez celui que vous voulez jouer à la place
+   de l'entrée empruntée (les réglages de chaque jeu restent dans son propre
+   `.ini`). L'intitulé du menu ne change pas : il affiche toujours
+   « GS BASIC » (ou le nom de l'entrée empruntée).
+3. Démarrez le PiTrex et choisissez **GS BASIC** (ou l'entrée empruntée) dans
    son menu.
 4. Calage de la roue : tant qu'il n'y a pas de `pp3d.ini`, le programme reprend
-   celui d'*Hyperchase 3D* (`hc3d.ini`), sinon celui de *Web Warp 3D*
-   (`ww3d.ini`), sinon celui de *Fortress of Narzod 3D* (`nz3d.ini`) s'il est
+   celui d'*Hyperchase 3D* (`hc3d.ini`), sinon celui de *Fortress of Narzod
+   3D* (`nz3d.ini`) s'il est
    sur la carte : même casque, même roue. Sinon, utilisez la mire ci-dessous.
 
 Si un message reste à l'écran :
@@ -134,6 +136,7 @@ vert, avec le compte à rebours et GAME OVER en rouge.
 | **bouton 2** | écrit le journal `pp3dlog.txt` (les 55 dernières secondes du calage de la roue), pour signaler un défaut de couleur |
 | **bouton 4** | garder et enregistrer les réglages, reprendre |
 | **bouton 1** | annuler les changements, reprendre |
+| boutons **1 + 2** | rien (le menu reste ouvert) |
 
 L'image en pause montre chaque changement aussitôt. Les réglages sont
 enregistrés dans `pp3d.ini` sur la carte SD.
@@ -194,8 +197,8 @@ En général, on le fait une fois. Recommencez si les couleurs bavent.
 - **Madtronix** : pour avoir fait revivre le 3D Imager.
 - Les auteurs des bibliothèques incluses dans le SDK de Malban, et le projet
   xPack (compilateur ARM).
-- Les précédents projets 3D PiTrex du même auteur (*Hyperchase 3D*, *Web Warp
-  3D*, *Fortress of Narzod 3D*, *Star Ship 3D*), d'où viennent le pilote de la
+- Les précédents projets 3D PiTrex du même auteur (*Hyperchase 3D*, *Fortress of
+  Narzod 3D*, *Star Trek 3D/Star Ship 3D*), d'où viennent le pilote de la
   roue, l'animation du logo, le menu de réglage et la signature.
 - Toute la communauté Vectrex qui fait vivre cette machine.
 

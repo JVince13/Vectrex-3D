@@ -9,6 +9,20 @@ version est un tag git `hyperchase-vX.Y.Z` et un zip `HYPERCHASE3D_PiTrex_vX.Y.Z
 dont l'empreinte MD5 de `hc3d.img` est donnée ci-dessous. Le jeu appelle cette
 première version publique « 0.9 ».
 
+## 0.9.1 — 2026-12-06
+
+`hc3d.img` MD5 `9956de5d81512fcbf1dbe623f14a610a` (PiTrex; the button fix is Star Ship 3D's code, checked there in simulation / la correction des boutons est le code de Star Ship 3D, vérifié en simulation).
+
+- Buttons 1 + 2 pressed again while the settings menu is open do nothing (button 1 closed it and the changes were lost) /
+  les boutons 1 + 2 pressés de nouveau dans le menu des réglages n'ont plus
+  aucun effet (le bouton 1 le fermait et les changements étaient perdus).
+- Installation: the game now takes the place of **GS BASIC** (`gsbasic.img`),
+  for example, or of another program of the same group of the menu that is
+  not a game (such as VTERM), so that no one else's game is replaced /
+  installation : le jeu prend désormais la place de **GS BASIC** par exemple,
+  ou d'un autre programme du même groupe du menu qui n'est pas un jeu (comme
+  VTERM), pour ne remplacer le jeu de personne.
+
 ## 0.9.0 — 2026-12-03 — first public version / première version publique
 
 `hc3d.img` MD5 `f25576c431490d39b8ccfd26bea7f461` (PiTrex, tested on a console / essayée sur console).
@@ -28,8 +42,8 @@ première version publique « 0.9 ».
 - Settings menu opened with buttons 1 + 2: relief 0–10, convergence −5…+5,
   test pattern for the wheel timing / menu de réglage ouvert par les boutons
   1 + 2 : relief 0–10, convergence −5…+5, mire de calage.
-- Presentation: “in 3D … and in color” (logo from Web Warp 3D), signature
-  “3D BY J.VINCE” / présentation, logo de Web Warp 3D, signature.
+- Presentation: “in 3D … and in color” (logo), signature
+  “3D BY J.VINCE” / présentation, logo, signature.
 - Engine sound kept after leaving the menu / bruit du moteur conservé après le
   menu.
 - On-screen messages and the `hc3drom.txt` diagnostic file in English

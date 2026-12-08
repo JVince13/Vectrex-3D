@@ -81,7 +81,7 @@ static const site_t SITES[] = {
 };
 
 /* scenery shapes (object type & $3F, list from the table at $081B), named
-   by the user */
+   by the author */
 enum { S_FIR, S_LAMP, S_TUNNEL, S_GRASS, S_GRASS2, S_POLE, S_SIGN, S_ROCK, S_TREE, S_N };
 #define N_SHAPES 13
 static const uint8_t SCEN_SHAPE[N_SHAPES] = {
@@ -110,7 +110,7 @@ static const uint8_t SCEN_SHAPE[N_SHAPES] = {
 /* colours per wheel */
 typedef struct { col_t road, horizon, car, player, gauge, text, scen[S_N]; } palette_t;
 static const palette_t PAL[WHEEL_N] = {
-    /* Narrow Escape wheel (the user's choice): road green; fir trees
+    /* Narrow Escape wheel (the author's choice): road green; fir trees
        green; grass green, one tuft in three yellow, pink or orange (see
        FLOWERS); poles violet; lamps blue;
        tunnel and rocks brown; the other cars blue, the player's car red */

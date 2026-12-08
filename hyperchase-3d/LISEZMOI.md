@@ -37,31 +37,35 @@ sortir de l'écran.
 
 ## Installation
 
-Téléchargez `HYPERCHASE3D_PiTrex_v0.9.0.zip` sur la page
+Téléchargez `HYPERCHASE3D_PiTrex_v0.9.1.zip` sur la page
 [Releases](https://github.com/JVince13/vectrex-3D/releases) (il contient
 `hc3d.img`), puis :
 
 1. Copiez votre image d'*Hyperchase* dans le dossier **`vectrex`** de la carte
    SD. N'importe quel nom convient (par exemple `hyperchase.bin` ou
    `hyper.bin`) : le programme reconnaît le jeu à son contenu.
-2. Le menu du PiTrex ne peut pas recevoir de nouvelle entrée : le jeu prend donc
-   la place de **ZBLAST** :
-   - renommez `piZero2/zblast.img` en `zblast.img.bak` ;
-   - copiez `hc3d.img` dans `piZero2/` et renommez-le `zblast.img`.
+2. Le menu du PiTrex ne peut pas recevoir de nouvelle entrée : le jeu prend la
+   place d'une entrée existante, **GS BASIC** (`gsbasic.img`) par exemple, ou
+   tout autre programme du même groupe du menu (l'icône de l'ordinateur) qui
+   n'est pas un jeu, comme **VTERM** (`vterm.img`). Pour GS BASIC :
+   - renommez `piZero2/gsbasic.img` en `gsbasic.img.bak` ;
+   - copiez `hc3d.img` dans `piZero2/` et renommez-le `gsbasic.img`.
 
-   Pour revenir en arrière, remettez l'ancien fichier. Rien d'autre sur la carte
-   n'est touché. Vos autres jeux 3D (par exemple *Fortress of Narzod 3D* à la
-   place de **GS BASIC**) ne sont pas affectés.
+   Pour une autre entrée, faites de même avec son nom de fichier. Pour revenir
+   en arrière, remettez l'ancien fichier. Rien d'autre n'est touché sur la
+   carte.
 
-   Pourquoi un renommage ? Le menu du PiTrex ne lance les programmes que sous
-   les noms de fichiers de ses entrées existantes et on ne peut pas lui en
-   ajouter : le jeu doit donc prendre le nom d'une entrée. **ZBLAST** n'est
-   qu'un choix par défaut : vous pouvez prendre n'importe quelle entrée dont
-   vous n'avez pas besoin (gardez une copie `.bak` du fichier d'origine).
-   L'intitulé du menu ne change pas : il affichera toujours « ZBLAST » (ou le
-   nom de l'entrée remplacée).
-3. Démarrez le PiTrex et choisissez **ZBLAST** (ou l'entrée remplacée) dans son
-   menu.
+   Pourquoi ces entrées ? Le menu du PiTrex ne lance un programme que sous le
+   nom de fichier d'une de ses entrées, et on ne peut pas en ajouter : le jeu
+   doit donc en emprunter une. GS BASIC et VTERM sont des outils, pas des
+   jeux : les jeux du menu sont l'œuvre de leurs auteurs et on n'y touche pas.
+   Pour garder plusieurs jeux 3D sur la carte, gardez chaque `.img` sous son
+   propre nom dans `piZero2/` et copiez celui que vous voulez jouer à la place
+   de l'entrée empruntée (les réglages de chaque jeu restent dans son propre
+   `.ini`). L'intitulé du menu ne change pas : il affiche toujours
+   « GS BASIC » (ou le nom de l'entrée empruntée).
+3. Démarrez le PiTrex et choisissez **GS BASIC** (ou l'entrée empruntée) dans
+   son menu.
 4. Calage de la roue : tant qu'il n'y a pas de `hc3d.ini`, le programme reprend
    celui de *Fortress of Narzod 3D* (`nz3d.ini`) s'il est sur la carte :
    même casque, même roue. Sinon, utilisez la mire ci-dessous.
@@ -114,6 +118,7 @@ d'automne) ; tunnel et rochers marron.
 | **bouton 3** | la **mire** (calage des couleurs) |
 | **bouton 4** | garde et enregistre les réglages, reprend |
 | **bouton 1** | annule les changements, reprend |
+| boutons **1 + 2** | rien (le menu reste ouvert) |
 
 L'image en pause montre chaque changement tout de suite. Les réglages sont
 enregistrés dans `hc3d.ini` sur la carte SD.

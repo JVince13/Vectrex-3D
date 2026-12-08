@@ -34,34 +34,37 @@ sound. Only the picture is new.
 
 ## Installation
 
-Download `POLEPOSITION3D_PiTrex_v0.9.0.zip` from the
+Download `POLEPOSITION3D_PiTrex_v0.9.1.zip` from the
 [Releases page](https://github.com/JVince13/vectrex-3D/releases) (it contains
 `pp3d.img`), then:
 
 1. Copy your *Pole Position* image into the **`vectrex`** folder of the SD
    card. Any file name will do (for example `pole.bin`, `.bin` or `.vec`): the
    program recognises the game by its content.
-2. The PiTrex menu cannot get a new entry, so the game takes the place of
-   **HYPEROIDS** (just right of ZBLAST, where *Hyperchase 3D* goes):
-   - rename `piZero2/vhyperoid.img` to `vhyperoid.img.bak`;
-   - copy `pp3d.img` into `piZero2/` and rename it `vhyperoid.img`.
+2. The PiTrex menu cannot take a new entry, so the game takes the place of an
+   existing one: **GS BASIC** (`gsbasic.img`), for example, or any other
+   program of the same group of the menu (the computer icon) that is not a
+   game, such as **VTERM** (`vterm.img`). For GS BASIC:
+   - rename `piZero2/gsbasic.img` to `gsbasic.img.bak`;
+   - copy `pp3d.img` into `piZero2/` and rename it `gsbasic.img`.
 
-   To undo, put the old file back. Nothing else on the card is touched. Your
-   other 3D games (*Fortress of Narzod 3D* in place of **GS BASIC**,
-   *Hyperchase 3D* in place of **ZBLAST**) are not affected.
+   For another entry, do the same with its file name. To go back, put the old
+   file back. Nothing else on the card is touched.
 
-   Why a rename? The PiTrex menu only launches programs under the file names
-   of its existing entries, and it cannot be given a new one, so the game must
-   take the name of an entry. **HYPEROIDS** is only the default choice: you
-   can use any entry you do not need (keep a `.bak` copy of the original
-   file). The menu label does not change: it will still read "HYPEROIDS" (or
-   the name of the entry you replaced).
-3. Start the PiTrex and choose **HYPEROIDS** (or the entry you replaced) in
-   its menu.
+   Why these entries? The PiTrex menu only starts programs under the file
+   name of one of its entries, and none can be added, so the game must borrow
+   one. GS BASIC and VTERM are tools, not games: the games of the menu are
+   their authors' work and are left alone. To keep several 3D games on the
+   card, keep each `.img` under its own name in `piZero2/` and copy the one
+   you want to play over the borrowed entry (the settings of each game stay
+   in its own `.ini`). The menu label does not change: it still reads
+   "GS BASIC" (or the name of the entry borrowed).
+3. Start the PiTrex and choose **GS BASIC** (or the entry borrowed) in its
+   menu.
 4. Wheel timing: while there is no `pp3d.ini`, the program takes the timing of
-   *Hyperchase 3D* (`hc3d.ini`), else of *Web Warp 3D* (`ww3d.ini`), else of
-   *Fortress of Narzod 3D* (`nz3d.ini`) if one is on the card: same headset,
-   same wheel. Otherwise use the test pattern below.
+   *Hyperchase 3D* (`hc3d.ini`), else of *Fortress of Narzod 3D* (`nz3d.ini`)
+   if one is on the card: same headset, same wheel. Otherwise use the test
+   pattern below.
 
 If a message stays on the screen instead:
 
@@ -129,6 +132,7 @@ the countdown and GAME OVER in red.
 | **button 2** | write the log `pp3dlog.txt` (the last 55 seconds of the wheel's timing), to report a color problem |
 | **button 4** | keep and save the settings, resume |
 | **button 1** | cancel the changes, resume |
+| buttons **1 + 2** | nothing (the menu stays open) |
 
 The paused picture shows each change immediately. Settings are saved in
 `pp3d.ini` on the SD card.
@@ -185,8 +189,8 @@ It is usually done once. Do it again if the colors bleed.
 - **Madtronix**: for bringing the 3D Imager back.
 - The authors of the libraries included in Malban's SDK, and the xPack project
   (ARM compiler).
-- The same author's earlier PiTrex 3D projects (*Hyperchase 3D*, *Web Warp
-  3D*, *Fortress of Narzod 3D*, *Star Ship 3D*), from which the wheel driver,
+- The same author's earlier PiTrex 3D projects (*Hyperchase 3D*, *Fortress of
+  Narzod 3D*, *Star Trek 3D/Star Ship 3D*), from which the wheel driver,
   the logo animation, the settings menu and the signature come.
 - Everyone in the Vectrex community who keeps this machine alive.
 

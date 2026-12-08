@@ -4,7 +4,7 @@
 
 *Read this in English: [README.md](README.md)*
 
-> Version 0.9.1 · gratuit, non commercial · GPL v3 · fourni en l'état, sans garantie (voir [Avertissement](#avertissement))
+> Version 0.9.2 · gratuit, non commercial · GPL v3 · fourni en l'état, sans garantie (voir [Avertissement](#avertissement))
 
 ## Ce que c'est
 
@@ -34,30 +34,35 @@ Le jeu lui-même ne change pas : mêmes niveaux, mêmes commandes, même son.
 
 ## Installation
 
-Téléchargez `NARZOD3D_PiTrex_v0.9.1.zip` sur la
+Téléchargez `NARZOD3D_PiTrex_v0.9.2.zip` sur la
 [page Releases](https://github.com/JVince13/vectrex-3D/releases) (il contient
 `nz3d.img`), puis :
 
 1. Copiez votre image de *Fortress of Narzod* dans le dossier **`vectrex`** de
    la carte SD. Le nom du fichier n'a pas d'importance (par exemple
    `narzod.bin`).
-2. Le menu du PiTrex ne peut pas recevoir de nouvelle entrée : le jeu prend donc
-   la place de **GS BASIC** :
+2. Le menu du PiTrex ne peut pas recevoir de nouvelle entrée : le jeu prend la
+   place d'une entrée existante, **GS BASIC** (`gsbasic.img`) par exemple, ou
+   tout autre programme du même groupe du menu (l'icône de l'ordinateur) qui
+   n'est pas un jeu, comme **VTERM** (`vterm.img`). Pour GS BASIC :
    - renommez `piZero2/gsbasic.img` en `gsbasic.img.bak` ;
    - copiez `nz3d.img` dans `piZero2/` et renommez-le `gsbasic.img`.
 
-   Pour revenir en arrière, remettez l'ancien fichier. Rien d'autre n'est
-   touché sur la carte.
+   Pour une autre entrée, faites de même avec son nom de fichier. Pour revenir
+   en arrière, remettez l'ancien fichier. Rien d'autre n'est touché sur la
+   carte.
 
-   Pourquoi renommer ? Le menu du PiTrex ne lance un programme que sous le nom
-   de fichier d'une de ses entrées existantes, et on ne peut pas en ajouter : le
-   jeu doit donc prendre le nom d'une entrée. **GS BASIC** n'est que le choix
-   par défaut : vous pouvez prendre n'importe quelle entrée dont vous n'avez pas
-   besoin (gardez une copie `.bak` du fichier d'origine). Le libellé du menu ne
-   change pas : il affichera toujours « GS BASIC » (ou le nom de l'entrée
-   remplacée).
-3. Démarrez le PiTrex et choisissez **GS BASIC** (ou l'entrée que vous avez
-   remplacée) dans son menu.
+   Pourquoi ces entrées ? Le menu du PiTrex ne lance un programme que sous le
+   nom de fichier d'une de ses entrées, et on ne peut pas en ajouter : le jeu
+   doit donc en emprunter une. GS BASIC et VTERM sont des outils, pas des
+   jeux : les jeux du menu sont l'œuvre de leurs auteurs et on n'y touche pas.
+   Pour garder plusieurs jeux 3D sur la carte, gardez chaque `.img` sous son
+   propre nom dans `piZero2/` et copiez celui que vous voulez jouer à la place
+   de l'entrée empruntée (les réglages de chaque jeu restent dans son propre
+   `.ini`). L'intitulé du menu ne change pas : il affiche toujours
+   « GS BASIC » (ou le nom de l'entrée empruntée).
+3. Démarrez le PiTrex et choisissez **GS BASIC** (ou l'entrée empruntée) dans
+   son menu.
 
 Si un message reste affiché à la place :
 
@@ -98,6 +103,7 @@ anglais).
 | **bouton 3** | la **mire** (calage des couleurs) |
 | **bouton 4** | garder et enregistrer les réglages, reprendre |
 | **bouton 1** | annuler les changements, reprendre |
+| boutons **1 + 2** | rien (le menu reste ouvert) |
 
 L'image en pause montre chaque changement tout de suite. Les réglages sont
 enregistrés dans `nz3d.ini` sur la carte SD.
@@ -178,8 +184,8 @@ page. Sans bouton 1, rien n'est écrit.
 - **Madtronix** : pour avoir fait revenir le 3D Imager.
 - Les auteurs des bibliothèques incluses dans le SDK de Malban, et le projet
   xPack (compilateur ARM).
-- Les précédents projets 3D du même auteur pour le PiTrex (*Web Warp 3D*,
-  *Star Ship 3D*, *Pole Position 3D*), d'où viennent l'animation du logo, la
+- Les précédents projets 3D du même auteur pour le PiTrex (*Star Trek 3D/Star
+  Ship 3D*, *Pole Position 3D*), d'où viennent l'animation du logo, la
   convergence et la signature.
 - Toute la communauté Vectrex qui fait vivre cette machine.
 

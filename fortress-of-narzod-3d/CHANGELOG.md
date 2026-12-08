@@ -8,6 +8,20 @@ Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro est dans `VERSION`, chaque
 version est un tag git `narzod-vX.Y.Z` (le dépôt contient plusieurs jeux) et un zip `NARZOD3D_PiTrex_vX.Y.Z.zip` dont
 l'empreinte MD5 de `nz3d.img` est donnée ci-dessous.
 
+## 0.9.2 — 2026-12-06
+
+`nz3d.img` MD5 `2e167f27cd9c0c4d3ac858f09a749c8b` (PiTrex; the button fix is Star Ship 3D's code, checked there in simulation / la correction des boutons est le code de Star Ship 3D, vérifié en simulation).
+
+- Buttons 1 + 2 pressed again while the settings menu is open do nothing (button 1 closed it and the changes were lost) /
+  les boutons 1 + 2 pressés de nouveau dans le menu des réglages n'ont plus
+  aucun effet (le bouton 1 le fermait et les changements étaient perdus).
+- Installation: the game now takes the place of **GS BASIC** (`gsbasic.img`),
+  for example, or of another program of the same group of the menu that is
+  not a game (such as VTERM), so that no one else's game is replaced /
+  installation : le jeu prend désormais la place de **GS BASIC** par exemple,
+  ou d'un autre programme du même groupe du menu qui n'est pas un jeu (comme
+  VTERM), pour ne remplacer le jeu de personne.
+
 ## 0.9.1 — 2026-12-03
 
 `nz3d.img` MD5 `464a5b82e0abcf71b305f653b1ba0c26` (PiTrex).
@@ -29,8 +43,8 @@ l'empreinte MD5 de `nz3d.img` est donnée ci-dessous.
   wheel / cartouche d'origine non modifiée ; 3D et couleurs par la roue du 3D Imager.
 - Relief 0–10 and convergence −5…+5 in the pause menu, test pattern for the wheel
   timing / relief 0–10 et convergence −5…+5 dans le menu de pause, mire de calage.
-- Presentation: “in 3D … and in color” (logo from Web Warp 3D), signature
-  “3D BY J.VINCE” / présentation, logo de Web Warp 3D, signature.
+- Presentation: “in 3D … and in color” (logo), signature
+  “3D BY J.VINCE” / présentation, logo, signature.
 - Final fight: the city behind the boss in green, which relieves the blue sector
   / combat final : la cité derrière le boss en vert, ce qui soulage le bleu.
 - Documentation: the colour adjustment is reached from the pause menu (button 2,
