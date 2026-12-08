@@ -58,25 +58,29 @@ Download `STARTREK3D_STARSHIP3D_PiTrex_v0.9.0.zip` from the
    If several versions are there, it takes **Star Trek** first (the usual
    image, then the "[a1]" one), then *Star Ship*. The presentation and the
    title page show the title of the cartridge used; `ss3drom.txt` names it.
-2. The PiTrex menu cannot take a new entry, so the game takes the place of
-   **GS BASIC** (`gsbasic.img`), an entry that is not a game:
+2. The PiTrex menu cannot take a new entry, so the game takes the place of an
+   existing one: **GS BASIC** (`gsbasic.img`), for example, or any other
+   program of the same group of the menu (the computer icon) that is not a
+   game, such as **VTERM** (`vterm.img`). For GS BASIC:
    - rename `piZero2/gsbasic.img` to `gsbasic.img.bak`;
    - copy `ss3d.img` into `piZero2/` and rename it `gsbasic.img`.
 
-   To go back, put the old file back. Nothing else on the card is touched.
+   For another entry, do the same with its file name. To go back, put the old
+   file back. Nothing else on the card is touched.
 
-   Why GS BASIC? The PiTrex menu only starts programs under the file name of
-   one of its entries, and none can be added, so the game must borrow one.
-   GS BASIC is a tool, not a game: the games of the menu are their authors'
-   work and are left alone. All the 3D games borrow it: keep each `.img`
-   under its own name in `piZero2/` and copy the one you want to play over
-   `gsbasic.img` (the settings of each game stay in its own `.ini`). The menu
-   label does not change: it still reads "GS BASIC".
-3. Start the PiTrex and choose **GS BASIC** in its menu.
+   Why these entries? The PiTrex menu only starts programs under the file
+   name of one of its entries, and none can be added, so the game must borrow
+   one. GS BASIC and VTERM are tools, not games: the games of the menu are
+   their authors' work and are left alone. To keep several 3D games on the
+   card, keep each `.img` under its own name in `piZero2/` and copy the one
+   you want to play over the borrowed entry (the settings of each game stay
+   in its own `.ini`). The menu label does not change: it still reads
+   "GS BASIC" (or the name of the entry borrowed).
+3. Start the PiTrex and choose **GS BASIC** (or the entry borrowed) in its
+   menu.
 4. Wheel timing: as long as there is no `ss3d.ini`, the program takes the one
-   of *Pole Position 3D* (`pp3d.ini`), else *Hyperchase 3D* (`hc3d.ini`),
-   *Web Warp 3D* (`ww3d.ini`) or *Fortress of Narzod 3D* (`nz3d.ini`) if it is
-   on the card: same headset, same wheel. Otherwise, use the test pattern
+   of *Pole Position 3D* (`pp3d.ini`), else *Hyperchase 3D* (`hc3d.ini`)
+   or *Fortress of Narzod 3D* (`nz3d.ini`) if it is on the card: same headset, same wheel. Otherwise, use the test pattern
    below.
 
 If a message stays on the screen:
@@ -214,7 +218,7 @@ Usually this is done once. Do it again if colors bleed.
 - The authors of the libraries included in Malban's SDK, and the xPack project
   (ARM compiler).
 - The same author's other PiTrex 3D projects (*Pole Position 3D*, *Hyperchase
-  3D*, *Web Warp 3D*, *Fortress of Narzod 3D*), where the wheel driver, the
+  3D*, *Fortress of Narzod 3D*), where the wheel driver, the
   presentation, the settings menu and the signature come from.
 - The whole Vectrex community that keeps this machine alive.
 
