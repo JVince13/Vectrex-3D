@@ -77,4 +77,4 @@ game's *Disclaimer* and sections 15–16 of the [GNU GPL](LICENSE).
   (ARM compiler).
 - Everyone in the Vectrex community who keeps this machine alive.
 
-Each game's page lists its own credits in full.
+Each game's own page lists its credits in full.
