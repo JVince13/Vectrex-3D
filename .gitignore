@@ -24,6 +24,9 @@ pp3drom.txt
 ss3d.ini
 ss3dlog.txt
 ss3drom.txt
+ww3d.ini
+ww3dlog.txt
+ww3drom.txt
 # host simulators
 **/host/sim
 **/host/wwsim
