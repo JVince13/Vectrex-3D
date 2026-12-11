@@ -80,4 +80,4 @@ la [licence GNU GPL](LICENSE).
   xPack (compilateur ARM).
 - Toute la communauté Vectrex qui fait vivre cette machine.
 
-La page de chaque jeu donne ses propres crédits en détail.
+La page propre à chaque jeu donne ses crédits en détail.
