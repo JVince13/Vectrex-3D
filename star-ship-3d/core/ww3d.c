@@ -697,7 +697,12 @@ static void render_title(const cframe_t *f, turn_t *t)
         if (!text_from_dots(f, ti, &tt)) continue;
         tt.z = 127;          /* full brightness (the console prints the title dim), as HYPERCHASE 3D */
         col_t c;
-        if (f->tx[ti].u == 0x0011) c = C_BLUE;
+        if (f->tx[ti].u == 0x0011) {
+            c = C_BLUE;
+            /* centred on the screen (as BERZERK IN COLOR): the header places
+               the title where the console's tune leaves it, off centre */
+            tt.x = (int16_t)(-((tt.n - 1) * tt.cw + tt.cw * 8 / 18) / 2);
+        }
         else { if (other >= 2) continue; c = other++ ? C_RED : C_GREEN; }
         emit_text(t, c, &tt);
     }

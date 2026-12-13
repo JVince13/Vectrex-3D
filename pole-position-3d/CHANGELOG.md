@@ -10,6 +10,28 @@ version est un tag git `pole-position-vX.Y.Z` et un zip
 `POLEPOSITION3D_PiTrex_vX.Y.Z.zip` dont l'empreinte MD5 de `pp3d.img` est
 donnée ci-dessous. Le jeu appelle cette première version publique « 0.9 ».
 
+## 0.9.2 — 2026-12-13
+
+`pp3d.img` MD5 `8142d6d2551139e30b09b127dbb91c13` (PiTrex, tested on a console / essayée sur console).
+
+- Test pattern: for each color, a group of three bars at the very start of
+  its sector and a group of three at its very end (three groups of 2 x 3 bars
+  for each eye), instead of three bars in the middle: any timing error shows.
+- Test pattern at the game's own wheel speed: a setting found at another
+  speed did not fit the game.
+- Its readings (R x.x, L x.x) never drawn over the bars any more (they were
+  sometimes missing).
+- The cartridge's title centred on the title page.
+- Mire : pour chaque couleur, un groupe de trois barres tout au début de son
+  secteur et un groupe de trois tout à sa fin (trois groupes de 2 x 3 barres
+  par œil), au lieu de trois barres au milieu : la moindre erreur de calage
+  se voit.
+- Mire à la vitesse de la roue pendant le jeu : un réglage trouvé à une autre
+  vitesse ne convenait pas au jeu.
+- Ses textes (R x.x, L x.x) ne sont plus dessinés sur les barres (ils
+  manquaient parfois).
+- Le titre de la cartouche centré sur la page de titre.
+
 ## 0.9.1 — 2026-12-06
 
 `pp3d.img` MD5 `7a60d9dfbfd3dd6d5f522eae50b16371` (PiTrex; the button fix is Star Ship 3D's code, checked there in simulation / la correction des boutons est le code de Star Ship 3D, vérifié en simulation).

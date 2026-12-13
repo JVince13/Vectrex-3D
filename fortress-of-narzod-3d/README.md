@@ -4,7 +4,7 @@
 
 *Lisez-moi en français : [LISEZMOI.md](LISEZMOI.md)*
 
-> Version 0.9.2 · free, non-commercial · GPL v3 · provided as is, without warranty (see [Disclaimer](#disclaimer))
+> Version 0.9.3 · free, non-commercial · GPL v3 · provided as is, without warranty (see [Disclaimer](#disclaimer))
 
 ## What it is
 
@@ -138,14 +138,30 @@ the screen. If not, lines get **colored fringes** (blue on the green walls,
 green dots in red shots). The test pattern lets you fix it by eye: open the
 menu (**button 2**), then **button 3**; button 3 again to leave.
 
-Each eye sees **three bars: blue, green, red**.
+Each eye sees **three groups of 2 x 3 bars**: for each of its colors (blue,
+green, red), a group of three bars at the very **start** of the color and a
+group of three at its very **end**, side by side.
+
+**Why more bars than before:** the bars used to be drawn in the middle of
+their color, where there is a wide margin: they stayed pure even with the
+timing well off, so the test pattern could not show a small error. Drawn at
+the very edges of their color, any error shows at once: a trace of the color
+before on the first group, of the color after on the second. This is also
+why they change color as soon as you move your head up or down: the edge
+between two filters crosses the screen progressively. Adjust with your head
+in your usual playing position; in the game, no line is drawn that close to
+the edges, so moving your head does not change the game's colors.
+
+The test pattern now runs at **the game's own wheel speed**: the timing is an
+angle of the wheel, but the delays it makes up for are times, so a setting
+found at another speed did not fit the game.
 
 1. **Close your left eye.** The right eye reads `R x.x (CLOSE L)`. Move the
    joystick **up / down** until each bar is a **single pure color**, with no
    fringe of another color on its edges and no bar missing.
 2. **Close your right eye.** The left eye reads `L x.x (CLOSE R)`. Same thing
    with the joystick **left / right**.
-3. Stay **in the middle** of the range where the three bars are pure. **Button
+3. Stay **in the middle** of the range where all the bars are pure. **Button
    4** saves, **button 1** cancels.
 
 It is usually done once. Do it again if the colors bleed.

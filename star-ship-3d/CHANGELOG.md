@@ -9,6 +9,28 @@ version est un tag git `star-ship-vX.Y.Z` et un zip `STARTREK3D_STARSHIP3D_PiTre
 dont l'empreinte MD5 de `ss3d.img` est donnée ci-dessous. Le jeu appelle cette
 première version publique « 0.9 ».
 
+## 0.9.1 — 2026-12-13
+
+`ss3d.img` MD5 `cb5fde9ed2cd4c84a255d563e2b993b1` (PiTrex, tested on a console / essayée sur console).
+
+- Test pattern: for each color, a group of three bars at the very start of
+  its sector and a group of three at its very end (three groups of 2 x 3 bars
+  for each eye), instead of three bars in the middle: any timing error shows.
+- Test pattern at the game's own wheel speed: a setting found at another
+  speed did not fit the game.
+- Its readings (R x.x, L x.x) never drawn over the bars any more (they were
+  sometimes missing).
+- The cartridge's title centred on the title page.
+- Mire : pour chaque couleur, un groupe de trois barres tout au début de son
+  secteur et un groupe de trois tout à sa fin (trois groupes de 2 x 3 barres
+  par œil), au lieu de trois barres au milieu : la moindre erreur de calage
+  se voit.
+- Mire à la vitesse de la roue pendant le jeu : un réglage trouvé à une autre
+  vitesse ne convenait pas au jeu.
+- Ses textes (R x.x, L x.x) ne sont plus dessinés sur les barres (ils
+  manquaient parfois).
+- Le titre de la cartouche centré sur la page de titre.
+
 ## 0.9.0 — 2026-12-05 — first public version / première version publique
 
 `ss3d.img` MD5 `828819276365b8168a0d28f61c1fe2db` (PiTrex; checked in simulation / vérifiée en simulation).

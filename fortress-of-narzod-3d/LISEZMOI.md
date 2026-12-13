@@ -4,7 +4,7 @@
 
 *Read this in English: [README.md](README.md)*
 
-> Version 0.9.2 · gratuit, non commercial · GPL v3 · fourni en l'état, sans garantie (voir [Avertissement](#avertissement))
+> Version 0.9.3 · gratuit, non commercial · GPL v3 · fourni en l'état, sans garantie (voir [Avertissement](#avertissement))
 
 ## Ce que c'est
 
@@ -147,7 +147,24 @@ les murs verts, des points verts dans les tirs rouges). La mire permet de le
 corriger à l'œil : ouvrez le menu (**bouton 2**), puis **bouton 3** ; de
 nouveau le bouton 3 pour sortir.
 
-Chaque œil voit **trois barres : bleue, verte, rouge**.
+Chaque œil voit **trois groupes de 2 x 3 barres** : pour chacune de ses
+couleurs (bleu, vert, rouge), un groupe de trois barres tout au **début** de la
+couleur et un groupe de trois tout à sa **fin**, côte à côte.
+
+**Pourquoi plus de barres qu'avant :** les barres étaient dessinées au milieu
+de leur couleur, où la marge est large : elles restaient pures même avec un
+calage nettement faux, et la mire ne pouvait pas montrer une petite erreur.
+Dessinées tout au bord de leur couleur, la moindre erreur se voit aussitôt :
+une trace de la couleur d'avant sur le premier groupe, de la couleur d'après
+sur le second. C'est aussi pourquoi elles changent de couleur dès que vous
+bougez la tête vers le haut ou le bas : le bord entre deux filtres traverse
+l'écran progressivement. Réglez la tête dans votre position de jeu
+habituelle ; dans le jeu, aucun trait n'est dessiné aussi près des bords, et
+bouger la tête n'y change pas les couleurs.
+
+La mire tourne maintenant **à la vitesse de la roue pendant le jeu** : le
+calage est un angle de la roue, mais les retards qu'il compense sont des
+durées, et un réglage trouvé à une autre vitesse ne convenait pas au jeu.
 
 1. **Fermez l'œil gauche.** L'œil droit lit `R x.x (CLOSE L)`. Poussez le
    joystick **en haut / en bas** jusqu'à ce que chaque barre soit **d'une seule
@@ -155,7 +172,7 @@ Chaque œil voit **trois barres : bleue, verte, rouge**.
    manquante.
 2. **Fermez l'œil droit.** L'œil gauche lit `L x.x (CLOSE R)`. Même chose avec
    le joystick **à gauche / à droite**.
-3. Restez **au milieu** de la plage où les trois barres sont pures. **Bouton
+3. Restez **au milieu** de la plage où toutes les barres sont pures. **Bouton
    4** enregistre, **bouton 1** annule.
 
 On ne le fait en général qu'une fois. Recommencez si les couleurs bavent.

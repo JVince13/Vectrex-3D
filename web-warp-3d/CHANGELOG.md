@@ -9,6 +9,26 @@ version est un tag git `web-warp-vX.Y.Z` et un zip `WEBWARP3D_PiTrex_vX.Y.Z.zip`
 dont l'empreinte MD5 de `ww3d.img` est donnée ci-dessous. Le jeu appelle cette
 première version publique « 0.9 ».
 
+## 0.9.1 — 2026-12-13
+
+`ww3d.img` MD5 `662ebfd6bc9fa95a9f37b7fae1d64305` (PiTrex, tested on a console / essayée sur console).
+
+- Test pattern: for each color, a group of three bars at the very start of
+  its sector and a group of three at its very end (three groups of 2 x 3 bars
+  for each eye), instead of three bars in the middle: any timing error shows.
+- Test pattern at the game's own wheel speed: a setting found at another
+  speed did not fit the game.
+- Its readings (R x.x, L x.x) never drawn over the bars any more (they were
+  sometimes missing).
+- Mire : pour chaque couleur, un groupe de trois barres tout au début de son
+  secteur et un groupe de trois tout à sa fin (trois groupes de 2 x 3 barres
+  par œil), au lieu de trois barres au milieu : la moindre erreur de calage
+  se voit.
+- Mire à la vitesse de la roue pendant le jeu : un réglage trouvé à une autre
+  vitesse ne convenait pas au jeu.
+- Ses textes (R x.x, L x.x) ne sont plus dessinés sur les barres (ils
+  manquaient parfois).
+
 ## 0.9.0 — 2026-12-04 — first public version / première version publique
 
 `ww3d.img` MD5 `20d723a3368ffe5395d7f1d5b157d13a` (PiTrex; the earlier development builds were tested on a console, this one in simulation / les versions de développement ont été essayées sur console, celle-ci en simulation).

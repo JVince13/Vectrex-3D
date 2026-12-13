@@ -148,7 +148,24 @@ devant l'écran. Sinon, les traits ont des **franges colorées** et le **logo
 de corriger cela à l'œil : ouvrez le menu (**boutons 1 + 2**), puis **bouton 3** ;
 bouton 3 à nouveau pour sortir.
 
-Chaque œil voit **trois barres : bleue, verte, rouge**.
+Chaque œil voit **trois groupes de 2 x 3 barres** : pour chacune de ses
+couleurs (bleu, vert, rouge), un groupe de trois barres tout au **début** de la
+couleur et un groupe de trois tout à sa **fin**, côte à côte.
+
+**Pourquoi plus de barres qu'avant :** les barres étaient dessinées au milieu
+de leur couleur, où la marge est large : elles restaient pures même avec un
+calage nettement faux, et la mire ne pouvait pas montrer une petite erreur.
+Dessinées tout au bord de leur couleur, la moindre erreur se voit aussitôt :
+une trace de la couleur d'avant sur le premier groupe, de la couleur d'après
+sur le second. C'est aussi pourquoi elles changent de couleur dès que vous
+bougez la tête vers le haut ou le bas : le bord entre deux filtres traverse
+l'écran progressivement. Réglez la tête dans votre position de jeu
+habituelle ; dans le jeu, aucun trait n'est dessiné aussi près des bords, et
+bouger la tête n'y change pas les couleurs.
+
+La mire tourne maintenant **à la vitesse de la roue pendant le jeu** : le
+calage est un angle de la roue, mais les retards qu'il compense sont des
+durées, et un réglage trouvé à une autre vitesse ne convenait pas au jeu.
 
 1. **Fermez l'œil gauche.** L'œil droit lit `R x.x (CLOSE L)`. Déplacez le
    joystick **haut / bas** jusqu'à ce que chaque barre soit **d'une seule
@@ -157,7 +174,7 @@ Chaque œil voit **trois barres : bleue, verte, rouge**.
 2. **Fermez l'œil droit.** L'œil gauche lit `L x.x (CLOSE R)`. Même chose avec
    le joystick **gauche / droite**. **Prenez votre temps pour l'œil gauche** :
    son réglage est celui qui fait disparaître les traits parasites du logo.
-3. Restez **au milieu** de la plage où les trois barres sont pures. **Bouton 4**
+3. Restez **au milieu** de la plage où toutes les barres sont pures. **Bouton 4**
    enregistre, **bouton 1** annule.
 
 On ne le fait en général qu'une fois. Refaites-le si les couleurs bavent.
