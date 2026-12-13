@@ -8,6 +8,26 @@ Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro est dans `VERSION`, chaque
 version est un tag git `narzod-vX.Y.Z` (le dépôt contient plusieurs jeux) et un zip `NARZOD3D_PiTrex_vX.Y.Z.zip` dont
 l'empreinte MD5 de `nz3d.img` est donnée ci-dessous.
 
+## 0.9.3 — 2026-12-13
+
+`nz3d.img` MD5 `5e9677e97c0b462aed95ddd81c7bd9b6` (PiTrex, tested on a console / essayée sur console).
+
+- Test pattern: for each color, a group of three bars at the very start of
+  its sector and a group of three at its very end (three groups of 2 x 3 bars
+  for each eye), instead of three bars in the middle: any timing error shows.
+- Test pattern at the game's own wheel speed: a setting found at another
+  speed did not fit the game.
+- Its readings (R x.x, L x.x) never drawn over the bars any more (they were
+  sometimes missing).
+- Mire : pour chaque couleur, un groupe de trois barres tout au début de son
+  secteur et un groupe de trois tout à sa fin (trois groupes de 2 x 3 barres
+  par œil), au lieu de trois barres au milieu : la moindre erreur de calage
+  se voit.
+- Mire à la vitesse de la roue pendant le jeu : un réglage trouvé à une autre
+  vitesse ne convenait pas au jeu.
+- Ses textes (R x.x, L x.x) ne sont plus dessinés sur les barres (ils
+  manquaient parfois).
+
 ## 0.9.2 — 2026-12-06
 
 `nz3d.img` MD5 `2e167f27cd9c0c4d3ac858f09a749c8b` (PiTrex; the button fix is Star Ship 3D's code, checked there in simulation / la correction des boutons est le code de Star Ship 3D, vérifié en simulation).

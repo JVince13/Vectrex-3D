@@ -72,6 +72,38 @@ extern int irqJoyAnalog;
 #define POLL_US         120         /* index polling period */
 
 static int test_mode = 0;           /* colour test pattern instead of the game */
+static int lines_since_z;               /* lines since the intensity was last written for sure */
+/* the mire's bars, at the very edges of their sector (as BERZERK IN COLOR):
+   for each colour, a group of three bars at the very start of its sector and
+   a group of three at its very end, side by side: three groups of 2 x 3 bars
+   for each eye. Drawn in the middle of their sector (as before) the bars
+   stayed clean even with the phase well off; at the edges any error shows:
+   a trace of the colour before on the first group, of the colour after on
+   the second */
+static inline void draw_one(const line_t *l, uint32_t motor_off_at);
+static uint32_t bar_dur_us = 300;          /* how long a group takes (measured) */
+static void edge_bars(int k, int right, uint32_t motor_off_at)
+{
+    uint32_t t0 = v_micros();
+    /* a fresh intensity, as every sector gets: the left eye's first group
+       comes right after the controllers are read and the sound written,
+       which share the beam's intensity converter (else drawn at none) */
+    currentZSH = 0x100; lines_since_z = 0;
+    int x0 = -14000 + k * 4800 + (right ? 1300 : 0);
+    for (int j = 0; j < 3; j++) {
+        line_t l;
+        memset(&l, 0, sizeof l);
+        l.x0 = l.x1 = (int16_t)(x0 + j * 300);
+        l.y0 = (int16_t)(j & 1 ? 5000 : -5000); l.y1 = (int16_t)-l.y0; l.z = 110;
+        draw_one(&l, motor_off_at);
+    }
+    v_zeroWait();
+    uint32_t d = v_micros() - t0; if (d < 3000u) bar_dur_us = (bar_dur_us * 3u + d) / 4u;
+}
+/* the mire turns at the game's speed: the phase is in degrees of the wheel,
+   the delays it makes up for in time; set at another speed it does not fit
+   the game. The game's last speed is kept for the mire */
+static uint32_t game_target_us = 0;
 
 /* ------------------------------------------------------------------ */
 /*  index                                                             */
@@ -291,11 +323,13 @@ static void target_update(void)
        slowed down again as the game came back; the message faded and
        wavered on the console */
     uint32_t lo = 1000000u / (ww3d_in_game() && !ww3d_msg_screen() ? WHEEL_HZ : WHEEL_HZ_MIN), hi = 1000000u / WHEEL_HZ_MIN;
+    if (test_mode && game_target_us) { target_us = game_target_us; return; }   /* the mire: the game's speed */
     if (need < lo) need = lo;
     if (need > hi) need = hi;
     /* faster when lighter, slowly; slower when heavier, at once */
     if (need > target_us) target_us = need;
     else target_us -= (target_us - need) / 16u;
+    if (!test_mode && ww3d_in_game()) game_target_us = target_us;
 }
 
 /* ------------------------------------------------------------------ */
@@ -546,7 +580,6 @@ static inline uint32_t text_need_us(const text_t *t, int k)
     return text_base_us(t) * txt_q8[k] / 256u;
 }
 
-static int lines_since_z;               /* lines since the intensity was last written for sure */
 #ifndef LONG_LINE
 #define LONG_LINE 9000
 #endif
@@ -1520,11 +1553,16 @@ int main(int argc, char **argv)
             uint32_t e1 = (k % 3 == 2 ? EDGE_US : EDGE_SAME_US) + unc;    /* red ends at the other eye's blue */
             if (WW_SECTOR_DEG[k + 1] - WW_SECTOR_DEG[k] < NARROW_DEG) e0 = e1 = NARROW_EDGE_US + unc;
             if (e0 + e1 > sp / 2u) e0 = e1 = sp / 4u;
+            /* the mire: its bars at the sector's very edges, the readings
+               (R x.x, L x.x) between them, never over them */
+            uint32_t eb0 = e0, eb1 = e1;
+            if (run && test_mode) { e0 += bar_dur_us + 100u; e1 += bar_dur_us + 100u; if (e0 + e1 > sp / 2u) { e0 = eb0; e1 = eb1; } }
             uint32_t start = s0 + e0;
             if (sp > est + e0 + e1) start = s0 + e0 + (sp - est - e0 - e1) / 2u;
             uint32_t end = s1 - e1;
             wait_until(s0, off_at);
             if (duty_q12 > 200) motor(1);
+            if (run && test_mode) { wait_until(s0 + eb0, off_at); edge_bars(k, 0, off_at); }
             wait_until(start, off_at);
             uint32_t t0 = v_micros();
             tm_late[k] = (int16_t)((int32_t)(t0 - start) > 32767 ? 32767 : (int32_t)(t0 - start));   /* drawing started late by */
@@ -1536,6 +1574,7 @@ int main(int argc, char **argv)
             { extern int sim_k; sim_k = -1; }
 #endif
             sect_us[k] = v_micros() - t0 - blue_wait_us; blue_wait_us = 0;
+            if (run && test_mode) { wait_until(s1 - eb1 - bar_dur_us, off_at); edge_bars(k, 1, off_at); }
             wait_until(s1 - 60u, off_at);
             motor(0);
             /* half way through the turn, away from the index edge (whose time
@@ -1554,7 +1593,7 @@ int main(int argc, char **argv)
                     for (int q = 0; q < PH_N; q++) N->ph[q].n = N->ph[q].nt = N->ph[q].np = 0;
                     if (menu_page == 1) menu_overlay(N, ww3d_relief, 1);
                     for (int q = 0; q < PH_N; q++) N->ph[q].np = N->ph[q].n;
-                    test_lists(N);
+                    (void)test_lists;          /* the bars are drawn at the sector edges (edge_bars) */
                 } else {
                     if (run) { uint32_t c0 = v_micros(); ww3d_compose(N); tm_comp = v_micros() - c0; }
                     else for (int q = 0; q < PH_N; q++) N->ph[q].n = N->ph[q].nt = 0;
