@@ -1,4 +1,4 @@
-# Building Stevedore Color / Compiler Stevedore Color
+# Building Stevedore (color) / Compiler Stevedore (color)
 
 For developers only: players just need `stcolor.img`.
 Réservé aux développeurs : les joueurs n'ont besoin que de `stcolor.img`.
