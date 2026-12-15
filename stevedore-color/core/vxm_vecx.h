@@ -1,4 +1,4 @@
-/* STEVEDORE COLOR - derive de vecx (Valavan Manohararajah, GPLv3).
+/* STEVEDORE (COLOR) - derive de vecx (Valavan Manohararajah, GPLv3).
  * Modifications Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL version 3 or later. */
 #ifndef __VECX_H
 #define __VECX_H

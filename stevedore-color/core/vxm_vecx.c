@@ -1,4 +1,4 @@
-/* STEVEDORE COLOR - derive de vecx (Valavan Manohararajah, GPLv3).
+/* STEVEDORE (COLOR) - derive de vecx (Valavan Manohararajah, GPLv3).
  * Modifications Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL version 3 or later. */
 #include <string.h>
 #include <stdio.h>
@@ -15,7 +15,7 @@ static void osint_render(void){ if (frame_hook) frame_hook(); }
 
 unsigned char rom[8192];
 unsigned char cart[32768];
-/* bank-switched cartridges (STEVEDORE COLOR): the whole image, the bank
+/* bank-switched cartridges (STEVEDORE (COLOR)): the whole image, the bank
    chosen by VIA port B bit 6 (PB6 out low = bank 0, PB6 input or high =
    bank 1 at +32K), as the standard two-bank cartridges do */
 const unsigned char *cart_big = 0;
@@ -121,7 +121,7 @@ int imager_present = 0;
 unsigned long long cyc_total = 0;
 static int ca1_pending=0;
 void (*vec_hook)(long,long,long,long,unsigned char) = 0;
-/* STEVEDORE COLOR: the whole ramp of every vector that was lit at some
+/* STEVEDORE (COLOR): the whole ramp of every vector that was lit at some
    point of it. The game lights the beam right after starting the ramp; on
    the console the line is whole, but here the shift register's first bits
    come a few cycles late and only the end of a short line was lit */
@@ -1183,7 +1183,7 @@ const char *vecx_state_name(size_t off)
     return "?";
 }
 
-/* STEVEDORE COLOR: the game's refresh timer runs out now (one picture per
+/* STEVEDORE (COLOR): the game's refresh timer runs out now (one picture per
    wheel turn: the wheel is the clock, not the timer) */
 void vecx_t2_expire(void)
 {
