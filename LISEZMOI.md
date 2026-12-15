@@ -27,9 +27,10 @@ nouvelle.
 | **Pole Position&nbsp;3D** (GCE, 1983) | 0.9.2 | <img src="images/pole-position.jpg" width="160" alt="Pole Position 3D"> | Vectrex (classique) | <sub>NB&nbsp;/&nbsp;pseudo&nbsp;3D<br>en<br>couleur&nbsp;/&nbsp;vraie&nbsp;3D</sub> | [**Télécharger pp3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/pole-position-v0.9.2) | — | [français](pole-position-3d/LISEZMOI.md) · [English](pole-position-3d/README.md) |
 | **Star Hawk&nbsp;3D** (GCE, 1982) | 0.9 | <img src="images/star-hawk.jpg" width="160" alt="Star Hawk 3D"> | Vectrex (classique) | <sub>NB&nbsp;/&nbsp;pseudo&nbsp;3D<br>en<br>couleur&nbsp;/&nbsp;vraie&nbsp;3D</sub> | [**Télécharger sh3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/star-hawk-v0.9.0) | — | [français](star-hawk-3d/LISEZMOI.md) · [English](star-hawk-3d/README.md) |
 | **Star Trek&nbsp;3D/Star Ship&nbsp;3D** (GCE, 1982) | 0.9.1 | <img src="images/star-trek-star-ship.jpg" width="160" alt="Star Trek 3D/Star Ship 3D"> | Vectrex (classique) | <sub>NB&nbsp;/&nbsp;pseudo&nbsp;3D<br>en<br>couleur&nbsp;/&nbsp;vraie&nbsp;3D</sub> | [**Télécharger ss3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/star-ship-v0.9.1) | — | [français](star-ship-3d/LISEZMOI.md) · [English](star-ship-3d/README.md) |
+| **Stevedore&nbsp;Color** (Graham Toal, 2020) | 0.9 | <img src="images/stevedore-color.jpg" width="160" alt="Stevedore Color"> | Vectrex (homebrew moderne) | <sub>NB<br>en<br>couleur</sub> | [**Télécharger stcolor.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/stevedore-color-v0.9.0) | — | [français](stevedore-color/LISEZMOI.md) · [English](stevedore-color/README.md) |
 | **Web Wars&nbsp;3D/Web Warp&nbsp;3D** (GCE, 1983) | 0.9.1 | <img src="images/web-wars-web-warp.jpg" width="160" alt="Web Wars 3D/Web Warp 3D"> | Vectrex (classique) | <sub>NB&nbsp;/&nbsp;pseudo&nbsp;3D<br>en<br>couleur&nbsp;/&nbsp;vraie&nbsp;3D</sub> | [**Télécharger ww3d.img (zip)**](https://github.com/JVince13/vectrex-3D/releases/tag/web-warp-v0.9.1) | — | [français](web-warp-3d/LISEZMOI.md) · [English](web-warp-3d/README.md) |
 
-Les fichiers prêts à l'emploi (`nz3d.img`, `hc3d.img`, `pp3d.img`, `sh3d.img`, `ss3d.img`, `ww3d.img`) ne sont **pas** parmi les fichiers source
+Les fichiers prêts à l'emploi (`nz3d.img`, `hc3d.img`, `pp3d.img`, `sh3d.img`, `ss3d.img`, `stcolor.img`, `ww3d.img`) ne sont **pas** parmi les fichiers source
 de cette page : ils sont dans le zip joint à la **Release** de chaque jeu (lien
 ci-dessus, puis *Assets*). Il vous faut aussi votre propre copie de la
 cartouche du jeu.
@@ -76,6 +77,7 @@ la [licence GNU GPL](LICENSE).
   roue du 3D Imager est pilotée.
 - **GCE / Milton Bradley** : le Vectrex, le 3D Imager, *Narrow Escape* et les
   jeux.
+- **Graham Toal** : *Stevedore* (Stevedore Color est publié avec son accord).
 - **Madtronix** : pour avoir fait revenir le 3D Imager.
 - Les auteurs des bibliothèques incluses dans le SDK de Malban, et le projet
   xPack (compilateur ARM).
