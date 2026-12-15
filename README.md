@@ -74,7 +74,7 @@ game's *Disclaimer* and sections 15–16 of the [GNU GPL](LICENSE).
   Imager's wheel is driven.
 - **GCE / Milton Bradley**: the Vectrex, the 3D Imager, *Narrow Escape* and the
   games.
-- **Graham Toal**: *Stevedore* (Stevedore Color is published with his agreement).
+- **Graham Toal**: *Stevedore* (Stevedore (color) is published with his agreement).
 - **Madtronix**: for bringing the 3D Imager back.
 - The authors of the libraries included in Malban's SDK, and the xPack project
   (ARM compiler).
