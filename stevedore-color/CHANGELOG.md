@@ -1,4 +1,4 @@
-# Stevedore Color — Changelog / Journal des versions
+# Stevedore (color) — Changelog / Journal des versions
 
 Versioning: `MAJOR.MINOR.PATCH` ([semver](https://semver.org)). The number is in
 `VERSION`; each release is a git tag `stevedore-color-vX.Y.Z` and a zip named
@@ -8,7 +8,7 @@ version est un tag git `stevedore-color-vX.Y.Z` et un zip `STEVEDORECOLOR_PiTrex
 
 ## 0.9.0 — 2026-12-14 — first public version / première version publique
 
-`stcolor.img` MD5 `3e7897d2361fe2ce6fa26464c2eebf6c` (PiTrex).
+`stcolor.img` MD5 `04a4296f9bd641a64008722bbacf00b3` (PiTrex).
 
 - Any build of *Stevedore* run unmodified, at its own speed (the original 32K
   cartridge, or a 64K / 128K image with two banks switched by PB6); color
