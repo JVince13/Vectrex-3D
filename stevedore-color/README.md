@@ -9,7 +9,7 @@
 ## What it is
 
 *Stevedore* (Graham Toal, 2020) is a modern homebrew Vectrex game: *Sokoban*
-in black and white. Steve the stevedore pushes the crates onto the marked
+in black and white. The stevedore pushes the crates onto the marked
 places of the warehouse. This program plays **your own copy of the cartridge,
 without changing a single byte**, inside an emulated Vectrex on a PiTrex, and
 redraws everything it shows **in color** through the **3D Imager** headset (with
@@ -88,7 +88,7 @@ on the SD card: it lists the files that were read.
   other, a shine sweeps the word, then **GAME BY G. TOAL** and **COLOR BY
   J.VINCE** are written under it. Any button skips the presentation. Then the
   game goes on.
-- **In the game:** the original controls: the **joystick** moves Steve;
+- **In the game:** the original controls: the **joystick** moves the stevedore;
   **button 1** restarts the level, **button 2** goes to the next one;
   **buttons 3 + 4** show the solution. On a StevedoreMX image, **buttons
   1 + 4** go back to its menu.
@@ -103,7 +103,7 @@ on the SD card: it lists the files that were read.
 
 ### Colors
 
-Steve's cross red; crates blue; the crosses on the floor (where the crates go)
+The Stevedore cross red; crates blue; the crosses on the floor (where the crates go)
 green; a crate on its cross turns green; walls yellow; texts spread over red,
 green and blue.
 

@@ -19,9 +19,9 @@ version est un tag git `stevedore-color-vX.Y.Z` et un zip `STEVEDORECOLOR_PiTrex
 - The game's objects recognised by their shapes, wherever they are in the
   cartridge / les objets du jeu reconnus à leurs formes, où qu'elles soient
   dans la cartouche.
-- Colors: Steve red; crates blue; target crosses green; a crate on its cross
-  green; walls yellow; texts spread over the three colors / couleurs : Steve
-  rouge ; caisses bleues ; croix au sol vertes ; caisse posée verte ; murs
+- Colors: the Stevedore cross red; crates blue; target crosses green; a crate on its cross
+  green; walls yellow; texts spread over the three colors / couleurs : croix
+  Stevedore rouge ; caisses bleues ; croix au sol vertes ; caisse posée verte ; murs
   jaunes ; textes répartis sur les trois couleurs.
 - Presentation after the cartridge's title page: "IN" / "COLOR" (each letter
   in its color, rising and falling back one after the other, a shine, a

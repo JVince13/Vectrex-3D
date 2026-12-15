@@ -9,7 +9,7 @@
 ## Ce que c'est
 
 *Stevedore* (Graham Toal, 2020) est un jeu homebrew moderne pour Vectrex : le
-*Sokoban*, en noir et blanc. Steve le docker pousse les caisses jusqu'aux
+*Sokoban*, en noir et blanc. Le docker (stevedore) pousse les caisses jusqu'aux
 emplacements marqués de l'entrepôt. Ce programme fait tourner **votre propre
 copie de la cartouche, sans en modifier un seul octet**, dans un Vectrex émulé
 sur un PiTrex, et redessine tout ce qu'elle affiche **en couleurs** à travers le
@@ -90,7 +90,7 @@ sur la carte SD : il liste les fichiers lus.
   après l'autre, un reflet balaie le mot, puis **GAME BY G. TOAL** et **COLOR
   BY J.VINCE** s'écrivent dessous. N'importe quel bouton passe la
   présentation. Puis le jeu continue.
-- **Dans le jeu :** les commandes d'origine : le **joystick** déplace Steve ;
+- **Dans le jeu :** les commandes d'origine : le **joystick** déplace le docker ;
   **bouton 1** recommence le niveau, **bouton 2** passe au suivant ;
   **boutons 3 + 4** montrent la solution. Sur une image StevedoreMX, les
   **boutons 1 + 4** ramènent à son menu.
@@ -105,7 +105,7 @@ sur la carte SD : il liste les fichiers lus.
 
 ### Les couleurs
 
-La croix de Steve rouge ; les caisses bleues ; les croix au sol (où vont les
+La croix Stevedore rouge ; les caisses bleues ; les croix au sol (où vont les
 caisses) vertes ; une caisse posée sur sa croix devient verte ; les murs
 jaunes ; les textes répartis sur le rouge, le vert et le bleu.
 
