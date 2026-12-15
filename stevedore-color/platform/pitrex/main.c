@@ -1,8 +1,8 @@
-/* STEVEDORE COLOR - Copyright (C) 2026 Jerome V. (J.Vince)
+/* STEVEDORE (COLOR) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /*
- * STEVEDORE COLOR - PiTrex (Pi Zero 2, Malban's bare-metal environment) layer.
- * STEVEDORE COLOR's driver (itself WEB WARP 3D's and FORTRESS OF NARZOD 3D's),
+ * STEVEDORE (COLOR) - PiTrex (Pi Zero 2, Malban's bare-metal environment) layer.
+ * HYPERCHASE 3D's driver (itself WEB WARP 3D's and FORTRESS OF NARZOD 3D's),
  * colour only: no relief, the game at its own speed (50 pictures a second,
  * the latest one shown at each wheel turn).
  *
@@ -1350,22 +1350,22 @@ int main(int argc, char **argv)
        the top of the screen was seen as a red and a blue copy side by side) */
     MAX_CONSECUTIVE_DRAWS = 16;
     int ok = 0;
-    dprint("STEVEDORE COLOR v" HC3D_VERSION " - files read\r\n");
+    dprint("STEVEDORE (COLOR) v" HC3D_VERSION " - files read\r\n");
     for (int i = 0; ROMS[i] && !ok; i++) {
         int n = hal_load(ROMS[i], rom, sizeof rom);
         if (n >= 0) note_file(ROMS[i], n);
         if (is_stevedore(rom, n)) { rom_len = (unsigned)n; ok = 1; }
     }
     if (!ok) { dprint("searching vectrex/ :\r\n"); ok = scan_dir("vectrex", 1); }
-    if (!ok) { dprint("no Stevedore build found\r\n"); diag_save(); message("STEVEDORE COLOR V" HC3D_VERSION, "STEVEDORE ROM MISSING"); }
-    if (!find_bios() && !rom_from_emulator(bios)) { dprint("system ROM not found\r\n"); diag_save(); message("STEVEDORE COLOR V" HC3D_VERSION, "SYSTEM ROM MISSING"); }
+    if (!ok) { dprint("no Stevedore build found\r\n"); diag_save(); message("STEVEDORE (COLOR) V" HC3D_VERSION, "STEVEDORE ROM MISSING"); }
+    if (!find_bios() && !rom_from_emulator(bios)) { dprint("system ROM not found\r\n"); diag_save(); message("STEVEDORE (COLOR) V" HC3D_VERSION, "SYSTEM ROM MISSING"); }
     int r = ww3d_init(rom, rom_len, bios, psg_out);
     intro_init(psg_out);
     dprint("ROM kept: %u bytes, CRC %08X\r\n", rom_len, nz_crc32(rom, rom_len));
     dprint(r == 1 ? "ROM accepted\r\n" : "ROM refused\r\n");
     diag_save();
-    if (r == 0) message("STEVEDORE COLOR V" HC3D_VERSION, "UNKNOWN ROM VERSION");
-    if (r == 2) message("STEVEDORE COLOR V" HC3D_VERSION, "UNKNOWN SYSTEM ROM");
+    if (r == 0) message("STEVEDORE (COLOR) V" HC3D_VERSION, "UNKNOWN ROM VERSION");
+    if (r == 2) message("STEVEDORE (COLOR) V" HC3D_VERSION, "UNKNOWN SYSTEM ROM");
     calib_load();
     /* the final version writes no timing journal (stcollog.txt): nothing is
        written on the card but the settings (stcolor.ini, button 4 of the menu)

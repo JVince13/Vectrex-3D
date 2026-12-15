@@ -1,5 +1,5 @@
-# STEVEDORE COLOR - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 or later.
-# STEVEDORE COLOR for the PiTrex (Malban's bare-metal environment)
+# STEVEDORE (COLOR) - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 or later.
+# STEVEDORE (COLOR) for the PiTrex (Malban's bare-metal environment)
 #
 #   make PITREX_SDK=/path/to/pitrex-baremetal            (Pi Zero 2, default)
 #
