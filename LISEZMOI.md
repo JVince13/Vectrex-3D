@@ -77,7 +77,7 @@ la [licence GNU GPL](LICENSE).
   roue du 3D Imager est pilotée.
 - **GCE / Milton Bradley** : le Vectrex, le 3D Imager, *Narrow Escape* et les
   jeux.
-- **Graham Toal** : *Stevedore* (Stevedore Color est publié avec son accord).
+- **Graham Toal** : *Stevedore* (Stevedore (color) est publié avec son accord).
 - **Madtronix** : pour avoir fait revenir le 3D Imager.
 - Les auteurs des bibliothèques incluses dans le SDK de Malban, et le projet
   xPack (compilateur ARM).
