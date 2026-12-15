@@ -1,7 +1,7 @@
-/* STEVEDORE COLOR - Copyright (C) 2026 Jerome V. (J.Vince)
+/* STEVEDORE (COLOR) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /*
- * STEVEDORE COLOR - core: emulation glue, capture, classification, colours
+ * STEVEDORE (COLOR) - core: emulation glue, capture, classification, colours
  * and the 6-sector renderer for the 3D Imager wheel (colour only, no relief:
  * both eyes see the same picture).
  *

@@ -1,7 +1,7 @@
-/* STEVEDORE COLOR - Copyright (C) 2026 Jerome V. (J.Vince)
+/* STEVEDORE (COLOR) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /*
- * ww3d.h - STEVEDORE COLOR: platform independent core (the names are
+ * ww3d.h - STEVEDORE (COLOR): platform independent core (the names are
  * WEB WARP 3D's, from which it grew).
  *
  * The untouched Stevedore ROM (any build) runs in an emulated Vectrex (vxm_vecx.c).

@@ -1,7 +1,7 @@
-/* STEVEDORE COLOR - Copyright (C) 2026 Jerome V. (J.Vince)
+/* STEVEDORE (COLOR) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /*
- * intro.c - the "in COLOR" page of STEVEDORE COLOR, shown once the wheel
+ * intro.c - the "in COLOR" page of STEVEDORE (COLOR), shown once the wheel
  * has locked, before the cartridge starts (its own title page follows).
  * The presentation of HYPERCHASE 3D (WEB WARP 3D's, FORTRESS OF NARZOD 3D's)
  * without its "in 3D" part, and flat (this program has no relief):
