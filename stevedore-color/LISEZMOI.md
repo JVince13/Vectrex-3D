@@ -1,4 +1,4 @@
-# Stevedore Color
+# Stevedore (color)
 
 **La couleur pour le Vectrex, à partir de la cartouche d'origine, non modifiée.**
 
