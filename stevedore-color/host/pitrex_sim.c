@@ -1,4 +1,4 @@
-/* STEVEDORE COLOR - Copyright (C) 2026 Jerome V. (J.Vince)
+/* STEVEDORE (COLOR) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 int dbg_intro;
 /* Host simulation of the PiTrex layer: the real platform/pitrex/main.c and
