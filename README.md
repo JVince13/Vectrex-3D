@@ -52,8 +52,9 @@ Downloads are on the [Releases page](https://github.com/JVince13/vectrex-3D/rele
 
 ## Rights and disclaimer
 
-Free, non-commercial fan projects, **not affiliated** with GCE, Milton Bradley, Namco,
-Paramount or any owner of rights in the Vectrex or its games. The games and the Vectrex
+This project is a free, open-source, non-commercial software tool designed for hardware preservation and stereoscopic display experimentation on Vectrex hardware via PiTrex. No copyrighted ROMs, BIOS files, or commercial game assets are included in this repository or its releases. Users must supply their own legally obtained game dumps.
+
+All product names, trademarks, and registered trademarks are the property of their respective owners (including Neo Retro, Bandai Namco Entertainment, and others) and are used strictly for identification and compatibility purposes. This project is not affiliated with, endorsed by, or sponsored by any of these entities. The games and the Vectrex
 system ROM belong to their owners: **never share them here.** Code under the
 **GNU GPL version 3 or later** ([LICENSE](LICENSE)).
 
