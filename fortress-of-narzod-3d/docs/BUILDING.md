@@ -1,4 +1,4 @@
-# Building Fortress of Narzod 3D / Compiler Fortress of Narzod 3D
+# Building Fortress of Narzod (in 3D) / Compiler Fortress of Narzod (in 3D)
 
 For developers only: players just need `nz3d.img` from the Releases page.
 Réservé aux développeurs : les joueurs n'ont besoin que de `nz3d.img` (page *Releases*).
@@ -22,9 +22,9 @@ L'empreinte de chaque `nz3d.img` publié est dans le CHANGELOG.
 
 | folder | content |
 |---|---|
-| `core/` | the emulator (from *vecx*), the capture of the game's vectors, colors and depth, the presentation / l'émulateur, la capture, couleurs et relief, la présentation |
+| `core/` | the emulator (from *vecx*), the capture of the game's vectors, colors and depth, the title page / l'émulateur, la capture, couleurs et relief, la page de titre |
 | `platform/pitrex/` | the wheel driver, the menu, the test pattern, the SD card / le pilote de la roue, le menu, la mire, la carte SD |
 | `host/` | PC simulators used for the measurements (see [host/README.md](../host/README.md)) / simulateurs PC |
-| `docs/alt-logos/` | the two other “3D” logo animations, to put in place of `core/intro.c` / les deux autres logos 3D |
+
 
 Never add a ROM (game or console) to the repository. / N'ajoutez jamais de ROM au dépôt.

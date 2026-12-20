@@ -1,6 +1,6 @@
-/* WEB WARS 3D/WEB WARP 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* WEB WARS (IN 3D)/WEB WARP (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
-/* Deals the trophy room's colours in advance (Web Warp 3D): for many random
+/* Deals the trophy room's colours in advance (Web Warp (in 3D)): for many random
    seeds, the 20 colours are placed so that touching trophies have distant
    hues and each colour of the disc gets a load fitting its time; the best
    rooms are written as core/trophy_deals.h. Needs the cartridge (for the

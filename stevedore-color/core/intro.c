@@ -3,7 +3,7 @@
 /*
  * intro.c - the "in COLOR" page of STEVEDORE (COLOR), shown once the wheel
  * has locked, before the cartridge starts (its own title page follows).
- * The presentation of HYPERCHASE 3D (WEB WARP 3D's, FORTRESS OF NARZOD 3D's)
+ * The presentation of HYPERCHASE (IN 3D) (WEB WARP (IN 3D)'s, FORTRESS OF NARZOD (IN 3D)'s)
  * without its "in 3D" part, and flat (this program has no relief):
  *   "IN" / COLOR, each letter of COLOR in its own colour of the wheel:
  *   C red, O yellow, L green, O blue, R pink; they spin, a shine sweeps
@@ -69,7 +69,7 @@ static uint8_t last_buttons;
 #define T_SPARK1    (T_SPARK0 + 14)                  /* ... 0.6 s */
 #define T_SIGN      T_SPARK1                         /* who made what, under COLOR, once its show is over (the red sector is full until then) */
 
-/* logo (Web Warp 3D's own values are for its own, smaller "3D"; Narzod's
+/* logo (Web Warp (in 3D)'s own values are for its own, smaller "3D"; Narzod's
    logo is meant to come further out of the screen) */
 #define SCAL1     74.0f
 #define SCAL_FAR  26.0f
@@ -287,7 +287,7 @@ static void title(int nchars)
 }
 
 /* the cartridge's title page, as the console shows it (and as for
-   FORTRESS OF NARZOD 3D): WEB WARP in blue, the copyright line under it in
+   FORTRESS OF NARZOD (IN 3D)): WEB WARP in blue, the copyright line under it in
    green ('g' is the console's (c) sign), each centred, flat, while the
    cartridge's own tune plays */
 
@@ -464,7 +464,7 @@ static void screen1(void)
     }
 }
 
-/* raster text (Web Warp 3D's text()), centred on (cx, cy) */
+/* raster text (Web Warp (in 3D)'s text()), centred on (cx, cy) */
 static void rtext(col_t c, const char *str, float cx, float cy, float cw, float ch, int fill,
                   int nchars, int rows, float d, int z)
 {

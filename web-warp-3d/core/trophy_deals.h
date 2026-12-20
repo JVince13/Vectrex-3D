@@ -1,4 +1,4 @@
-/* WEB WARS 3D/WEB WARP 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* WEB WARS (IN 3D)/WEB WARP (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /* 256 trophy rooms dealt in advance by tools/dealgen.c: neighbours
    with distant hues, load per colour of the disc at most 2.25 lines

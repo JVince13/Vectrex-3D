@@ -1,4 +1,4 @@
-# Building Pole Position 3D / Compiler Pole Position 3D
+# Building Pole Position (in 3D) / Compiler Pole Position (in 3D)
 
 For developers only: players just need `pp3d.img` from the Releases page.
 Réservé aux développeurs : les joueurs n'ont besoin que de `pp3d.img` (page *Releases*).
@@ -23,7 +23,7 @@ L'empreinte de chaque `pp3d.img` publié est dans le CHANGELOG.
 
 | folder | content |
 |---|---|
-| `core/` | the emulator (from *vecx*), the capture of the game's vectors, colors and depth, the panel's digits, the presentation and the DISPLAY page / l'émulateur, la capture, couleurs et relief, les chiffres du tableau de bord, la présentation et la page DISPLAY |
+| `core/` | the emulator (from *vecx*), the capture of the game's vectors, colors and depth, the panel's digits, the title and DISPLAY pages / l'émulateur, la capture, couleurs et relief, les chiffres du tableau de bord, les pages de titre et DISPLAY |
 | `platform/pitrex/` | the wheel driver, the menu, the test pattern, the log, the SD card / le pilote de la roue, le menu, la mire, le journal, la carte SD |
 | `host/` | PC simulators used for the measurements (see [host/README.md](../host/README.md)) / simulateurs PC |
 | `docs/ROM-MAP.md` | what the port relies on in the cartridge (drawing sites, objects) / ce que le portage utilise dans la cartouche |

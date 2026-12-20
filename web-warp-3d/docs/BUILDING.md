@@ -1,4 +1,4 @@
-# Building Web Wars 3D/Web Warp 3D / Compiler Web Wars 3D/Web Warp 3D
+# Building Web Wars (in 3D)/Web Warp (in 3D) / Compiler Web Wars (in 3D)/Web Warp (in 3D)
 
 For developers only: players just need `ww3d.img` from the Releases page.
 Réservé aux développeurs : les joueurs n'ont besoin que de `ww3d.img` (page *Releases*).
@@ -35,7 +35,7 @@ gcc -O2 -DWW_DEALGEN -o dealgen tools/dealgen.c core/ww3d.c core/intro.c core/fo
 
 | folder | content |
 |---|---|
-| `core/` | the emulator (from *vecx*), the capture of the game's vectors, colors and depth, the trophy room, the presentation and the COLORS page / l'émulateur, la capture, couleurs et relief, la salle des trophées, la présentation et la page COLORS |
+| `core/` | the emulator (from *vecx*), the capture of the game's vectors, colors and depth, the trophy room, the title and COLORS pages / l'émulateur, la capture, couleurs et relief, la salle des trophées, les pages de titre et COLORS |
 | `platform/pitrex/` | the wheel driver, the menu, the test pattern, the log, the SD card / le pilote de la roue, le menu, la mire, le journal, la carte SD |
 | `host/` | PC simulators used for the measurements (see [host/README.md](../host/README.md)) / simulateurs PC |
 | `docs/ROM-MAP.md` | what the port relies on in the cartridge (drawing sites, objects) / ce que le portage utilise dans la cartouche |

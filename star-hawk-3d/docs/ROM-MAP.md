@@ -1,4 +1,4 @@
-<!-- STAR HAWK 3D - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 ou ulterieure. -->
+<!-- STAR HAWK (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 ou ulterieure. -->
 # Star Hawk (1982, GCE) — what the port relies on
 
 Cartridge image: 4096 bytes, CRC32 `4DE1F06B`. The image is never modified:
@@ -57,7 +57,7 @@ usually have at that height (14 − y / 1000, measured over whole games: about
 landscape minus 600;
 the end of a beam at the sight takes the sight's depth. The program jumping
 back to the console's start (`$F000`–`$F0FF`, GAME OVER goes to `$F06C`) is
-a first start again: title page, presentation. The convergence of the menu
+a first start again: title page. The convergence of the menu
 (−5..+5, 300 a step) moves all of the game but the texts by the same amount;
 the relief level (0..10, 8 = as above) scales everything, the zoom's share
 included.

@@ -1,4 +1,4 @@
-# Pole Position 3D
+# Pole Position (in 3D)
 
 **Relief stéréoscopique et couleurs pour le Vectrex, à partir de la cartouche d'origine, non modifiée.**
 
@@ -64,7 +64,7 @@ Téléchargez `POLEPOSITION3D_PiTrex_v0.9.1.zip` sur la page
 3. Démarrez le PiTrex et choisissez **GS BASIC** (ou l'entrée empruntée) dans
    son menu.
 4. Calage de la roue : tant qu'il n'y a pas de `pp3d.ini`, le programme reprend
-   celui d'*Hyperchase 3D* (`hc3d.ini`), sinon celui de *Fortress of Narzod
+   celui d'*Hyperchase (in 3D)* (`hc3d.ini`), sinon celui de *Fortress of Narzod
    3D* (`nz3d.ini`) s'il est
    sur la carte : même casque, même roue. Sinon, utilisez la mire ci-dessous.
 
@@ -83,8 +83,7 @@ sur la carte SD : il liste les fichiers lus et la raison de leur refus.
 ## Jouer
 
 - La roue prend sa vitesse pendant que la page de titre de la cartouche
-  s'affiche ; sa musique démarre une fois la roue stable. Puis la présentation
-  (*in 3D… and in color*), puis la page **DISPLAY**.
+  s'affiche ; sa musique démarre une fois la roue stable. Puis la page **DISPLAY**.
 - **La page DISPLAY** propose deux affichages ; une flèche verte montre le
   choix, et la ligne choisie passe en vert (l'autre est en rouge) :
   - **COLOR+** (par défaut) : la montagne enneigée, flancs orange et neige
@@ -92,10 +91,8 @@ sur la carte SD : il liste les fichiers lus et la raison de leur refus.
   - **3D IMAGER BOX** : toute la montagne en vert, comme sur la boîte du
     3D Imager.
 
-  Joystick **haut / bas** pour changer, **bouton 4** pour lancer la course. Le
-  bouton 4 lance aussi la course tout de suite pendant la présentation, en
-  COLOR+ ; un autre bouton mène directement à la page DISPLAY. L'affichage se
-  choisit seulement là, avant chaque partie.
+  Joystick **haut / bas** pour changer, **bouton 4** pour lancer la course.
+  L'affichage se choisit seulement là, avant chaque partie.
 - **En jeu :** les commandes d'origine : joystick pour diriger, **bouton 1**
   première, **bouton 2** seconde, **bouton 3 ou 4** accélérer.
 - **Boutons 1 et 2 ensemble** (appuyez sur les deux, puis relâchez), même en
@@ -199,8 +196,7 @@ En général, on le fait une fois. Recommencez si les couleurs bavent.
 
 ## Crédits
 
-- **Jerome V. (J.Vince)** : l'idée, la direction artistique (couleurs, relief,
-  présentation, page DISPLAY), le code, tous les essais sur la console, toutes
+- **Jerome V. (J.Vince)** : l'idée, la direction artistique (couleurs, relief, page DISPLAY), le code, tous les essais sur la console, toutes
   les décisions.
 - **Malban** : le SDK bare-metal du PiTrex, la routine des textes, l'émulateur
   dont la ROM système est reprise, et de nombreux exemples.
@@ -214,9 +210,9 @@ En général, on le fait une fois. Recommencez si les couleurs bavent.
 - **Madtronix** : pour avoir fait revivre le 3D Imager.
 - Les auteurs des bibliothèques incluses dans le SDK de Malban, et le projet
   xPack (compilateur ARM).
-- Les précédents projets 3D PiTrex du même auteur (*Hyperchase 3D*, *Fortress of
-  Narzod 3D*, *Star Trek 3D/Star Ship 3D*), d'où viennent le pilote de la
-  roue, l'animation du logo, le menu de réglage et la signature.
+- Les précédents projets 3D PiTrex du même auteur (*Hyperchase (in 3D)*, *Fortress of
+  Narzod (in 3D)*, *Star Ship (in 3D)*), d'où viennent le pilote de la
+  roue et le menu de réglage.
 - Toute la communauté Vectrex qui fait vivre cette machine.
 
 ## Droits

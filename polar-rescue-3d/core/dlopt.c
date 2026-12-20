@@ -1,7 +1,7 @@
-/* POLAR RESCUE 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* POLAR RESCUE (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * Licence : GNU GPL version 3 ou ulterieure. */
 /*
- * WEB WARP 3D - display list optimiser ("draw faster, game at normal speed")
+ * WEB WARP (IN 3D) - display list optimiser ("draw faster, game at normal speed")
  *
  * The game keeps running at its own 50 Hz in the emulator; only the way its
  * picture is redrawn changes. Every sector list is rewritten so that the beam

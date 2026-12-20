@@ -1,7 +1,7 @@
-/* HYPERCHASE 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* HYPERCHASE (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /*
- * sim.c - host test bench for the WEB WARP 3D core: runs the ROM with a
+ * sim.c - host test bench for the WEB WARP (IN 3D) core: runs the ROM with a
  * scripted joystick, composes a wheel turn every 1/22 s and writes
  * pictures of both eyes in the wheel's colours (PPM).
  *

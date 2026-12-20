@@ -1,8 +1,8 @@
-/* HYPERCHASE 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* HYPERCHASE (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /*
- * HYPERCHASE 3D - PiTrex (Pi Zero 2, Malban's bare-metal environment) layer.
- * WEB WARP 3D's driver (release 16, itself FORTRESS OF NARZOD 3D's release 33), with
+ * HYPERCHASE (IN 3D) - PiTrex (Pi Zero 2, Malban's bare-metal environment) layer.
+ * WEB WARP (IN 3D)'s driver (release 16, itself FORTRESS OF NARZOD (IN 3D)'s release 33), with
  * two wheels (Mine Storm, Narrow Escape) and one game picture per turn.
  *
  * One core does everything, in step with the 3D Imager wheel:
@@ -304,8 +304,8 @@ static void target_update(void)
     uint32_t now = v_micros();
     if (need >= held || now - held_at > 4000000u) { held = need; held_at = now; }
     need = held;
-    /* the title and the presentation at a steady 22 turns a second, as in
-       WEB WARP 3D and FORTRESS OF NARZOD 3D: its pictures change a lot from
+    /* the title at a steady 22 turns a second, as in
+       WEB WARP (IN 3D) and FORTRESS OF NARZOD (IN 3D): its pictures change a lot from
        one second to the next (the "3D" logo is heavy, all in blue), and a
        wheel that kept changing speed for them was seen with stray red
        lines on the logo (blue lines drawn while the other eye was in its
@@ -325,7 +325,7 @@ static void target_update(void)
 /* ------------------------------------------------------------------ */
 /* where the right-blue sector starts after the index edge, in tenths of a
    degree of wheel turn: an angle, so it stays right at any speed */
-static int32_t phase_dd = -77;   /* the value found with the mire on Narzod 3D: R -7.7 deg */
+static int32_t phase_dd = -77;   /* the value found with the mire on Narzod (in 3D): R -7.7 deg */
 /* the left eye's colours, in tenths of a degree, relative to half a turn
    after the right eye's: on a headset whose disc is not exactly centred
    between the eyes they do not come exactly 180 degrees later, and no
@@ -337,9 +337,9 @@ static void calib_load(void)
     FILE *f = fopen("hc3d.ini", "r");
     if (!f) {
         /* no settings of its own yet: the wheel calibration set for
-           Fortress of Narzod 3D (same headset, same disc, same driver, same
+           Fortress of Narzod (in 3D) (same headset, same disc, same driver, same
            file layout: phase, relief, left eye) */
-        FILE *g = fopen("ww3d.ini", "r");       /* Web Warp 3D's, else Narzod 3D's */
+        FILE *g = fopen("ww3d.ini", "r");       /* Web Warp (in 3D)'s, else Narzod (in 3D)'s */
         if (!g) g = fopen("nz3d.ini", "r");
         if (!g) return;
         char b[32] = { 0 };
@@ -354,7 +354,7 @@ static void calib_load(void)
     if (fgets(buf, sizeof buf, f)) { int r = atoi(buf); if (r >= 0 && r <= 10) ww3d_relief = r; }
     if (fgets(buf, sizeof buf, f)) { int e = atoi(buf); if (e >= -150 && e <= 150) eye_dd = e; }
     if (fgets(buf, sizeof buf, f)) { (void)atoi(buf); ww3d_set_wheel(WHEEL_NARROW); }   /* Narrow Escape only: the line is kept for the file's format */
-    /* 5th line (as STAR SHIP 3D): the convergence */
+    /* 5th line (as STAR SHIP (IN 3D)): the convergence */
     if (fgets(buf, sizeof buf, f)) { int c = atoi(buf); if (c >= -5 && c <= 5) ww3d_conv = c; }
     fclose(f);
 }
@@ -379,7 +379,7 @@ static unsigned rom_len;
    down) is not cut always at the same place: the next turn starts where
    this one stopped, so every line still shows, less often */
 /* ------------------------------------------------------------------ */
-/*  text: one shift-register sweep per pixel row (Web Warp 3D, as is) */
+/*  text: one shift-register sweep per pixel row (Web Warp (in 3D), as is) */
 /* ------------------------------------------------------------------ */
 /* a character cell lasts 36 cycles and a pixel 2 (the shift register),
    as in the system's own print loop: same letters as the original */
@@ -960,7 +960,7 @@ static void read_input(input_t *in, int *calibrating, int *quit_hold)
                half a second (one step every 2 turns, about 1 degree a
                second). The paused picture behind shows the effect at once */
             /* joystick up / down outside the mire: the convergence (as STAR
-               SHIP 3D), the whole game further back (up) or nearer (down),
+               SHIP (IN 3D)), the whole game further back (up) or nearer (down),
                one step a push; held, it repeats after half a second */
             if (!test_mode) {
                 int cd = in->jy > 60 ? 1 : in->jy < -60 ? -1 : 0;
@@ -1082,7 +1082,7 @@ static void menu_overlay(turn_t *T, int relief, int mire)
     /* over the gauge, - and + at its ends */
     char buf[24]; snprintf(buf, sizeof buf, "-  3D %d  +", relief);
     dl_text(T, BLUE, buf, 99, -5200, -12900, 900, 1400, 1, 7, D, 127);
-    /* under the gauge, the convergence (joystick up / down), as STAR SHIP 3D */
+    /* under the gauge, the convergence (joystick up / down), as STAR SHIP (IN 3D) */
     snprintf(buf, sizeof buf, "CONV %s%d", ww3d_conv > 0 ? "+" : "", ww3d_conv);
     dl_text(T, BLUE, buf, 99, -3600, -10300, 900, 1400, 1, 7, D, 127);
     ww3d_text_prio = 0;
@@ -1245,7 +1245,7 @@ static int find_bios(void)
 }
 
 /* a message on the screen, until the four buttons are held (back to the
-   menu). Drawn as Web Warp 3D does it (raster text, pipeline). The wheel is
+   menu). Drawn as Web Warp (in 3D) does it (raster text, pipeline). The wheel is
    stopped: the text is seen without the headset. */
 /* ---- diagnosis: what was found on the card, in ww3drom.txt -------------- */
 static char diag[4096];
@@ -1274,13 +1274,12 @@ static turn_t TT[2];      /* drawn this turn / being composed for the next */
 
 /* No wheel (no index at all after 4 s of drive): the plain game, as on a
    Vectrex without the headset: 50 frames a second, everything in one colour
-   and one eye (no relief), no intro, no menu. The four buttons still go
+   and one eye (no relief), no menu. The four buttons still go
    back to the PiTrex menu */
 static void flat_game(turn_t *T)
 {
     motor(0);
     ww3d_flat = 1; ww3d_relief = 0;
-    if (ww3d_stage() == 1) ww3d_skip_intro();
     sound_ok = 1; psg_restore();
     input_t in = { 0, 0, 0 };
     int cal = 0, qh = 0;
@@ -1315,21 +1314,21 @@ int main(int argc, char **argv)
        the top of the screen was seen as a red and a blue copy side by side) */
     MAX_CONSECUTIVE_DRAWS = 16;
     int ok = 0;
-    dprint("HYPERCHASE 3D v" HC3D_VERSION " - files read\r\n");
+    dprint("HYPERCHASE (IN 3D) v" HC3D_VERSION " - files read\r\n");
     for (int i = 0; ROMS[i] && !ok; i++) {
         int n = hal_load(ROMS[i], rom, sizeof rom);
         if (n >= 0) note_file(ROMS[i], n);
         if (n == 4096 && !memcmp(rom + 0x11, GAME_TITLE, 10)) { rom_len = (unsigned)n; ok = 1; }
     }
     if (!ok) { dprint("searching vectrex/ :\r\n"); ok = scan_dir("vectrex", 1); }
-    if (!ok) { dprint("no Hyperchase ROM found\r\n"); diag_save(); message("HYPERCHASE 3D V" HC3D_VERSION, "HYPERCHASE ROM MISSING"); }
-    if (!find_bios() && !rom_from_emulator(bios)) { dprint("system ROM not found\r\n"); diag_save(); message("HYPERCHASE 3D V" HC3D_VERSION, "SYSTEM ROM MISSING"); }
+    if (!ok) { dprint("no Hyperchase ROM found\r\n"); diag_save(); message("HYPERCHASE (IN 3D) V" HC3D_VERSION, "HYPERCHASE ROM MISSING"); }
+    if (!find_bios() && !rom_from_emulator(bios)) { dprint("system ROM not found\r\n"); diag_save(); message("HYPERCHASE (IN 3D) V" HC3D_VERSION, "SYSTEM ROM MISSING"); }
     int r = ww3d_init(rom, rom_len, bios, psg_out);
     dprint("ROM kept: %u bytes, CRC %08X (expected 4BB13472)\r\n", rom_len, nz_crc32(rom, rom_len < 4096 ? rom_len : 4096));
     dprint(r == 1 ? "ROM accepted\r\n" : "ROM refused\r\n");
     diag_save();
-    if (r == 0) message("HYPERCHASE 3D V" HC3D_VERSION, "UNKNOWN ROM VERSION");
-    if (r == 2) message("HYPERCHASE 3D V" HC3D_VERSION, "UNKNOWN SYSTEM ROM");
+    if (r == 0) message("HYPERCHASE (IN 3D) V" HC3D_VERSION, "UNKNOWN ROM VERSION");
+    if (r == 2) message("HYPERCHASE (IN 3D) V" HC3D_VERSION, "UNKNOWN SYSTEM ROM");
     calib_load();
     /* the final version writes no timing journal (hc3dlog.txt): nothing is
        written on the card but the settings (hc3d.ini, button 4 of the menu)

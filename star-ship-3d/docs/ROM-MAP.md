@@ -1,4 +1,4 @@
-<!-- STAR TREK 3D/STAR SHIP 3D - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 ou ulterieure. -->
+<!-- STAR SHIP (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 ou ulterieure. -->
 # Star Ship (1982, GCE) — what the port relies on
 
 Cartridge image: 4096 bytes, CRC32 `7967A8CB`. The image is never modified:
@@ -10,8 +10,7 @@ values while the game draws, found with `tools/trace_ss.c`), never patched.
 - `$0042`: `Select_Game` (PLAYER / GAME page).
 - Frame: `$0441` → `Wait_Recal`; the game's display list starts at `$0310`.
 - `$0129`: `LBNE $0049` — a new game goes back to `$0049`; `$0133`:
-  `LBEQ $F000` — the cartridge restarts the console (the port shows its
-  presentation again).
+  `LBEQ $F000` — the cartridge restarts the console (the port shows its title page again).
 
 ## Drawing sites → object
 | cart address (JSR) | object | colour | depth |

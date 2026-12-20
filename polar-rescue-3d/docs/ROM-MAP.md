@@ -1,4 +1,4 @@
-<!-- POLAR RESCUE 3D - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 ou ulterieure. -->
+<!-- POLAR RESCUE (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 ou ulterieure. -->
 # Polar Rescue (1983, GCE) — what the port relies on
 
 Cartridge image: 8192 bytes, two versions known. The image is never modified:
@@ -65,8 +65,7 @@ The relief level (0..10, 8 = as above) scales everything; the convergence
 
 ## Buttons
 Button 1: sonar; 2 and 3: speed; 4: fire. The program jumping back to the
-console's start (`$F000`–`$F0FF`) is a first start again: title page,
-presentation.
+console's start (`$F000`–`$F0FF`) is a first start again: title page.
 
 ## The wheel
 Narrow Escape wheel as Vide models it: per eye blue 60°, green 64°, red 56°,

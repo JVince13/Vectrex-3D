@@ -1,4 +1,4 @@
-# Star Hawk 3D
+# Star Hawk (in 3D)
 
 **Stereoscopic relief and colors for the Vectrex, from the original, unmodified cartridge.**
 
@@ -73,9 +73,8 @@ the SD card: it lists the files read and why they were refused.
 ## Playing
 
 - The wheel comes up to speed while the cartridge's title page is shown; its
-  tune starts once the wheel is steady. Then the presentation (*in 3D… and in
-  color*, signed "3D BY J.VINCE"), then the cartridge's PLAYER / GAME page and
-  the game. Any button skips the presentation.
+  tune starts once the wheel is steady. Then the cartridge's PLAYER / GAME
+  page and the game.
 - **In the game:** the original controls: joystick to move the sight,
   **button 4** to fire.
 - **Buttons 1 and 2 together** (press both, then let go): pause and settings
@@ -166,8 +165,8 @@ Usually this is done once. Do it again if colors bleed.
 
 ## Credits
 
-- **Jerome V. (J.Vince)**: the idea, the art direction (colors, relief,
-  presentation), the code, all the tests on the console, every decision.
+- **Jerome V. (J.Vince)**: the idea, the art direction (colors,
+  relief), the code, all the tests on the console, every decision.
 - **Malban**: the PiTrex bare-metal SDK, the text routine, the emulator the
   system ROM is taken from, and many examples.
 - **OmberTech**: the PiTrex hardware.
@@ -180,10 +179,9 @@ Usually this is done once. Do it again if colors bleed.
 - **Madtronix**: for bringing the 3D Imager back to life.
 - The authors of the libraries included in Malban's SDK, and the xPack project
   (ARM compiler).
-- The same author's other PiTrex 3D projects (*Star Trek 3D/Star Ship 3D*,
-  *Pole Position 3D*, *Hyperchase 3D*, *Fortress of Narzod 3D*), where the
-  wheel driver, the presentation, the settings menu and the signature come
-  from.
+- The same author's other PiTrex 3D projects (*Star Ship (in 3D)*,
+  *Pole Position (in 3D)*, *Hyperchase (in 3D)*, *Fortress of Narzod (in 3D)*), where the
+  wheel driver and the settings menu come from.
 - The whole Vectrex community that keeps this machine alive.
 
 ## Rights

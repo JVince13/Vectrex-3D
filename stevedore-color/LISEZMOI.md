@@ -170,7 +170,7 @@ On le fait en général une fois. À refaire si les couleurs bavent.
 - **Madtronix** : pour avoir fait revivre le 3D Imager.
 - Les auteurs des bibliothèques du SDK de Malban, et le projet xPack
   (compilateur ARM).
-- Les précédents projets 3D du même auteur pour le PiTrex (*Hyperchase 3D* et
+- Les précédents projets 3D du même auteur pour le PiTrex (*Hyperchase (in 3D)* et
   les autres jeux de cette série), d'où viennent le pilote de la roue, la
   présentation et le menu de réglage.
 - Toute la communauté Vectrex qui fait vivre cette machine.

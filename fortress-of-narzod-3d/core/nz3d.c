@@ -1,7 +1,7 @@
-/* FORTRESS OF NARZOD 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* FORTRESS OF NARZOD (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * Licence : GNU GPL version 3 ou ulterieure. */
 /*
- * nz3d.c - FORTRESS OF NARZOD 3D core: runs the untouched ROM, captures and
+ * nz3d.c - FORTRESS OF NARZOD (IN 3D) core: runs the untouched ROM, captures and
  * classifies its vectors, and composes the six wheel phases of a turn.
  * GPLv3.
  */
@@ -10,7 +10,6 @@
 #include "nz3d.h"
 #include "vxm.h"
 #include "e6809.h"
-#include "intro.h"
 
 /* ---- the ROM --------------------------------------------------------- */
 #define ROM_LEN   8135u              /* significant bytes of the cartridge */
@@ -126,7 +125,7 @@ static unsigned A_SPRCNT = 0x14A0, A_XCITY = 0x16D1, A_XBCKSC = 0x16C1;
 static int mtn_depth;                 /* >0: drawing the mountains (XBCKSC, "fortress landscape") */
 static unsigned A_IDUFFY = 0x10000, A_GATE33 = 0x10000;   /* the little spire on the last gate */
 static int spire_depth;               /* >0: drawing it (IDUFFY with X = GATE33) */
-static int stage;                    /* see nz3d_in_intro */
+static int stage;                    /* see nz3d_stage */
 static uint32_t title_cyc;
 static int title_go;                 /* the cartridge's title screen is on */
 static psg_out_fn psg_fwd;
@@ -175,7 +174,7 @@ static int classify(void)
 typedef struct { int16_t x0, y0, x1, y1; uint8_t z, cls; uint16_t grp; } item_t;
 typedef struct {
     int16_t x, y; int8_t h; uint8_t w, z, score, msg, sel; char s[34];
-    /* the dots Print_Str drew for it (Web Warp 3D's text_from_dots) */
+    /* the dots Print_Str drew for it (Web Warp (in 3D)'s text_from_dots) */
     int32_t minx, ytop, ybot, dot; int ndots; uint8_t zmax;
 } ctext_t;
 #define MAXIT 1400
@@ -309,7 +308,7 @@ static void on_pc(unsigned pc, unsigned s)
             }
             in_text = 1; text_depth = csn;
     }
-    if (stage == 0 && pc == A_ENTRY) { if (nz3d_flat) stage = 2; else { stage = 1; intro_start(); vxm_halt = 1; } }
+    if (stage == 0 && pc == A_ENTRY) stage = 2;          /* the title page goes straight on to the game */
     if (pc == A_FIELD || pc == A_KILL10) in_game = 1;
     else if (pc == A_ENTRY || pc == A_GAME1) in_game = 0;
     /* GAME1 + $0C: JSR SELOPT ($F7A9), the console's PLAYER / GAME page;
@@ -337,8 +336,7 @@ int nz3d_disp_near = -3100, nz3d_disp_far = 3200;   /* "sort de l'ecran" asked f
 int nz3d_last_counts[PH_N];
 
 /* 0: the console starts the cartridge (its title tune plays; its VECTREX
-      screen is replaced by the title, typed); 1: "in 3D" and "and in
-      COLOR" (the game waits at its entry); 2: the game */
+      screen is not shown, the cartridge's title page is); 2: the game */
 
 int nz3d_in_intro(void) { return stage < 2; }
 void nz3d_skip_intro(void) { stage = 2; }
@@ -406,7 +404,6 @@ int nz3d_init(const uint8_t *rom, unsigned romlen, const uint8_t *bios, psg_out_
 #endif
     cart = rom; psg_out = psg;
     font_init(bios);
-    intro_init(psg);
     vxm_on_line = on_line_cls;
     vxm_on_zero = on_zero;
     psg_fwd = psg; vxm_on_psg = psg_gate;
@@ -424,11 +421,6 @@ int nz3d_init(const uint8_t *rom, unsigned romlen, const uint8_t *bios, psg_out_
 
 void nz3d_run(uint32_t cycles, const input_t *in)
 {
-    static int hold_buttons;
-    if (stage == 1) {
-        if (!intro_run(cycles, in)) { stage = 2; hold_buttons = 1; }
-        return;                       /* the game waits at its entry */
-    }
     if (stage == 0) {
         vxm_set_input(0, 0, 0);
         /* the console's VECTREX screen: not shown, not heard, run fast;
@@ -438,10 +430,7 @@ void nz3d_run(uint32_t cycles, const input_t *in)
         vxm_run((long)cycles);
         return;
     }
-    /* the button that skipped the intro must not also answer the game's
-       PLAYER / GAME screen (it vanished at once): nothing until released */
-    if (hold_buttons && !(in->buttons & 0x0f)) hold_buttons = 0;
-    vxm_set_input(hold_buttons ? 0 : in->buttons, in->jx, in->jy);
+    vxm_set_input(in->buttons, in->jx, in->jy);
     /* the PLAYER / GAME page stays until the player starts (button 4): the
        console's own time-out ($C82F, counted down each frame, about 5 s)
        is kept from running out */
@@ -461,7 +450,7 @@ void dl_add(dlist_t *d, int x0, int y0, int x1, int y1, int z)
 #define Y_NEAR (-15000)
 #define Y_FAR  (12000)
 int nz3d_relief = 8;                 /* 0..10, set from the in-game menu */
-int nz3d_conv = 0;                   /* -5..+5, the menu's convergence (as in STAR SHIP 3D): the whole
+int nz3d_conv = 0;                   /* -5..+5, the menu's convergence (as in STAR SHIP (IN 3D)): the whole
                                         game moved back (+) or forward (-), CONV_STEP a step, times
                                         the relief; the texts (score, messages) stay on the screen */
 #define CONV_STEP 300
@@ -501,7 +490,7 @@ static const uint8_t COLOUR[C_ALL][3] = {
     [C_CITYK]  = { 0, 16, 0 },           /* the city in the last fight: green (was sky blue, 16,11,0: blue had no time left for its texts) */
 };
 
-/* the dots of one Print_Str, back to a raster text item (Web Warp 3D's
+/* the dots of one Print_Str, back to a raster text item (Web Warp (in 3D)'s
    text_from_dots): the rows are the distinct y of its dots, a dot is the
    shortest dash, a character cell is 18 dots (the system's print loop), the
    left edge is found from the leftmost lit pixel of the string in the font */
@@ -616,7 +605,6 @@ void nz3d_compose(turn_t *T)
     for (int p = 0; p < PH_N; p++) T->ph[p].n = T->ph[p].nt = T->ph[p].np = T->ph[p].ns = 0;
     /* the cartridge's own title page (FORTRESS / OF / NARZOD), as it prints it */
     if (stage == 0) { if (title_go && have_done) emit_texts(T, 1); goto count; }
-    if (stage == 1) { intro_compose(T); goto count; }
     if (!have_done) goto count;
     int cannon = (vxm_peek(0xC8CE) & 0x80) != 0;
     /* the fight with the guardian (KILFLG): the field blue, the city behind

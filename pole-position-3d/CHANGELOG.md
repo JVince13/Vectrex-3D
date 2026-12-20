@@ -1,4 +1,4 @@
-# Pole Position 3D — Changelog / Journal des versions
+# Pole Position (in 3D) — Changelog / Journal des versions
 
 Versioning: `MAJOR.MINOR.PATCH` ([semver](https://semver.org)). The number is in
 `VERSION`; each release is a git tag `pole-position-vX.Y.Z` (the repository
@@ -9,6 +9,19 @@ Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro est dans `VERSION`, chaque
 version est un tag git `pole-position-vX.Y.Z` et un zip
 `POLEPOSITION3D_PiTrex_vX.Y.Z.zip` dont l'empreinte MD5 de `pp3d.img` est
 donnée ci-dessous. Le jeu appelle cette première version publique « 0.9 ».
+
+## 0.9.3 — 2026-12-21
+
+`pp3d.img` MD5 `a3f40d6cf966eb3a73751eb428b9d8c5` (PiTrex, Pi Zero 2; not yet tested on a console / pas encore essayée sur console).
+
+- The title page goes straight on to the DISPLAY page: the *in 3D* and *AND IN
+  COLOR* pages, and the signature, are gone.
+- Name: the original name followed by “(in 3D)”.
+- Nothing else changed: same game, same 3D, same colors, same settings.
+- La page de titre s'enchaîne directement avec la page DISPLAY : les pages *in
+  3D* et *AND IN COLOR*, et la signature, sont retirées.
+- Nom : le nom d'origine suivi de « (in 3D) ».
+- Rien d'autre ne change : même jeu, même 3D, mêmes couleurs, mêmes réglages.
 
 ## 0.9.2 — 2026-12-13
 
@@ -34,7 +47,7 @@ donnée ci-dessous. Le jeu appelle cette première version publique « 0.9 ».
 
 ## 0.9.1 — 2026-12-06
 
-`pp3d.img` MD5 `7a60d9dfbfd3dd6d5f522eae50b16371` (PiTrex; the button fix is Star Ship 3D's code, checked there in simulation / la correction des boutons est le code de Star Ship 3D, vérifié en simulation).
+`pp3d.img` MD5 `7a60d9dfbfd3dd6d5f522eae50b16371` (PiTrex; the button fix is Star Ship (in 3D)'s code, checked there in simulation / la correction des boutons est le code de Star Ship (in 3D), vérifié en simulation).
 
 - Buttons 1 + 2 pressed again while the settings menu is open do nothing (they closed it and wrote the log at the same time, and the game restarted) /
   les boutons 1 + 2 pressés de nouveau dans le menu des réglages n'ont plus
@@ -72,8 +85,8 @@ donnée ci-dessous. Le jeu appelle cette première version publique « 0.9 ».
   0–10, convergence −5…+5, test pattern for the wheel timing, log / menu de
   réglage ouvert par les boutons 1 + 2 (même en accélérant) : relief 0–10,
   convergence −5…+5, mire de calage, journal.
-- Presentation: “in 3D … and in color” (from Hyperchase 3D 0.9), signature
-  “3D BY J.VINCE” / présentation reprise d'Hyperchase 3D 0.9, signature.
+- Presentation: “in 3D … and in color” (from Hyperchase (in 3D) 0.9), signature
+  “3D BY J.VINCE” / présentation reprise d'Hyperchase (in 3D) 0.9, signature.
 - Engine sound kept after leaving the menu / bruit du moteur conservé après le
   menu.
 - On-screen messages and the `pp3drom.txt` diagnostic file in English

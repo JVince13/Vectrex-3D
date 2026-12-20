@@ -1,6 +1,6 @@
-/* STAR HAWK 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* STAR HAWK (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * Licence : GNU GPL version 3 ou ulterieure. */
-/* trace_sh.c - host probe for STAR HAWK 3D: runs the untouched cartridge
+/* trace_sh.c - host probe for STAR HAWK (IN 3D): runs the untouched cartridge
    in the emulated Vectrex, records for every beam segment the cartridge
    address that asked for it (the last PC in cartridge space before the
    system ROM), and writes per frame:

@@ -43,6 +43,6 @@ One lap of the course: records from `$03E0` to `$06A4` (pointer `$C901`, read at
 at the end it starts again at `$03E0`). A step: 2 bytes, the low nibble of the second =
 number of objects; then per object a type byte (negative: scenery, `& $3F` = shape, then
 2 bytes; positive: a car, then 3 bytes). A scenery object is created at `$032D`
-(`STA 0,X`, U = record + 1): HYPERCHASE 3D notes the record of each object there.
+(`STA 0,X`, U = record + 1): HYPERCHASE (IN 3D) notes the record of each object there.
 Telegraph poles: `$03FC`-`$0405`, `$041D`/`$0423` (among fir trees), `$048A`-`$0493`,
 `$056E`-`$058D` (the last series of the lap).

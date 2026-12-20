@@ -1,7 +1,7 @@
-/* FORTRESS OF NARZOD 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* FORTRESS OF NARZOD (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * Licence : GNU GPL version 3 ou ulterieure. */
 /*
- * nz3d.h - FORTRESS OF NARZOD 3D: platform independent core.
+ * nz3d.h - FORTRESS OF NARZOD (IN 3D): platform independent core.
  *
  * The untouched Fortress of Narzod ROM runs in an emulated Vectrex (vxm.c).
  * Every beam segment it draws is captured, tagged with the game routine
@@ -33,7 +33,7 @@ typedef struct {
     uint8_t z;                /* brightness 0..127 */
 } line_t;
 
-/* text in the console's raster font, as Web Warp 3D draws it: one
+/* text in the console's raster font, as Web Warp (in 3D) draws it: one
    horizontal sweep per pixel row, the dots lit by the VIA shift register
    (the console's own way: crisp letters, no little strokes that wobble).
    'fill' sweeps per pixel row give solid ("surfaced") letters. */
@@ -102,7 +102,7 @@ int nz3d_stage(void);
 int nz3d_title_ready(void);
 int nz3d_in_game(void);
 
-/* 1 while the intro is shown */
+/* 1 before the game (the console's start, the title page); skip: to the game */
 int nz3d_in_intro(void);
 void nz3d_skip_intro(void);
 

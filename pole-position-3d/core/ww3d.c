@@ -1,10 +1,10 @@
-/* POLE POSITION 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* POLE POSITION (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /*
- * POLE POSITION 3D - core: emulation glue, capture, classification, depth,
+ * POLE POSITION (IN 3D) - core: emulation glue, capture, classification, depth,
  * colours and the 6-sector stereo renderer. See ww3d.h and doc/ROM-MAP.md.
- * Grown out of HYPERCHASE 3D (same structure, same renderer), itself grown
- * out of WEB WARP 3D.
+ * Grown out of HYPERCHASE (IN 3D) (same structure, same renderer), itself grown
+ * out of WEB WARP (IN 3D).
  * GPLv3.
  */
 #include <string.h>
@@ -31,24 +31,24 @@ typedef uint8_t col_t;
 #define C_YELLOW RGB(3, 3, 0)
 #define C_WHITE  RGB(3, 3, 3)
 /* mixed colours: the same line drawn in several sectors of the same eye
-   (same disparity, same relief); levels as in HYPERCHASE 3D */
+   (same disparity, same relief); levels as in HYPERCHASE (IN 3D) */
 #define C_VIOLET RGB(2, 0, 3)      /* blue with some red */
-#define C_ORANGE RGB(3, 2, 0)      /* red with green, less than yellow (HYPERCHASE 3D's) */
+#define C_ORANGE RGB(3, 2, 0)      /* red with green, less than yellow (HYPERCHASE (IN 3D)'s) */
 #define C_CYAN   RGB(0, 3, 3)      /* green and blue, both full: the messages */
 #define C_SKY    RGB(0, 2, 3)      /* sky blue: blue with some green */
 
 int ww3d_relief = 8;        /* 0..10, from the menu */
-int ww3d_conv = 0;          /* -5..+5, from the menu: the whole game moved back (+) or forward (-), CONV_STEP a step (as STAR SHIP 3D) */
+int ww3d_conv = 0;          /* -5..+5, from the menu: the whole game moved back (+) or forward (-), CONV_STEP a step (as STAR SHIP (IN 3D)) */
 #define CONV_STEP 300
 int ww3d_flat = 0;          /* no wheel: plain 2D game, green */
 int ww3d_last_counts[PH_N];
 uint32_t ww3d_frames;
 /* Pole Position makes about 39 pictures a second, more than the wheel's
    turns (22 to 27 a second): it runs at its own pace, and each turn shows
-   its latest picture. (HYPERCHASE 3D, about 28 a second, takes one picture
+   its latest picture. (HYPERCHASE (IN 3D), about 28 a second, takes one picture
    per turn; here that would slow the game down to 60-70 %.) */
 int ww3d_frame_lock = 0;
-static int stage = 0;       /* 0 console start + title, 1 presentation, 2 game */
+static int stage = 0;       /* 0 console start + title, 1 DISPLAY page, 2 game */
 static int title_go = 0;    /* the console's title page (the cartridge's header) is up */
 char ww3d_title[24];        /* the cartridge's title, read from its header */
 char ww3d_copy[24];         /* the console's copyright line of the cartridge (its header's first string, 'g GCE 1983') */
@@ -58,7 +58,7 @@ extern unsigned e6809_get_x(void);
 extern unsigned e6809_get_u(void);
 extern void vecx_t2_expire(void);
 
-/* depth: HYPERCHASE 3D's, as strong as FORTRESS OF NARZOD 3D: the horizon
+/* depth: HYPERCHASE (IN 3D)'s, as strong as FORTRESS OF NARZOD (IN 3D): the horizon
    +3200 (behind the screen), the bottom of the screen (the player's car)
    -3100 (in front of it). The screen plane lies this far below the horizon */
 int ww_depth_far    = 3200;   /* at the horizon */
@@ -235,10 +235,10 @@ static void on_pc(unsigned pc, unsigned s)
         case CART_START:
             if (!in_cart_boot) {
                 in_cart_boot = 1; fr[fr_build].n = 0; fr[fr_build].ntx = 0; cur_obj = 0;
-                /* the cartridge starts: the presentation, while it waits there.
+                /* the cartridge starts: the DISPLAY page, while it waits there.
                    A new game after GAME OVER also comes back here: the
                    cartridge goes straight to the course then, so does the port */
-                if (stage < 2 || restart_req) { restart_req = 0; stage = ww3d_flat ? 2 : 1; if (stage == 1) intro_start(); }
+                if (stage < 2 || restart_req) { restart_req = 0; stage = ww3d_flat ? 2 : 1; if (stage == 1) intro_start(); }   /* stage 1: the DISPLAY page alone */
             }
             break;
         case 0x06EC:                                   /* a roadside object: X = its slot */
@@ -525,7 +525,7 @@ static col_t text_colour(unsigned site)
 
 /* the console's title page, flat, where the console prints it: the
    cartridge's title in blue, the console's copyright line in green (as
-   HYPERCHASE 3D), the next line (Pole Position's licence) in red. A fourth
+   HYPERCHASE (IN 3D)), the next line (Pole Position's licence) in red. A fourth
    string does not fit: at 22 turns a second the three sectors of an eye
    print about 16 ms of text, the four lines need 17.5 ms, and every line
    blinked by turns. Three lines are shown steadily; further ones are left
@@ -540,7 +540,7 @@ static void render_title(const cframe_t *f, turn_t *t)
         { static int sh; if (getenv("TITLEDBG") && sh++ < 12) fprintf(stderr, "TITLE str %d u=%04X [%.*s] x %d y %d\n", ti, f->tx[ti].u, tt.n, tt.s, tt.x, tt.y); }
 #endif
         tt.x = (int16_t)(-tt.n * tt.cw / 2);   /* each line centred (the console's own places put the long lines too far right) */
-        tt.z = 127;          /* full brightness (the console prints the title dim), as HYPERCHASE 3D */
+        tt.z = 127;          /* full brightness (the console prints the title dim), as HYPERCHASE (IN 3D) */
         col_t c;
         if (f->tx[ti].u == 0x0011) {
             c = C_BLUE;
@@ -829,7 +829,7 @@ void ww3d_run(uint32_t cycles, const input_t *in)
 {
     static int hold_buttons;
     static const input_t none = { 0, 0, 0 };
-    if (stage == 1) {                          /* the presentation; the game waits */
+    if (stage == 1) {                          /* the DISPLAY page; the game waits */
         if (!intro_run(cycles, in)) { stage = 2; hold_buttons = 1; frames_allowed = frames_done; }
         return;
     }
@@ -838,7 +838,7 @@ void ww3d_run(uint32_t cycles, const input_t *in)
            title page and its tune: at their own pace */
         feed_input(&none); vecx_emu(title_go ? (long)cycles : (long)cycles * 6); return;
     }
-    /* the button that skipped the presentation must not also answer the
+    /* the button that left the DISPLAY page must not also answer the
        game: nothing until it is let go */
     if (hold_buttons && !(in->buttons & 0x0f)) hold_buttons = 0;
     feed_input(hold_buttons ? &none : in);
@@ -864,7 +864,7 @@ void ww3d_compose(turn_t *t)
 #endif
         } goto out; }
     if (stage == 1) { intro_compose(t); goto out; }
-    if (restart_req) goto out;      /* the console restarts: the presentation comes again when the cartridge starts */
+    if (restart_req) goto out;      /* the console restarts: the title page comes again when the cartridge starts */
     if (fr_show < 0 || fr[fr_show].title) goto out;
     render_game(&fr[fr_show], t);
 out:
@@ -875,7 +875,7 @@ out:
 int ww3d_dbg_state(void) { return (int)(frames_done & 0xffff) | stage << 16; }
 
 /* ===================================================================== */
-/*  drawing order (FORTRESS OF NARZOD 3D's)                              */
+/*  drawing order (FORTRESS OF NARZOD (IN 3D)'s)                              */
 /* ===================================================================== */
 /* Lines that cost a whole positioning and show nothing: a zero-length line
    on a corner some other line already reaches, and the same segment drawn
@@ -1070,8 +1070,7 @@ static void dl_merge(dlist_t *d)
 
 static void ww3d_optimize(turn_t *t)
 {
-    /* the game only: the presentation (HYPERCHASE 3D's, which never merged)
-       came out with long stray diagonals across the "3D" on the console */
+    /* the game only (the pages before it are never merged) */
     if (stage == 2) for (int p = 0; p < PH_N; p++) dl_merge(&t->ph[p]);
     for (int p = 0; p < PH_N; p++) dl_prune(&t->ph[p]);
     for (int p = 0; p < PH_N; p++) dl_order(&t->ph[p], p % 3 == 0 ? 1 : p % 3 == 2 ? -1 : 0);

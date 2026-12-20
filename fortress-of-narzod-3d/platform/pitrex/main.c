@@ -1,8 +1,8 @@
-/* FORTRESS OF NARZOD 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* FORTRESS OF NARZOD (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * Licence : GNU GPL version 3 ou ulterieure. */
 /*
- * FORTRESS OF NARZOD 3D - PiTrex (same wheel driver as WEB WARP 3D)
- * WEB WARP 3D - PiTrex (Pi Zero 2, Malban's bare-metal environment) layer
+ * FORTRESS OF NARZOD (IN 3D) - PiTrex (same wheel driver as WEB WARP (IN 3D))
+ * WEB WARP (IN 3D) - PiTrex (Pi Zero 2, Malban's bare-metal environment) layer
  *
  * One core does everything, in step with the 3D Imager wheel:
  *   for each of the 6 sectors of a turn (right eye blue, green, red, then
@@ -300,14 +300,14 @@ static int32_t eye_dd = 0;
 static void calib_load(void)
 {
     FILE *f = fopen("nz3d.ini", "r"); int from_ww = 0;
-    if (!f) { f = fopen("ww3d.ini", "r"); from_ww = 1; }      /* same wheel: Web Warp 3D's setting */
+    if (!f) { f = fopen("ww3d.ini", "r"); from_ww = 1; }      /* same wheel: Web Warp (in 3D)'s setting */
     if (!f) return;
     char buf[32] = { 0 };
     if (fgets(buf, sizeof buf, f)) phase_dd = atoi(buf);
     phase_dd %= 3600; if (phase_dd < 0) phase_dd += 3600;
     if (fgets(buf, sizeof buf, f)) { int r = atoi(buf); if (r >= 0 && r <= 10) nz3d_relief = r; }
     if (fgets(buf, sizeof buf, f)) { int e = atoi(buf); if (e >= -150 && e <= 150) eye_dd = e; }
-    /* 4th line kept at 0 (STAR SHIP 3D's place for its wheel), 5th the
+    /* 4th line kept at 0 (STAR SHIP (IN 3D)'s place for its wheel), 5th the
        convergence: from nz3d.ini only, never from Web Warp's file */
     if (fgets(buf, sizeof buf, f) && fgets(buf, sizeof buf, f) && !from_ww) { int c = atoi(buf); if (c >= -5 && c <= 5) nz3d_conv = c; }
     fclose(f);
@@ -333,7 +333,7 @@ static unsigned rom_len;
    down) is not cut always at the same place: the next turn starts where
    this one stopped, so every line still shows, less often */
 /* ------------------------------------------------------------------ */
-/*  text: one shift-register sweep per pixel row (Web Warp 3D, as is) */
+/*  text: one shift-register sweep per pixel row (Web Warp (in 3D), as is) */
 /* ------------------------------------------------------------------ */
 /* a character cell lasts 36 cycles and a pixel 2 (the shift register),
    as in the system's own print loop: same letters as the original */
@@ -788,8 +788,8 @@ static int bios_ok(const uint8_t *b)
    real Vectrex; held longer: back to the PiTrex menu. */
 static int want_reset = 0;
 
-/* in-game options menu: button 2 alone opens it (buttons 1..4 = bits 0..3,
-   as documented in input_t). Page 1: relief, joystick left/right, slow
+/* in-game options menu: buttons 1 and 2 together open it, as in the other
+   games (buttons 1..4 = bits 0..3, as documented in input_t). Page 1: relief, joystick left/right, slow
    steps (0 none - colour only - to 10, 8 is the tuned default). Button 3
    from there: page 2, the mire, joystick left/right now adjusts the phase
    (the same calibration as the combined-button gesture, kept as well).
@@ -799,7 +799,11 @@ static int32_t menu_was_phase, menu_was_eye; static int menu_was_relief, menu_wa
 static uint8_t prev_buttons = 0;
 static int relief_step = 0, phase_step = 0, conv_step = 0;
 static int log_armed = 0;   /* button 1 before the game: write nz3dlog.txt (see logbuf) */
-static int lone2 = 0;                     /* button 2 pressed alone, nothing else since */
+static int gest12 = 0;                    /* buttons 1 + 2 held together: the menu, once let go */
+static uint8_t held_back = 0;             /* 1 or 2 just pressed alone, not yet given to the game */
+static uint32_t held_since = 0;
+static uint8_t pulse_mask = 0; static uint32_t pulse_until = 0;   /* a short press given to the game late */
+#define GESTURE_US 120000u                /* the other one of 1 + 2 may come this long after the first */
 static int want_save = 0;                 /* settings to write (done between two turns) */
 
 /* what the console really reads on the buttons: every change, written at
@@ -853,7 +857,7 @@ static void read_input(input_t *in, int *calibrating, int *quit_hold)
                half a second (one step every 2 turns, about 1 degree a
                second). The paused picture behind shows the effect at once */
             /* joystick up / down outside the mire: the convergence (as in
-               STAR SHIP 3D), the whole game further back (up) or nearer
+               STAR SHIP (IN 3D)), the whole game further back (up) or nearer
                (down), one step a push; held, it repeats after half a second */
             if (!test_mode) {
                 int cd = in->jy > 60 ? 1 : in->jy < -60 ? -1 : 0;
@@ -896,14 +900,34 @@ static void read_input(input_t *in, int *calibrating, int *quit_hold)
         return;
     }
 
-    /* ---- button 2 alone opens the menu, when it is let go: fingers never
-       land together, so a button 2 seen alone for an instant at the start
-       of a combination must not open it (it used to steal 1+2+3+4) ---- */
-    if (now == 0x02 && !(was & 0x02)) lone2 = 1;
-    if (now & ~0x02) lone2 = 0;
-    if (!now && (released & 0x02) && lone2 && !nz3d_flat) { lone2 = 0; menu_page = 1; relief_step = 0;
-        menu_was_phase = phase_dd; menu_was_eye = eye_dd; menu_was_relief = nz3d_relief; menu_was_conv = nz3d_conv; conv_step = 0;
-        mute(); }
+    /* ---- buttons 1 and 2 together open the menu, once both are let go
+       (the gesture of the other games). Fingers never land together: a 1
+       or a 2 pressed alone is held back from the game for 0.12 s; if the
+       other one comes meanwhile it is the menu and the game sees neither,
+       otherwise the game gets it then ---- */
+    {
+        uint32_t tn = v_micros();
+        uint8_t new12 = (uint8_t)(now & ~was & 0x03);
+        if ((now & 0x03) == 0x03 && !nz3d_flat && !(now & 0x0C)) { gest12 = 1; held_back = 0; }
+        if (gest12) {
+            in->buttons &= (uint8_t)~0x03;
+            if (!(now & 0x03)) {               /* both let go: the menu */
+                gest12 = 0; menu_page = 1; relief_step = 0;
+                menu_was_phase = phase_dd; menu_was_eye = eye_dd; menu_was_relief = nz3d_relief; menu_was_conv = nz3d_conv; conv_step = 0;
+                mute();
+            }
+        } else {
+            if (new12 && !nz3d_flat && !held_back) { held_back = new12; held_since = tn; }
+            if (held_back && !(now & held_back)) {
+                /* let go before the time was up: a short press - the game
+                   still gets it, for 0.1 s */
+                pulse_mask = held_back; pulse_until = tn + 100000u; held_back = 0;
+            }
+            if (held_back && tn - held_since >= GESTURE_US) held_back = 0;   /* long enough: the game's */
+            in->buttons &= (uint8_t)~held_back;
+            if (pulse_mask) { if ((int32_t)(pulse_until - tn) > 0) in->buttons |= pulse_mask; else pulse_mask = 0; }
+        }
+    }
 
     /* ---- combinations: by how many buttons are held ----
        two together, one second: the mire on/off
@@ -955,7 +979,7 @@ static void menu_overlay(turn_t *T, int relief, int mire)
     /* over the gauge, - and + at its ends */
     char buf[24]; snprintf(buf, sizeof buf, "-  3D %d  +", relief);
     dl_text(T, BLUE, buf, 99, -5200, -12900, 900, 1400, 1, 7, D, 127);
-    /* under the gauge, the convergence (joystick up / down), as in STAR SHIP 3D */
+    /* under the gauge, the convergence (joystick up / down), as in STAR SHIP (IN 3D) */
     snprintf(buf, sizeof buf, "CONV %s%d", nz3d_conv > 0 ? "+" : "", nz3d_conv);
     static const uint8_t GREEN[3] = { 0, 16, 0 };   /* in green: in blue, with the paused game's
                                                        blue, the picture behind lost lines */
@@ -1010,7 +1034,7 @@ static uint8_t log_st;              /* this turn: stage, title ready, title held
 #define LOGN 1200
 static logrec_t logbuf[LOGN]; static int logn = 0, log_done = 0;
 /* the journal is written only when asked for: button 1 pressed before the
-   game starts (during the cartridge's music, the title or the intro).
+   game starts (during the cartridge's music or the title).
    Otherwise nothing is recorded and the picture never stops to write */
 
 static void log_write(void)
@@ -1114,7 +1138,7 @@ static int find_bios(void)
 }
 
 /* a message on the screen, until the four buttons are held (back to the
-   menu). Drawn as Web Warp 3D does it (raster text, pipeline). The wheel is
+   menu). Drawn as Web Warp (in 3D) does it (raster text, pipeline). The wheel is
    stopped: the text is seen without the headset. */
 /* ---- diagnosis: what was found on the card, in nz3drom.txt -------------- */
 static char diag[4096];
@@ -1143,13 +1167,12 @@ static turn_t TT[2];      /* drawn this turn / being composed for the next */
 
 /* No wheel (no index at all after 4 s of drive): the plain game, as on a
    Vectrex without the headset: 50 frames a second, everything in one colour
-   and one eye (no relief), no intro, no menu. The four buttons still go
+   and one eye (no relief), no menu. The four buttons still go
    back to the PiTrex menu */
 static void flat_game(turn_t *T)
 {
     motor(0);
     nz3d_flat = 1; nz3d_relief = 0;
-    if (nz3d_stage() == 1) nz3d_skip_intro();
     sound_ok = 1; psg_restore();
     input_t in = { 0, 0, 0 };
     int cal = 0, qh = 0;
@@ -1184,15 +1207,15 @@ int main(int argc, char **argv)
        the top of the screen was seen as a red and a blue copy side by side) */
     MAX_CONSECUTIVE_DRAWS = 16;
     int ok = 0;
-    dprint("FORTRESS OF NARZOD 3D - files read\r\n");
+    dprint("FORTRESS OF NARZOD (IN 3D) - files read\r\n");
     for (int i = 0; ROMS[i] && !ok; i++) {
         int n = hal_load(ROMS[i], rom, sizeof rom);
         if (n >= 0) note_file(ROMS[i], n);
         if (n >= 4096 && !memcmp(rom + 0x11, "FORTRESS", 8)) { rom_len = (unsigned)n; ok = 1; }
     }
     if (!ok) { dprint("searching vectrex/:\r\n"); ok = scan_dir("vectrex", 1); }
-    if (!ok) { dprint("no Fortress of Narzod ROM found\r\n"); diag_save(); message("NARZOD 3D", "NO NARZOD ROM"); }
-    if (!find_bios() && !rom_from_emulator(bios)) { dprint("system ROM not found\r\n"); diag_save(); message("NARZOD 3D", "NO SYSTEM ROM"); }
+    if (!ok) { dprint("no Fortress of Narzod ROM found\r\n"); diag_save(); message("NARZOD (IN 3D)", "NO NARZOD ROM"); }
+    if (!find_bios() && !rom_from_emulator(bios)) { dprint("system ROM not found\r\n"); diag_save(); message("NARZOD (IN 3D)", "NO SYSTEM ROM"); }
     int r = nz3d_init(rom, rom_len, bios, psg_out);
     {
         extern int nz3d_sig_found[16]; extern unsigned nz3d_rom_crc;
@@ -1201,8 +1224,8 @@ int main(int argc, char **argv)
         dprint(r == 1 ? "ROM accepted\r\n" : "ROM rejected\r\n");
     }
     diag_save();
-    if (r == 0) message("NARZOD 3D", "UNKNOWN ROM VERSION");
-    if (r == 2) message("NARZOD 3D", "UNKNOWN SYSTEM ROM");
+    if (r == 0) message("NARZOD (IN 3D)", "UNKNOWN ROM VERSION");
+    if (r == 2) message("NARZOD (IN 3D)", "UNKNOWN SYSTEM ROM");
     calib_load();
     mute();                                  /* nothing left sounding from the PiTrex menu */
 

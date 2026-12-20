@@ -1,4 +1,4 @@
-/* HYPERCHASE 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* HYPERCHASE (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /* Host simulation of the PiTrex layer: the real platform/pitrex/main.c and
    the real core; Malban's library replaced by a timing model of the VIA

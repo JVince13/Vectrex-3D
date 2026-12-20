@@ -1,5 +1,5 @@
-# POLE POSITION 3D - Copyright (C) 2026 Jerome V. (J.Vince); GNU GPL version 3 or later.
-# POLE POSITION 3D for the PiTrex (Malban's bare-metal environment)
+# POLE POSITION (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince); GNU GPL version 3 or later.
+# POLE POSITION (IN 3D) for the PiTrex (Malban's bare-metal environment)
 #
 #   make PITREX_SDK=/path/to/pitrex-baremetal            (Pi Zero 2, default)
 #

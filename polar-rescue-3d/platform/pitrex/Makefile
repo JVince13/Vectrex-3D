@@ -1,5 +1,5 @@
-# POLAR RESCUE 3D - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 ou ulterieure.
-# POLAR RESCUE 3D for the PiTrex (Malban's bare-metal environment)
+# POLAR RESCUE (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 ou ulterieure.
+# POLAR RESCUE (IN 3D) for the PiTrex (Malban's bare-metal environment)
 #
 #   make PITREX_SDK=/path/to/pitrex-baremetal            (Pi Zero 2, default)
 #

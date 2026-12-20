@@ -1,4 +1,4 @@
-# Star Trek 3D/Star Ship 3D
+# Star Ship (in 3D)
 
 **Relief stéréoscopique et couleurs pour le Vectrex, à partir de la cartouche d'origine, non modifiée.**
 
@@ -58,8 +58,7 @@ Téléchargez `STARTREK3D_STARSHIP3D_PiTrex_v0.9.0.zip` sur la page
    importe peu (par exemple `starship.bin` ou `startrek.bin`, en `.bin` ou
    `.vec`) : le programme reconnaît le jeu et sa version à leur contenu. S'il
    y en a plusieurs, il prend **Star Trek** en premier (l'image habituelle,
-   puis « [a1] »), puis *Star Ship*. La présentation et la page de titre
-   affichent le titre de la cartouche utilisée ; `ss3drom.txt` l'indique.
+   puis « [a1] »), puis *Star Ship*. La page de titre affiche le titre de la cartouche utilisée ; `ss3drom.txt` l'indique.
 2. Le menu du PiTrex ne peut pas recevoir de nouvelle entrée : le jeu prend la
    place d'une entrée existante, **GS BASIC** (`gsbasic.img`) par exemple, ou
    tout autre programme du même groupe du menu (l'icône de l'ordinateur) qui
@@ -83,8 +82,8 @@ Téléchargez `STARTREK3D_STARSHIP3D_PiTrex_v0.9.0.zip` sur la page
 3. Démarrez le PiTrex et choisissez **GS BASIC** (ou l'entrée empruntée) dans
    son menu.
 4. Calage de la roue : tant qu'il n'y a pas de `ss3d.ini`, le programme reprend
-   celui de *Pole Position 3D* (`pp3d.ini`), sinon d'*Hyperchase 3D*
-   (`hc3d.ini`) ou de *Fortress of Narzod 3D* (`nz3d.ini`) s'il est sur la carte : même casque, même roue. Sinon,
+   celui de *Pole Position (in 3D)* (`pp3d.ini`), sinon d'*Hyperchase (in 3D)*
+   (`hc3d.ini`) ou de *Fortress of Narzod (in 3D)* (`nz3d.ini`) s'il est sur la carte : même casque, même roue. Sinon,
    utilisez la mire ci-dessous.
 
 Si un message reste à l'écran :
@@ -102,10 +101,8 @@ sur la carte SD : il liste les fichiers lus et la raison de leur refus.
 ## Jouer
 
 - La roue prend sa vitesse pendant que la page de titre de la cartouche
-  s'affiche ; sa musique démarre une fois la roue stable. Puis la présentation
-  (*in 3D… and in color*, signée « 3D BY J.VINCE »), puis la page PLAYER /
-  GAME de la cartouche et la partie. N'importe quel bouton passe la
-  présentation.
+  s'affiche ; sa musique démarre une fois la roue stable. Puis la page PLAYER / GAME de la
+  cartouche et la partie.
 - **En jeu :** les commandes d'origine : joystick pour diriger, **bouton 1**
   pause (*Star Ship* et l'image « [a1] » seulement : l'image habituelle de
   *Star Trek* n'a pas de pause, le bouton 1 n'y fait rien), **bouton 2** amarrage au ravitailleur, **bouton 3** bouclier,
@@ -173,7 +170,7 @@ enregistrés dans `ss3d.ini` sur la carte SD.
 
 ### Relief (0 à 10)
 
-L'intensité de l'effet 3D, réglée sur celle de *Fortress of Narzod 3D*.
+L'intensité de l'effet 3D, réglée sur celle de *Fortress of Narzod (in 3D)*.
 **0** = pas de relief (seulement les couleurs), **8** = le réglage pour lequel
 le jeu a été mis au point, **10** = le plus fort. Le relief vient des zooms du
 jeu : un ennemi grossit en approchant, c'est ce qui donne sa profondeur. Il naît
@@ -230,8 +227,8 @@ En général, on le fait une fois. Recommencez si les couleurs bavent.
 
 ## Crédits
 
-- **Jerome V. (J.Vince)** : l'idée, la direction artistique (couleurs, relief,
-  présentation), le code, tous les essais sur la console, toutes les décisions.
+- **Jerome V. (J.Vince)** : l'idée, la direction artistique (couleurs,
+  relief), le code, tous les essais sur la console, toutes les décisions.
 - **Malban** : le SDK bare-metal du PiTrex, la routine des textes, l'émulateur
   dont la ROM système est reprise, et de nombreux exemples.
 - **OmberTech** : le matériel PiTrex.
@@ -244,9 +241,9 @@ En général, on le fait une fois. Recommencez si les couleurs bavent.
 - **Madtronix** : pour avoir fait revivre le 3D Imager.
 - Les auteurs des bibliothèques incluses dans le SDK de Malban, et le projet
   xPack (compilateur ARM).
-- Les autres projets 3D PiTrex du même auteur (*Pole Position 3D*,
-  *Hyperchase 3D*, *Fortress of Narzod 3D*), d'où viennent le
-  pilote de la roue, la présentation, le menu de réglage et la signature.
+- Les autres projets 3D PiTrex du même auteur (*Pole Position (in 3D)*,
+  *Hyperchase (in 3D)*, *Fortress of Narzod (in 3D)*), d'où viennent le
+  pilote de la roue et le menu de réglage.
 - Toute la communauté Vectrex qui fait vivre cette machine.
 
 ## Droits

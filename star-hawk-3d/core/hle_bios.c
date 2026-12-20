@@ -1,7 +1,7 @@
-/* STAR HAWK 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* STAR HAWK (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * Licence : GNU GPL version 3 ou ulterieure. */
 /*
- * WEB WARP 3D - the Vectrex system routines Web Warp calls, rewritten in C
+ * WEB WARP (IN 3D) - the Vectrex system routines Web Warp calls, rewritten in C
  *
  * The emulated program calls the console's system ROM ($F000-$FFFF). With
  * these replacements the cartridge needs no copy of that ROM: when the

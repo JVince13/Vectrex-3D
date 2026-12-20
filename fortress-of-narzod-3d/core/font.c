@@ -1,4 +1,4 @@
-/* FORTRESS OF NARZOD 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* FORTRESS OF NARZOD (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * Licence : GNU GPL version 3 ou ulterieure. */
 /*
  * font.c - the Vectrex's own 5x7 character set, read from the console's
@@ -101,7 +101,7 @@ void font_text(turn_t *t, int chan, const char *s, int x, int y, int cw, int pw,
     }
 }
 
-/* ---- raster text (Web Warp 3D's way) ------------------------------------ */
+/* ---- raster text (Web Warp (in 3D)'s way) ------------------------------------ */
 
 uint8_t nz3d_font_row(const uint8_t *bios, char c, int r)
 {

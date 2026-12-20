@@ -1,10 +1,23 @@
-# Star Hawk 3D — Changelog / Journal des versions
+# Star Hawk (in 3D) — Changelog / Journal des versions
 
 Versioning: `MAJOR.MINOR.PATCH` ([semver](https://semver.org)). The number is in
 `VERSION`; each release is a git tag `star-hawk-vX.Y.Z` and a zip named
 `STARHAWK3D_PiTrex_vX.Y.Z.zip`.
 Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro est dans `VERSION`, chaque
 version est un tag git `star-hawk-vX.Y.Z` et un zip `STARHAWK3D_PiTrex_vX.Y.Z.zip`.
+
+## 0.9.1 — 2026-12-21
+
+`sh3d.img` MD5 `4d5a59192a74c042cf4cb7021ef688ff` (PiTrex, Pi Zero 2; not yet tested on a console / pas encore essayée sur console).
+
+- The title page goes straight on to the game: the *in 3D* and *AND IN COLOR*
+  pages, and the signature, are gone.
+- Name: the original name followed by “(in 3D)”.
+- Nothing else changed: same game, same 3D, same colors, same settings.
+- La page de titre s'enchaîne directement avec le jeu : les pages *in 3D* et
+  *AND IN COLOR*, et la signature, sont retirées.
+- Nom : le nom d'origine suivi de « (in 3D) ».
+- Rien d'autre ne change : même jeu, même 3D, mêmes couleurs, mêmes réglages.
 
 ## 0.9.0 — 2026-12-13 — first public version / première version publique
 
@@ -13,10 +26,10 @@ version est un tag git `star-hawk-vX.Y.Z` et un zip `STARHAWK3D_PiTrex_vX.Y.Z.zi
 - Original cartridge run unmodified, at its own speed; 3D and colors added
   through the 3D Imager wheel (Narrow Escape) / cartouche d'origine non
   modifiée, à sa vitesse ; 3D et couleurs par la roue du 3D Imager.
-- Common parts taken from Star Trek 3D/Star Ship 3D 0.9: wheel driver,
+- Common parts taken from Star Ship (in 3D) 0.9: wheel driver,
   presentation (logo "3D", "in 3D", "AND IN COLOR", "3D by J.Vince"),
   settings menu (buttons 1 + 2: relief, convergence, test pattern, log),
-  "NO ROM" message / parties communes reprises de Star Trek 3D/Star Ship 3D
+  "NO ROM" message / parties communes reprises de Star Ship (in 3D)
   0.9 : pilote, présentation, menu de réglage, message « NO ROM ».
 - Relief: low on the screen = near, high = far; the game's zoom brings the
   enemy ships further forward, its share growing with the relief level /

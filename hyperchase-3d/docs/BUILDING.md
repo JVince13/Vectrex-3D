@@ -1,4 +1,4 @@
-# Building Hyperchase 3D / Compiler Hyperchase 3D
+# Building Hyperchase (in 3D) / Compiler Hyperchase (in 3D)
 
 For developers only: players just need `hc3d.img` from the Releases page.
 Réservé aux développeurs : les joueurs n'ont besoin que de `hc3d.img` (page *Releases*).
@@ -23,7 +23,7 @@ L'empreinte de chaque `hc3d.img` publié est dans le CHANGELOG.
 
 | folder | content |
 |---|---|
-| `core/` | the emulator (from *vecx*), the capture of the game's vectors, colors and depth, the presentation / l'émulateur, la capture, couleurs et relief, la présentation |
+| `core/` | the emulator (from *vecx*), the capture of the game's vectors, colors and depth, the title page / l'émulateur, la capture, couleurs et relief, la page de titre |
 | `platform/pitrex/` | the wheel driver, the menu, the test pattern, the SD card / le pilote de la roue, le menu, la mire, la carte SD |
 | `host/` | PC simulators used for the measurements (see [host/README.md](../host/README.md)) / simulateurs PC |
 | `docs/ROM-MAP.md` | what the port relies on in the cartridge (drawing sites, shapes) / ce que le portage utilise dans la cartouche |

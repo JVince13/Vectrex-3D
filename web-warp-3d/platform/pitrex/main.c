@@ -1,10 +1,10 @@
-/* WEB WARS 3D/WEB WARP 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* WEB WARS (IN 3D)/WEB WARP (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /*
- * WEB WARS 3D/WEB WARP 3D - PiTrex (Pi Zero 2, Malban's bare-metal environment) layer.
- * The driver of FORTRESS OF NARZOD 3D (its release 33), which grew out of
+ * WEB WARS (IN 3D)/WEB WARP (IN 3D) - PiTrex (Pi Zero 2, Malban's bare-metal environment) layer.
+ * The driver of FORTRESS OF NARZOD (IN 3D) (its release 33), which grew out of
  * this one, brought back with everything it learnt on the console; then,
- * for release 0.9, what HYPERCHASE 3D 0.9 and POLE POSITION 3D 0.9 brought
+ * for release 0.9, what HYPERCHASE (IN 3D) 0.9 and POLE POSITION (IN 3D) 0.9 brought
  * (github.com/JVince13/vectrex-3D): the menu on buttons 1 + 2, the journal
  * on request, blue started late, the sound restored from the chip.
  *
@@ -182,7 +182,7 @@ extern unsigned snd_regs[16];         /* the emulated sound chip (vxm_vecx.c) */
 static void psg_restore(void)
 {
     /* from the emulated chip itself, not from the console's copy in RAM
-       (HYPERCHASE 3D 0.9): the chip holds what the game last wrote,
+       (HYPERCHASE (IN 3D) 0.9): the chip holds what the game last wrote,
        whatever the way */
     for (unsigned r = 0; r <= 13; r++) psg_out(r, snd_regs[r] & 0xff);
 }
@@ -320,7 +320,7 @@ static void target_update(void)
 /* ------------------------------------------------------------------ */
 /* where the right-blue sector starts after the index edge, in tenths of a
    degree of wheel turn: an angle, so it stays right at any speed */
-static int32_t phase_dd = -77;   /* the value found with the mire on Narzod 3D: R -7.7 deg */
+static int32_t phase_dd = -77;   /* the value found with the mire on Narzod (in 3D): R -7.7 deg */
 /* the left eye's colours, in tenths of a degree, relative to half a turn
    after the right eye's: on a headset whose disc is not exactly centred
    between the eyes they do not come exactly 180 degrees later, and no
@@ -332,7 +332,7 @@ static void calib_load(void)
     FILE *f = fopen("ww3d.ini", "r");
     if (!f) {
         /* no settings of its own yet: the wheel calibration set for
-           Hyperchase 3D, else Pole Position 3D, else Fortress of Narzod 3D (same headset, same disc, same driver, same
+           Hyperchase (in 3D), else Pole Position (in 3D), else Fortress of Narzod (in 3D) (same headset, same disc, same driver, same
            file layout: phase, relief, left eye) */
         FILE *g = fopen("hc3d.ini", "r");
         if (!g) g = fopen("pp3d.ini", "r");
@@ -354,7 +354,7 @@ static void calib_load(void)
        in one game). Earlier versions wrote 1 there, sometimes without the
        20 creatures: a 1 no longer opens it */
     if (fgets(buf, sizeof buf, f)) ww3d_unlocked = atoi(buf) == 20;
-    /* 6th line: the convergence (as STAR SHIP 3D) */
+    /* 6th line: the convergence (as STAR SHIP (IN 3D)) */
     if (fgets(buf, sizeof buf, f)) { int c = atoi(buf); if (c >= -5 && c <= 5) ww3d_conv = c; }
     fclose(f);
 }
@@ -379,7 +379,7 @@ static unsigned rom_len;
    down) is not cut always at the same place: the next turn starts where
    this one stopped, so every line still shows, less often */
 /* ------------------------------------------------------------------ */
-/*  text: one shift-register sweep per pixel row (Web Warp 3D, as is) */
+/*  text: one shift-register sweep per pixel row (Web Warp (in 3D), as is) */
 /* ------------------------------------------------------------------ */
 /* a character cell lasts 36 cycles and a pixel 2 (the shift register),
    as in the system's own print loop: same letters as the original */
@@ -709,7 +709,7 @@ static void draw_sector(int k, const dlist_t *d, uint32_t t_end, uint32_t motor_
         uint32_t lines_us = (uint32_t)np * line_q4[k] / 16u;
         /* blue begins as the other eye's red ends: a blue line drawn while
            that red filter is still partly in front of the other eye is seen
-           there in red. Blue starts late, as in HYPERCHASE 3D 0.9: two
+           there in red. Blue starts late, as in HYPERCHASE (IN 3D) 0.9: two
            thirds of what the sector leaves free come first, the rest is kept
            at the end (the "3D" logo, all in blue) */
         {
@@ -943,7 +943,7 @@ static void read_input(input_t *in, int *calibrating, int *quit_hold)
     /* ---- the menu owns the controller; the game is paused ---- */
     if (menu_page) {
         /* the buttons still held from the game when the menu opened are not
-           the menu's (POLE POSITION 3D 0.9) */
+           the menu's (POLE POSITION (IN 3D) 0.9) */
         released = (uint8_t)(released & ~menu_held);
         menu_held = (uint8_t)(menu_held & now);
         now = (uint8_t)(now & ~menu_held);
@@ -971,7 +971,7 @@ static void read_input(input_t *in, int *calibrating, int *quit_hold)
                half a second (one step every 2 turns, about 1 degree a
                second). The paused picture behind shows the effect at once */
             /* joystick up / down outside the mire: the convergence, as in
-               STAR SHIP 3D (up: the whole game further into the screen;
+               STAR SHIP (IN 3D) (up: the whole game further into the screen;
                down: towards the player), one step per push (held: repeats
                after half a second) */
             if (!test_mode) {
@@ -1019,7 +1019,7 @@ static void read_input(input_t *in, int *calibrating, int *quit_hold)
     }
 
     /* ---- buttons 1 and 2 together open the menu, once both are let go
-       (as HYPERCHASE 3D and POLE POSITION 3D 0.9; button 2 alone did it
+       (as HYPERCHASE (IN 3D) and POLE POSITION (IN 3D) 0.9; button 2 alone did it
        before). Fingers never land together: a 1 or a 2 pressed alone is
        held back from the game for 0.12 s; if the other one comes meanwhile
        it is the menu and the game sees neither, otherwise the game gets it
@@ -1280,7 +1280,7 @@ static int find_bios(void)
 }
 
 /* a message on the screen, until the four buttons are held (back to the
-   menu). Drawn as Web Warp 3D does it (raster text, pipeline). The wheel is
+   menu). Drawn as Web Warp (in 3D) does it (raster text, pipeline). The wheel is
    stopped: the text is seen without the headset. */
 /* ---- diagnosis: what was found on the card, in ww3drom.txt -------------- */
 static char diag[4096];
@@ -1350,7 +1350,7 @@ int main(int argc, char **argv)
        the top of the screen was seen as a red and a blue copy side by side) */
     MAX_CONSECUTIVE_DRAWS = 16;
     int ok = 0;
-    dprint("WEB WARS 3D/WEB WARP 3D - files read\r\n");
+    dprint("WEB WARS (IN 3D)/WEB WARP (IN 3D) - files read\r\n");
     for (want_kind = 'S'; !ok && want_kind; want_kind = want_kind == 'S' ? 'P' : 0) {
         dprint(want_kind == 'S' ? "looking for WEB WARS:\r\n" : "looking for WEB WARP:\r\n");
         for (int i = 0; ROMS[i] && !ok; i++) {
@@ -1360,14 +1360,14 @@ int main(int argc, char **argv)
         }
         if (!ok) { dprint("searching vectrex/:\r\n"); ok = scan_dir("vectrex", 1); }
     }
-    if (!ok) { dprint("no Web Wars / Web Warp ROM found (8192 bytes, title WEB WARS or WEB WARP, CRC 2EE20103 or 521107C3)\r\n"); diag_save(); message("WEB WARS 3D/WEB WARP 3D", "NO ROM"); }
-    if (!find_bios() && !rom_from_emulator(bios)) { dprint("system ROM not found\r\n"); diag_save(); message("WEB WARS 3D/WEB WARP 3D", "NO SYSTEM ROM"); }
+    if (!ok) { dprint("no Web Wars / Web Warp ROM found (8192 bytes, title WEB WARS or WEB WARP, CRC 2EE20103 or 521107C3)\r\n"); diag_save(); message("WEB WARS (IN 3D)/WEB WARP (IN 3D)", "NO ROM"); }
+    if (!find_bios() && !rom_from_emulator(bios)) { dprint("system ROM not found\r\n"); diag_save(); message("WEB WARS (IN 3D)/WEB WARP (IN 3D)", "NO SYSTEM ROM"); }
     int r = ww3d_init(rom, rom_len, bios, psg_out);
     dprint("ROM used: %s, %u bytes, CRC %08X (expected 2EE20103 or 521107C3)\r\n", rom[0x18] == 'S' ? "WEB WARS" : "WEB WARP", rom_len, nz_crc32(rom, rom_len < 8192 ? rom_len : 8192));
     dprint(r == 1 ? "ROM accepted\r\n" : "ROM refused\r\n");
     diag_save();
-    if (r == 0) message("WEB WARS 3D/WEB WARP 3D", "UNKNOWN ROM VERSION");
-    if (r == 2) message("WEB WARS 3D/WEB WARP 3D", "UNKNOWN SYSTEM ROM");
+    if (r == 0) message("WEB WARS (IN 3D)/WEB WARP (IN 3D)", "UNKNOWN ROM VERSION");
+    if (r == 2) message("WEB WARS (IN 3D)/WEB WARP (IN 3D)", "UNKNOWN SYSTEM ROM");
     calib_load();
     /* the timing journal is written only on request (a file ww3dlog.on on
        the card): writing it, some 50 s into the game, is the moment the
@@ -1512,7 +1512,7 @@ int main(int argc, char **argv)
                it was often drawn from its very first moment, its deepest
                lines first (the enemies coming out at the rim), and those
                were seen orange (a trace of green) */
-            /* green too (STAR SHIP 3D): with a light blue before it, it was
+            /* green too (STAR SHIP (IN 3D)): with a light blue before it, it was
                started at the very first moment the prediction allowed, and
                while the wheel changed speed some of its lines fell at the end
                of the blue */
@@ -1592,7 +1592,7 @@ int main(int argc, char **argv)
           if (unlock_saved < 0) { unlock_saved = ww3d_unlocked; colours_saved = ww3d_colours; }
           if (want_save) { unlock_saved = ww3d_unlocked; colours_saved = ww3d_colours; }
           else if ((ww3d_unlocked != unlock_saved || ww3d_colours != colours_saved) && !ww3d_in_game() && ww3d_stage() != 1 && !ww3d_flat) { unlock_saved = ww3d_unlocked; colours_saved = ww3d_colours; want_save = 1; } }
-        if (want_save) { want_save = 0; before_pause(); motor(0); mute(); calib_save(); after_pause(); psg_restore(); }   /* the save cut the sound again (HYPERCHASE 3D's fix) */   /* ww3d.ini only (a few bytes), not the journal */
+        if (want_save) { want_save = 0; before_pause(); motor(0); mute(); calib_save(); after_pause(); psg_restore(); }   /* the save cut the sound again (HYPERCHASE (IN 3D)'s fix) */   /* ww3d.ini only (a few bytes), not the journal */
         cur_t ^= 1;
         base += p;
     }

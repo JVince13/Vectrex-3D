@@ -1,4 +1,4 @@
-# Fortress of Narzod 3D
+# Fortress of Narzod (in 3D)
 
 **La 3D stéréoscopique et la couleur sur Vectrex, à partir de la cartouche d'origine, non modifiée.**
 
@@ -79,13 +79,14 @@ anglais).
 
 ## Jouer
 
-- La roue démarre, le titre et sa musique apparaissent, puis la présentation
-  (*in 3D… and in color*), puis la page **PLAYER / GAME** : appuyez sur le
-  **bouton 4** pour commencer. N'importe quel bouton passe la présentation.
+- La roue démarre, le titre et sa musique apparaissent, puis la page
+  **PLAYER / GAME** : appuyez sur le **bouton 4** pour commencer.
 - **Dans le jeu :** les commandes de l'original (joystick, **bouton 4** pour
   tirer).
-- **Bouton 2 seul** (appuyer puis relâcher) : pause et menu des réglages. Le
-  réglage des couleurs (la mire) s'y trouve aussi, avec le bouton 3.
+- **Boutons 1 et 2 ensemble** (appuyez sur les deux, puis relâchez) : pause et
+  menu des réglages. Un bouton 1 ou 2 pressé seul va bien au jeu (il est retenu
+  un dixième de seconde, le temps de voir si l'autre suit). Le réglage des
+  couleurs (la mire) s'y trouve aussi, avec le bouton 3.
 - **Les quatre boutons ensemble :** retour au menu du PiTrex.
 - **Sans le casque :** au bout de 4 secondes, le jeu normal démarre, en 2D.
 
@@ -144,7 +145,7 @@ niveau : l'action que vous regardez. **Si vos yeux fatiguent, essayez +2 ou
 Les couleurs doivent être tracées exactement pendant que le bon filtre passe
 devant l'écran. Sinon, les lignes ont des **liserés de couleur** (du bleu sur
 les murs verts, des points verts dans les tirs rouges). La mire permet de le
-corriger à l'œil : ouvrez le menu (**bouton 2**), puis **bouton 3** ; de
+corriger à l'œil : ouvrez le menu (**boutons 1 + 2**), puis **bouton 3** ; de
 nouveau le bouton 3 pour sortir.
 
 Chaque œil voit **trois groupes de 2 x 3 barres** : pour chacune de ses
@@ -179,16 +180,15 @@ On ne le fait en général qu'une fois. Recommencez si les couleurs bavent.
 
 ## Signaler un problème
 
-Appuyez sur le **bouton 1 avant le début de la partie** (pendant la musique du
-titre ou la présentation). Une cinquantaine de secondes après le début de la
+Appuyez sur le **bouton 1 avant le début de la partie** (pendant la musique du titre). Une cinquantaine de secondes après le début de la
 partie, le programme écrit `nz3dlog.txt` sur la carte SD (l'image s'arrête un
 instant). Joignez ce fichier à votre signalement, dans les *Issues* de cette
 page. Sans bouton 1, rien n'est écrit.
 
 ## Crédits
 
-- **Jerome V. (J.Vince)** : l'idée, la direction artistique (couleurs, relief,
-  présentation), tous les essais sur la console, chaque décision.
+- **Jerome V. (J.Vince)** : l'idée, la direction artistique (couleurs,
+  relief), tous les essais sur la console, chaque décision.
 - **Malban** : le SDK bare-metal du PiTrex, la routine des textes, l'émulateur
   dont la ROM système est utilisée, et de nombreux exemples.
 - **OmberTech** : le matériel du PiTrex.
@@ -201,9 +201,8 @@ page. Sans bouton 1, rien n'est écrit.
 - **Madtronix** : pour avoir fait revenir le 3D Imager.
 - Les auteurs des bibliothèques incluses dans le SDK de Malban, et le projet
   xPack (compilateur ARM).
-- Les précédents projets 3D du même auteur pour le PiTrex (*Star Trek 3D/Star
-  Ship 3D*, *Pole Position 3D*), d'où viennent l'animation du logo, la
-  convergence et la signature.
+- Les précédents projets 3D du même auteur pour le PiTrex (*Star
+  Ship (in 3D)*, *Pole Position (in 3D)*), d'où vient la convergence.
 - Toute la communauté Vectrex qui fait vivre cette machine.
 
 ## Droits

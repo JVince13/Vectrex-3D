@@ -1,4 +1,4 @@
-# Star Hawk 3D
+# Star Hawk (in 3D)
 
 **Le relief stéréoscopique et la couleur sur Vectrex, à partir de la cartouche d'origine, non modifiée.**
 
@@ -75,9 +75,8 @@ sur la carte SD : il liste les fichiers lus et la raison d'un refus.
 ## Jouer
 
 - La roue prend sa vitesse pendant que la page de titre de la cartouche
-  s'affiche ; sa musique démarre une fois la roue stable. Puis la présentation
-  (*in 3D… and in color*, signée « 3D BY J.VINCE »), puis la page PLAYER /
-  GAME de la cartouche et le jeu. N'importe quel bouton passe la présentation.
+  s'affiche ; sa musique démarre une fois la roue stable. Puis la page PLAYER / GAME de la
+  cartouche et le jeu.
 - **Dans le jeu :** les commandes d'origine : joystick pour déplacer le
   viseur, **bouton 4** pour tirer.
 - **Boutons 1 et 2 ensemble** (appuyez sur les deux, puis relâchez) : pause et
@@ -174,8 +173,8 @@ En général, on le fait une fois. Recommencez si les couleurs bavent.
 
 ## Crédits
 
-- **Jerome V. (J.Vince)** : l'idée, la direction artistique (couleurs, relief,
-  présentation), le code, tous les essais sur la console, toutes les décisions.
+- **Jerome V. (J.Vince)** : l'idée, la direction artistique (couleurs,
+  relief), le code, tous les essais sur la console, toutes les décisions.
 - **Malban** : le SDK bare-metal du PiTrex, la routine des textes, l'émulateur
   dont la ROM système est reprise, et de nombreux exemples.
 - **OmberTech** : le matériel PiTrex.
@@ -188,9 +187,9 @@ En général, on le fait une fois. Recommencez si les couleurs bavent.
 - **Madtronix** : pour avoir fait revivre le 3D Imager.
 - Les auteurs des bibliothèques incluses dans le SDK de Malban, et le projet
   xPack (compilateur ARM).
-- Les autres projets 3D PiTrex du même auteur (*Star Trek 3D/Star Ship 3D*,
-  *Pole Position 3D*, *Hyperchase 3D*, *Fortress of Narzod 3D*), d'où viennent
-  le pilote de la roue, la présentation, le menu de réglage et la signature.
+- Les autres projets 3D PiTrex du même auteur (*Star Ship (in 3D)*,
+  *Pole Position (in 3D)*, *Hyperchase (in 3D)*, *Fortress of Narzod (in 3D)*), d'où viennent
+  le pilote de la roue et le menu de réglage.
 - Toute la communauté Vectrex qui fait vivre cette machine.
 
 ## Droits

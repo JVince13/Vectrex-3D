@@ -1,4 +1,4 @@
-# Star Trek 3D/Star Ship 3D
+# Star Ship (in 3D)
 
 **Stereoscopic relief and colors for the Vectrex, from the original, unmodified cartridge.**
 
@@ -56,8 +56,7 @@ Download `STARTREK3D_STARSHIP3D_PiTrex_v0.9.0.zip` from the
    does not matter (for example `starship.bin` or `startrek.bin`, `.bin` or
    `.vec`): the program recognizes the game and its version by its content.
    If several versions are there, it takes **Star Trek** first (the usual
-   image, then the "[a1]" one), then *Star Ship*. The presentation and the
-   title page show the title of the cartridge used; `ss3drom.txt` names it.
+   image, then the "[a1]" one), then *Star Ship*. The title page shows the title of the cartridge used; `ss3drom.txt` names it.
 2. The PiTrex menu cannot take a new entry, so the game takes the place of an
    existing one: **GS BASIC** (`gsbasic.img`), for example, or any other
    program of the same group of the menu (the computer icon) that is not a
@@ -79,8 +78,8 @@ Download `STARTREK3D_STARSHIP3D_PiTrex_v0.9.0.zip` from the
 3. Start the PiTrex and choose **GS BASIC** (or the entry borrowed) in its
    menu.
 4. Wheel timing: as long as there is no `ss3d.ini`, the program takes the one
-   of *Pole Position 3D* (`pp3d.ini`), else *Hyperchase 3D* (`hc3d.ini`)
-   or *Fortress of Narzod 3D* (`nz3d.ini`) if it is on the card: same headset, same wheel. Otherwise, use the test pattern
+   of *Pole Position (in 3D)* (`pp3d.ini`), else *Hyperchase (in 3D)* (`hc3d.ini`)
+   or *Fortress of Narzod (in 3D)* (`nz3d.ini`) if it is on the card: same headset, same wheel. Otherwise, use the test pattern
    below.
 
 If a message stays on the screen:
@@ -98,9 +97,8 @@ the SD card: it lists the files read and why they were refused.
 ## Playing
 
 - The wheel comes up to speed while the cartridge's title page is shown; its
-  tune starts once the wheel is steady. Then the presentation (*in 3D… and in
-  color*, signed "3D BY J.VINCE"), then the cartridge's PLAYER / GAME page and
-  the game. Any button skips the presentation.
+  tune starts once the wheel is steady. Then the cartridge's PLAYER / GAME
+  page and the game.
 - **In the game:** the original controls: joystick to steer, **button 1**
   pause (*Star Ship* and the "[a1]" image only: the usual *Star Trek* image
   has no pause, button 1 does nothing there), **button 2** docking with the supply ship, **button 3** shield,
@@ -166,7 +164,7 @@ The paused picture shows each change at once. The settings are saved in
 
 ### Relief (0 to 10)
 
-The strength of the 3D effect, set to that of *Fortress of Narzod 3D*.
+The strength of the 3D effect, set to that of *Fortress of Narzod (in 3D)*.
 **0** = no relief (colors only), **8** = the setting the game was tuned for,
 **10** = the strongest. The relief comes from the game's zooms: an enemy grows
 as it comes nearer, which gives its depth. It appears far back, crosses the
@@ -219,8 +217,8 @@ Usually this is done once. Do it again if colors bleed.
 
 ## Credits
 
-- **Jerome V. (J.Vince)**: the idea, the art direction (colors, relief,
-  presentation), the code, all the tests on the console, every decision.
+- **Jerome V. (J.Vince)**: the idea, the art direction (colors,
+  relief), the code, all the tests on the console, every decision.
 - **Malban**: the PiTrex bare-metal SDK, the text routine, the emulator the
   system ROM is taken from, and many examples.
 - **OmberTech**: the PiTrex hardware.
@@ -233,9 +231,8 @@ Usually this is done once. Do it again if colors bleed.
 - **Madtronix**: for bringing the 3D Imager back to life.
 - The authors of the libraries included in Malban's SDK, and the xPack project
   (ARM compiler).
-- The same author's other PiTrex 3D projects (*Pole Position 3D*, *Hyperchase
-  3D*, *Fortress of Narzod 3D*), where the wheel driver, the
-  presentation, the settings menu and the signature come from.
+- The same author's other PiTrex 3D projects (*Pole Position (in 3D)*, *Hyperchase (in 3D)*, *Fortress of Narzod (in 3D)*), where the wheel driver, the
+  settings menu come from.
 - The whole Vectrex community that keeps this machine alive.
 
 ## Rights

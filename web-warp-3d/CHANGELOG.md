@@ -1,4 +1,4 @@
-# Web Wars 3D/Web Warp 3D — Changelog / Journal des versions
+# Web Wars (in 3D)/Web Warp (in 3D) — Changelog / Journal des versions
 
 Versioning: `MAJOR.MINOR.PATCH` ([semver](https://semver.org)). The number is in
 `VERSION`; each release is a git tag `web-warp-vX.Y.Z` (the repository holds
@@ -8,6 +8,22 @@ Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro est dans `VERSION`, chaque
 version est un tag git `web-warp-vX.Y.Z` et un zip `WEBWARP3D_PiTrex_vX.Y.Z.zip`
 dont l'empreinte MD5 de `ww3d.img` est donnée ci-dessous. Le jeu appelle cette
 première version publique « 0.9 ».
+
+## 0.9.2 — 2026-12-21
+
+`ww3d.img` MD5 `ce290009def93d64e7f9fcdbb8a28dd8` (PiTrex, Pi Zero 2; not yet tested on a console / pas encore essayée sur console).
+
+- The title page goes straight on to the game (or to the COLORS page once the
+  choice is open): the *in 3D* and *AND IN COLOR* pages, and the signature,
+  are gone, at the start as at the end screen after 120 creatures.
+- Name: the original name followed by “(in 3D)”.
+- Nothing else changed: same game, same 3D, same colors, same settings.
+- La page de titre s'enchaîne directement avec le jeu (ou avec la page COLORS
+  une fois le choix ouvert) : les pages *in 3D* et *AND IN COLOR*, et la
+  signature, sont retirées, au début comme à l'écran de fin après 120
+  créatures.
+- Nom : le nom d'origine suivi de « (in 3D) ».
+- Rien d'autre ne change : même jeu, même 3D, mêmes couleurs, mêmes réglages.
 
 ## 0.9.1 — 2026-12-13
 
@@ -66,8 +82,8 @@ première version publique « 0.9 ».
   deux, chaque joueur doit livrer ses propres 20 créatures pour ouvrir le
   choix (celles des deux joueurs s'additionnaient).
 - Green sectors start a little later (no green line at the end of the
-  blue), as in Star Ship 3D / le vert commence un peu plus tard (plus de
-  trait vert à la fin du bleu), comme dans Star Ship 3D.
+  blue), as in Star Ship (in 3D) / le vert commence un peu plus tard (plus de
+  trait vert à la fin du bleu), comme dans Star Ship (in 3D).
 - Buttons 1 + 2 pressed again while the settings menu is open do nothing
   (button 1 closed the menu and gave up the settings, button 2 wrote the
   journal, which stops the picture: the game seemed cut), as in the other
@@ -110,10 +126,10 @@ première version publique « 0.9 ».
   test pattern for the wheel timing, log on request (button 2) / menu de
   réglage ouvert par les boutons 1 + 2 : relief 0–10, convergence −5…+5, mire,
   journal sur demande (bouton 2).
-- Wheel driver brought up to Hyperchase 3D 0.9 and Pole Position 3D 0.9: blue
+- Wheel driver brought up to Hyperchase (in 3D) 0.9 and Pole Position (in 3D) 0.9: blue
   started late (no stray red lines on the logo), no text at the very start of
   green, sound restored from the emulated chip after the menu and the saves /
-  pilote de la roue au niveau d'Hyperchase 3D 0.9 et de Pole Position 3D 0.9 :
+  pilote de la roue au niveau d'Hyperchase (in 3D) 0.9 et de Pole Position (in 3D) 0.9 :
   bleu commencé tard, pas de texte au tout début du vert, son rétabli depuis la
   puce émulée après le menu et les enregistrements.
 - Presentation: the title page (title and copyright line read from the

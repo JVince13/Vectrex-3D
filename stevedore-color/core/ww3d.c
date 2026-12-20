@@ -610,7 +610,7 @@ void ww3d_compose(turn_t *t)
 int ww3d_dbg_state(void) { return (int)(ww3d_frames & 0xffff) | 2 << 16; }
 
 /* ===================================================================== */
-/*  drawing order (FORTRESS OF NARZOD 3D's)                              */
+/*  drawing order (FORTRESS OF NARZOD (IN 3D)'s)                              */
 /* ===================================================================== */
 /* Lines that cost a whole positioning and show nothing: a zero-length line
    on a corner some other line already reaches, and the same segment drawn

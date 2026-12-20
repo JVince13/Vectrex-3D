@@ -1,5 +1,5 @@
-# STAR TREK 3D/STAR SHIP 3D - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 ou ulterieure.
-# STAR TREK 3D/STAR SHIP 3D for the PiTrex (Malban's bare-metal environment)
+# STAR SHIP (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 ou ulterieure.
+# STAR SHIP (IN 3D) for the PiTrex (Malban's bare-metal environment)
 #
 #   make PITREX_SDK=/path/to/pitrex-baremetal            (Pi Zero 2, default)
 #

@@ -166,7 +166,7 @@ It is usually done once. Do it again if the colors bleed.
 - **Madtronix**: for bringing the 3D Imager back.
 - The authors of the libraries included in Malban's SDK, and the xPack project
   (ARM compiler).
-- The same author's earlier PiTrex 3D projects (*Hyperchase 3D* and the
+- The same author's earlier PiTrex 3D projects (*Hyperchase (in 3D)* and the
   others of this series), from which the wheel driver, the presentation and
   the settings menu come.
 - Everyone in the Vectrex community who keeps this machine alive.

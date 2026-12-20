@@ -1,4 +1,4 @@
-# Pole Position 3D
+# Pole Position (in 3D)
 
 **Stereoscopic 3D and color for the Vectrex, from the original, unmodified cartridge.**
 
@@ -62,7 +62,7 @@ Download `POLEPOSITION3D_PiTrex_v0.9.1.zip` from the
 3. Start the PiTrex and choose **GS BASIC** (or the entry borrowed) in its
    menu.
 4. Wheel timing: while there is no `pp3d.ini`, the program takes the timing of
-   *Hyperchase 3D* (`hc3d.ini`), else of *Fortress of Narzod 3D* (`nz3d.ini`)
+   *Hyperchase (in 3D)* (`hc3d.ini`), else of *Fortress of Narzod (in 3D)* (`nz3d.ini`)
    if one is on the card: same headset, same wheel. Otherwise use the test
    pattern below.
 
@@ -81,18 +81,15 @@ on the SD card: it lists the files that were read and why they were rejected.
 ## Playing
 
 - The wheel spins up while the cartridge's title page is shown; its music
-  starts once the wheel is steady. Then the presentation (*in 3D… and in
-  color*), then the **DISPLAY** page.
+  starts once the wheel is steady. Then the **DISPLAY** page.
 - **The DISPLAY page** offers two displays; a green arrow shows the choice,
   and the chosen line turns green (the other is red):
   - **COLOR+** (the default): the snowy mountain, orange flanks and white snow;
     messages in sky blue;
   - **3D IMAGER BOX**: the whole mountain green, as on the 3D Imager's box.
 
-  Joystick **up / down** to change, **button 4** to start the race. Button 4
-  also starts the race straight away during the presentation, with COLOR+;
-  any other button jumps to the DISPLAY page. The display is chosen there
-  only, before each game.
+  Joystick **up / down** to change, **button 4** to start the race. The display is chosen
+  there only, before each game.
 - **In the game:** the original controls: joystick to steer, **button 1** low
   gear, **button 2** high gear, **button 3 or 4** accelerate.
 - **Buttons 1 and 2 together** (press both, then release), even while
@@ -191,7 +188,7 @@ It is usually done once. Do it again if the colors bleed.
 
 ## Credits
 
-- **Jerome V. (J.Vince)**: idea, art direction (colors, relief, presentation,
+- **Jerome V. (J.Vince)**: idea, art direction (colors, relief,
   DISPLAY page), code, all the tests on the console, every decision.
 - **Malban**: the PiTrex bare-metal SDK, the text routine, the emulator whose
   system ROM is used, and many examples.
@@ -205,9 +202,9 @@ It is usually done once. Do it again if the colors bleed.
 - **Madtronix**: for bringing the 3D Imager back.
 - The authors of the libraries included in Malban's SDK, and the xPack project
   (ARM compiler).
-- The same author's earlier PiTrex 3D projects (*Hyperchase 3D*, *Fortress of
-  Narzod 3D*, *Star Trek 3D/Star Ship 3D*), from which the wheel driver,
-  the logo animation, the settings menu and the signature come.
+- The same author's earlier PiTrex 3D projects (*Hyperchase (in 3D)*, *Fortress of
+  Narzod (in 3D)*, *Star Ship (in 3D)*), from which the wheel driver,
+  the settings menu come.
 - Everyone in the Vectrex community who keeps this machine alive.
 
 ## Rights

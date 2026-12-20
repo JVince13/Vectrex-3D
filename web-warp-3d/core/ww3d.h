@@ -1,14 +1,14 @@
-/* WEB WARS 3D/WEB WARP 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* WEB WARS (IN 3D)/WEB WARP (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /*
- * ww3d.h - WEB WARS 3D/WEB WARP 3D: platform independent core.
+ * ww3d.h - WEB WARS (IN 3D)/WEB WARP (IN 3D): platform independent core.
  *
  * The untouched Web Warp ROM runs in an emulated Vectrex (vxm_vecx.c).
  * Every beam segment it draws is captured, tagged with the game routine
  * that drew it, given a colour and a depth, and redrawn on the real Vectrex
  * once per colour sector and per eye of the 3D Imager wheel.
- * The presentation ("in 3D", "and in COLOR"), the text helpers and the
- * PiTrex driver are FORTRESS OF NARZOD 3D's, which grew out of this one.
+ * The text helpers and the
+ * PiTrex driver are FORTRESS OF NARZOD (IN 3D)'s, which grew out of this one.
  *
  * Coordinates: beam units centred on the screen, x to the right, y up,
  * about +-16500 horizontally and +-20500 vertically.
@@ -79,7 +79,7 @@ typedef void (*psg_out_fn)(unsigned reg, unsigned val);
    Returns 1 if ready, 0 if the cartridge is not Web Warp, 2 if the system
    ROM does not look like one. */
 int  ww3d_init(const uint8_t *rom, unsigned romlen, const uint8_t *bios, psg_out_fn psg);
-/* advance the game (or the presentation) by 'cycles' 1.5 MHz cycles */
+/* advance the game (or the page before it) by 'cycles' 1.5 MHz cycles */
 void ww3d_run(uint32_t cycles, const input_t *in);
 /* the six display lists of one wheel turn, from the latest picture */
 void ww3d_compose(turn_t *t);
@@ -93,13 +93,13 @@ int  ww3d_in_intro(void);
 void ww3d_skip_intro(void);
 
 /* relief intensity, 0 (flat: colour only) .. 10 (max); 8 = the tuned
-   default. Scales every depth the game draws (not the presentation's) */
+   default. Scales every depth the game draws (not the pages') */
 extern int ww3d_relief;
 extern int ww3d_conv;
 const uint8_t *ww3d_rom(void);     /* the cartridge (for the COLORS page's drawings) */
 extern char ww3d_title[24];          /* the cartridge's title (from its header) */
 extern char ww3d_copy[24];           /* the console's copyright line of the cartridge (from its header) */          /* convergence -5..+5 (menu): + further into the screen, - towards the player */
-/* 1: no wheel: the plain game, 2D, one colour (green), no presentation */
+/* 1: no wheel: the plain game, 2D, one colour (green), no page before it */
 extern int ww3d_flat;
 /* colours of web / hawk / enemies: 0 = they change every 20 creatures
    (AUTO), 1..6 = one of the six combinations, kept */

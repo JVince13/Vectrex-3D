@@ -1,6 +1,6 @@
-/* POLAR RESCUE 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* POLAR RESCUE (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * Licence : GNU GPL version 3 ou ulterieure. */
-/* trace_pr.c - host probe for POLAR RESCUE 3D: runs the untouched cartridge
+/* trace_pr.c - host probe for POLAR RESCUE (IN 3D): runs the untouched cartridge
    in the emulated Vectrex, records for every beam segment the cartridge
    address that asked for it (the last PC in cartridge space before the
    system ROM), and writes per frame:

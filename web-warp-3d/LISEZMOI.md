@@ -1,4 +1,4 @@
-# Web Wars 3D/Web Warp 3D
+# Web Wars (in 3D)/Web Warp (in 3D)
 
 **Relief stéréoscopique et couleurs pour le Vectrex, à partir de la cartouche d'origine, non modifiée.**
 
@@ -70,8 +70,8 @@ Téléchargez `WEBWARP3D_PiTrex_v0.9.0.zip` sur la page
 3. Démarrez le PiTrex et choisissez **GS BASIC** (ou l'entrée empruntée) dans
    son menu.
 4. Calage de la roue : tant qu'il n'y a pas de `ww3d.ini`, le programme reprend
-   le calage d'*Hyperchase 3D* (`hc3d.ini`), sinon de *Pole Position 3D*
-   (`pp3d.ini`), sinon de *Fortress of Narzod 3D* (`nz3d.ini`) s'il y en a un
+   le calage d'*Hyperchase (in 3D)* (`hc3d.ini`), sinon de *Pole Position (in 3D)*
+   (`pp3d.ini`), sinon de *Fortress of Narzod (in 3D)* (`nz3d.ini`) s'il y en a un
    sur la carte : même casque, même roue. Sinon, utilisez la mire ci-dessous.
 
 Si un message reste à l'écran à la place :
@@ -90,21 +90,14 @@ sur la carte SD : il liste les fichiers lus et la raison de leur refus.
 
 - La roue se lance pendant que la page de titre de la cartouche s'affiche
   (WEB WARP et sa ligne de copyright, lus dans votre cartouche) ; sa musique
-  démarre quand la roue est stable. Puis la présentation : *in 3D* (le logo
-  vient vers vous, sa face arrière naît au centre et vient à sa place, un
-  liseré rouge fait le tour du 3 et du D) et *AND IN COLOR* (les lettres
-  tournent, avec un reflet et une étincelle).
-- N'importe quel bouton passe la présentation.
+  démarre quand la roue est stable.
 - **La page COLORS**, une fois les 20 créatures livrées dans une même partie
-  (voir [Couleurs](#couleurs)) : après la présentation, le numéro de la
+  (voir [Couleurs](#couleurs)) : après la page de titre, le numéro de la
   combinaison de couleurs et un aperçu : la toile du jeu en miniature, le faucon et un
   drone ennemi, le faucon et le drone tels que le jeu les dessine (lus dans
   votre cartouche). Joystick **haut / bas** pour changer, **bouton 4** pour lancer la
-  partie. Elle montre la dernière combinaison choisie. Une fois le choix
-  ouvert, tout bouton (le 4 aussi) qui passe la présentation mène à la page
-  COLORS, où le bouton 4 lance aussitôt la partie ; et à la fin d'une partie,
-  après le titre, la page COLORS vient tout de suite, sans la présentation.
-  La page COLORS vient avant la page PLAYER du jeu.
+  partie. Elle montre la dernière combinaison choisie. Elle revient après
+  le titre à la fin de chaque partie, et avant la page PLAYER du jeu.
 - **En jeu :** les commandes d'origine.
 - **Boutons 1 et 2 ensemble** (appuyez sur les deux, puis relâchez) : pause et
   menu de réglage. Un bouton 1 ou 2 appuyé seul va toujours au jeu (retenu un
@@ -247,8 +240,7 @@ En général, on le fait une fois. Recommencez si les couleurs bavent.
 
 ## Crédits
 
-- **Jerome V. (J.Vince)** : l'idée, la direction artistique (couleurs, relief,
-  présentation, salle des trophées, page COLORS), le code, tous les essais sur
+- **Jerome V. (J.Vince)** : l'idée, la direction artistique (couleurs, relief, salle des trophées, page COLORS), le code, tous les essais sur
   la console, toutes les décisions.
 - **Malban** : le SDK bare-metal du PiTrex, la routine des textes, l'émulateur
   dont la ROM système est utilisée, et de nombreux exemples.
@@ -262,10 +254,9 @@ En général, on le fait une fois. Recommencez si les couleurs bavent.
 - **Madtronix** : pour avoir fait revivre le 3D Imager.
 - Les auteurs des bibliothèques incluses dans le SDK de Malban, et le projet
   xPack (compilateur ARM).
-- Les autres projets 3D PiTrex du même auteur (*Fortress of Narzod 3D*,
-  *Hyperchase 3D*, *Pole Position 3D*, *Star Ship 3D*), avec lesquels sont
-  partagés le pilote de la roue, l'animation du logo, le menu de réglage, la
-  convergence et la signature.
+- Les autres projets 3D PiTrex du même auteur (*Fortress of Narzod (in 3D)*,
+  *Hyperchase (in 3D)*, *Pole Position (in 3D)*, *Star Ship (in 3D)*), avec lesquels sont
+  partagés le pilote de la roue, le menu de réglage et la convergence.
 - Tous ceux qui, dans la communauté Vectrex, font vivre cette machine.
 
 ## Droits

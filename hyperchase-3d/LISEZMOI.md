@@ -1,4 +1,4 @@
-# Hyperchase 3D
+# Hyperchase (in 3D)
 
 **Relief stéréoscopique et couleurs pour le Vectrex, à partir de la cartouche d'origine, non modifiée.**
 
@@ -67,7 +67,7 @@ Téléchargez `HYPERCHASE3D_PiTrex_v0.9.1.zip` sur la page
 3. Démarrez le PiTrex et choisissez **GS BASIC** (ou l'entrée empruntée) dans
    son menu.
 4. Calage de la roue : tant qu'il n'y a pas de `hc3d.ini`, le programme reprend
-   celui de *Fortress of Narzod 3D* (`nz3d.ini`) s'il est sur la carte :
+   celui de *Fortress of Narzod (in 3D)* (`nz3d.ini`) s'il est sur la carte :
    même casque, même roue. Sinon, utilisez la mire ci-dessous.
 
 Si un message reste affiché à l'écran :
@@ -85,8 +85,7 @@ sur la carte SD : il liste les fichiers lus et pourquoi ils ont été refusés.
 ## Jouer
 
 - La roue démarre, la page de titre de la cartouche et sa musique apparaissent,
-  puis la présentation (*in 3D… and in color*), puis la page de choix du jeu.
-  N'importe quel bouton passe la présentation.
+  puis la page de choix du jeu.
 - **Dans le jeu :** les commandes d'origine : **bouton 1** vitesse supérieure,
   **bouton 2** vitesse inférieure, **bouton 3** frein, **bouton 4** accélérer.
 - **Boutons 1 et 2 ensemble** (appuyez sur les deux, puis relâchez) : pause et
@@ -143,8 +142,7 @@ les textes restent sur la vitre. **Si vos yeux fatiguent, essayez +2 ou +3.**
 ### La mire
 
 Les couleurs doivent être tracées exactement pendant que le bon filtre passe
-devant l'écran. Sinon, les traits ont des **franges colorées** et le **logo
-« 3D » de la présentation montre des traits rouges parasites**. La mire permet
+devant l'écran. Sinon, les traits ont des **franges colorées** et des **traits parasites**. La mire permet
 de corriger cela à l'œil : ouvrez le menu (**boutons 1 + 2**), puis **bouton 3** ;
 bouton 3 à nouveau pour sortir.
 
@@ -173,7 +171,7 @@ durées, et un réglage trouvé à une autre vitesse ne convenait pas au jeu.
    manquante.
 2. **Fermez l'œil droit.** L'œil gauche lit `L x.x (CLOSE R)`. Même chose avec
    le joystick **gauche / droite**. **Prenez votre temps pour l'œil gauche** :
-   son réglage est celui qui fait disparaître les traits parasites du logo.
+   son réglage est celui qui fait disparaître les traits parasites.
 3. Restez **au milieu** de la plage où toutes les barres sont pures. **Bouton 4**
    enregistre, **bouton 1** annule.
 
@@ -181,8 +179,8 @@ On ne le fait en général qu'une fois. Refaites-le si les couleurs bavent.
 
 ## Crédits
 
-- **Jerome V. (J.Vince)** : l'idée, la direction artistique (couleurs, relief,
-  présentation), le code, tous les essais sur la console, chaque décision.
+- **Jerome V. (J.Vince)** : l'idée, la direction artistique (couleurs,
+  relief), le code, tous les essais sur la console, chaque décision.
 - **Malban** : le SDK bare-metal du PiTrex, la routine de texte, l'émulateur
   dont la ROM système est utilisée, et de nombreux exemples.
 - **OmberTech** : le matériel PiTrex.
@@ -198,8 +196,7 @@ On ne le fait en général qu'une fois. Refaites-le si les couleurs bavent.
 - Les auteurs des bibliothèques du SDK de Malban, et le projet xPack
   (compilateur ARM).
 - Les précédents projets 3D du même auteur pour le PiTrex (*Fortress of
-  Narzod 3D*, *Star Ship 3D*), d'où viennent l'animation du logo, le menu de
-  réglage et la signature.
+  Narzod (in 3D)*, *Star Ship (in 3D)*), d'où vient le menu de réglage.
 - Toute la communauté Vectrex qui fait vivre cette machine.
 
 ## Droits

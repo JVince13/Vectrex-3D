@@ -1,10 +1,23 @@
-# Polar Rescue 3D — Changelog / Journal des versions
+# Polar Rescue (in 3D) — Changelog / Journal des versions
 
 Versioning: `MAJOR.MINOR.PATCH` ([semver](https://semver.org)). The number is in
 `VERSION`; each release is a git tag `polar-rescue-vX.Y.Z` and a zip named
 `POLARRESCUE3D_PiTrex_vX.Y.Z.zip`.
 Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro est dans `VERSION`, chaque
 version est un tag git `polar-rescue-vX.Y.Z` et un zip `POLARRESCUE3D_PiTrex_vX.Y.Z.zip`.
+
+## 0.9.1 — 2026-12-21
+
+`pr3d.img` MD5 `c83e22c7b0704215ad44bb0da33b539c` (PiTrex, Pi Zero 2; not yet tested on a console / pas encore essayée sur console).
+
+- The title page goes straight on to the game: the *in 3D* and *AND IN COLOR*
+  pages, and the signature, are gone.
+- Name: the original name followed by “(in 3D)”.
+- Nothing else changed: same game, same 3D, same colors, same settings.
+- La page de titre s'enchaîne directement avec le jeu : les pages *in 3D* et
+  *AND IN COLOR*, et la signature, sont retirées.
+- Nom : le nom d'origine suivi de « (in 3D) ».
+- Rien d'autre ne change : même jeu, même 3D, mêmes couleurs, mêmes réglages.
 
 ## 0.9.0 — 2026-12-19 — first version, being tested on a console / première version, en essai sur console
 

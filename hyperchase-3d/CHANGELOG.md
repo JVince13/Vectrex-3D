@@ -1,4 +1,4 @@
-# Hyperchase 3D — Changelog / Journal des versions
+# Hyperchase (in 3D) — Changelog / Journal des versions
 
 Versioning: `MAJOR.MINOR.PATCH` ([semver](https://semver.org)). The number is in
 `VERSION`; each release is a git tag `hyperchase-vX.Y.Z` (the repository holds
@@ -8,6 +8,19 @@ Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro est dans `VERSION`, chaque
 version est un tag git `hyperchase-vX.Y.Z` et un zip `HYPERCHASE3D_PiTrex_vX.Y.Z.zip`
 dont l'empreinte MD5 de `hc3d.img` est donnée ci-dessous. Le jeu appelle cette
 première version publique « 0.9 ».
+
+## 0.9.3 — 2026-12-21
+
+`hc3d.img` MD5 `3fd8980a56f04777ce3506184208883d` (PiTrex, Pi Zero 2; not yet tested on a console / pas encore essayée sur console).
+
+- The title page goes straight on to the game: the *in 3D* and *AND IN COLOR*
+  pages, and the signature, are gone.
+- Name: the original name followed by “(in 3D)”.
+- Nothing else changed: same game, same 3D, same colors, same settings.
+- La page de titre s'enchaîne directement avec le jeu : les pages *in 3D* et
+  *AND IN COLOR*, et la signature, sont retirées.
+- Nom : le nom d'origine suivi de « (in 3D) ».
+- Rien d'autre ne change : même jeu, même 3D, mêmes couleurs, mêmes réglages.
 
 ## 0.9.2 — 2026-12-13
 
@@ -31,7 +44,7 @@ première version publique « 0.9 ».
 
 ## 0.9.1 — 2026-12-06
 
-`hc3d.img` MD5 `9956de5d81512fcbf1dbe623f14a610a` (PiTrex; the button fix is Star Ship 3D's code, checked there in simulation / la correction des boutons est le code de Star Ship 3D, vérifié en simulation).
+`hc3d.img` MD5 `9956de5d81512fcbf1dbe623f14a610a` (PiTrex; the button fix is Star Ship (in 3D)'s code, checked there in simulation / la correction des boutons est le code de Star Ship (in 3D), vérifié en simulation).
 
 - Buttons 1 + 2 pressed again while the settings menu is open do nothing (button 1 closed it and the changes were lost) /
   les boutons 1 + 2 pressés de nouveau dans le menu des réglages n'ont plus

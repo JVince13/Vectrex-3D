@@ -1,5 +1,5 @@
-# FORTRESS OF NARZOD 3D - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 ou ulterieure.
-# FORTRESS OF NARZOD 3D for the PiTrex (Malban's bare-metal environment)
+# FORTRESS OF NARZOD (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 ou ulterieure.
+# FORTRESS OF NARZOD (IN 3D) for the PiTrex (Malban's bare-metal environment)
 #
 #   make PITREX_SDK=/path/to/pitrex-baremetal            (Pi Zero 2, default)
 #   make PITREX_SDK=/path/to/pitrex-baremetal BUILD_FOR=zero1
@@ -19,7 +19,7 @@ include $(BASE_DIR)/Rules.mk
 
 CFLAGS += -I$(CORE) -Wno-unused-result
 
-CORE_SRC := nz3d.c intro.c font.c vxm.c e6809.c
+CORE_SRC := nz3d.c font.c vxm.c e6809.c
 OBJS := $(BUILD_DIR)main.o $(addprefix $(BUILD_DIR),$(CORE_SRC:.c=.o))
 
 $(BUILD_DIR)main.o: main.c $(CORE)nz3d.h

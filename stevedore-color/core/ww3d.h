@@ -2,7 +2,7 @@
  * License: GNU GPL version 3 or later. */
 /*
  * ww3d.h - STEVEDORE (COLOR): platform independent core (the names are
- * WEB WARP 3D's, from which it grew).
+ * WEB WARP (IN 3D)'s, from which it grew).
  *
  * The untouched Stevedore ROM (any build) runs in an emulated Vectrex (vxm_vecx.c).
  * Every beam segment it draws is captured, tagged with the game routine

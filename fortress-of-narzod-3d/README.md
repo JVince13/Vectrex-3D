@@ -1,4 +1,4 @@
-# Fortress of Narzod 3D
+# Fortress of Narzod (in 3D)
 
 **Stereoscopic 3D and color for the Vectrex, from the original, unmodified cartridge.**
 
@@ -74,11 +74,12 @@ on the SD card: it lists the files that were read and why they were rejected.
 
 ## Playing
 
-- The wheel spins up, the title and its music appear, then the presentation
-  (*in 3D… and in color*), then the **PLAYER / GAME** page: press **button 4**
-  to start. Any button skips the presentation.
+- The wheel spins up, the title and its music appear, then the **PLAYER / GAME**
+  page: press **button 4** to start.
 - **In the game:** the original controls (joystick, **button 4** to fire).
-- **Button 2 alone** (press and release): pause and settings menu. The colour
+- **Buttons 1 and 2 together** (press both, then release): pause and settings
+  menu. A button 1 or 2 pressed alone still goes to the game (it is held back
+  for a tenth of a second, to see whether the other one follows). The colour
   adjustment (the test pattern) is also reached from there, with button 3.
 - **All four buttons together:** back to the PiTrex menu.
 - **Without the headset:** after 4 seconds the normal game starts, in 2D.
@@ -136,7 +137,7 @@ are watching. **If your eyes tire, try +2 or +3.**
 The colors must be drawn exactly while the right filter passes in front of
 the screen. If not, lines get **colored fringes** (blue on the green walls,
 green dots in red shots). The test pattern lets you fix it by eye: open the
-menu (**button 2**), then **button 3**; button 3 again to leave.
+menu (**buttons 1 + 2**), then **button 3**; button 3 again to leave.
 
 Each eye sees **three groups of 2 x 3 bars**: for each of its colors (blue,
 green, red), a group of three bars at the very **start** of the color and a
@@ -168,15 +169,14 @@ It is usually done once. Do it again if the colors bleed.
 
 ## Reporting a problem
 
-Press **button 1 before the game starts** (during the title music or the
-presentation). About fifty seconds into the game, the program writes
+Press **button 1 before the game starts** (during the title music). About fifty seconds into the game, the program writes
 `nz3dlog.txt` on the SD card (the picture stops for a moment). Attach that file
 to your report, in the *Issues* of this page. Without button 1, nothing is
 written.
 
 ## Credits
 
-- **Jerome V. (J.Vince)**: idea, art direction (colors, relief, presentation),
+- **Jerome V. (J.Vince)**: idea, art direction (colors, relief),
   all the tests on the console, every decision.
 - **Malban**: the PiTrex bare-metal SDK, the text routine, the emulator whose
   system ROM is used, and many examples.
@@ -190,9 +190,8 @@ written.
 - **Madtronix**: for bringing the 3D Imager back.
 - The authors of the libraries included in Malban's SDK, and the xPack project
   (ARM compiler).
-- The same author's earlier PiTrex 3D projects (*Star Trek 3D/Star Ship 3D*,
-  *Pole Position 3D*), from which the logo animation, the convergence and the
-  signature come.
+- The same author's earlier PiTrex 3D projects (*Star Ship (in 3D)*,
+  *Pole Position (in 3D)*), from which the convergence comes.
 - Everyone in the Vectrex community who keeps this machine alive.
 
 ## Rights

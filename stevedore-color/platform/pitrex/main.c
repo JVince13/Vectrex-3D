@@ -2,7 +2,7 @@
  * License: GNU GPL version 3 or later. */
 /*
  * STEVEDORE (COLOR) - PiTrex (Pi Zero 2, Malban's bare-metal environment) layer.
- * HYPERCHASE 3D's driver (itself WEB WARP 3D's and FORTRESS OF NARZOD 3D's),
+ * HYPERCHASE (IN 3D)'s driver (itself WEB WARP (IN 3D)'s and FORTRESS OF NARZOD (IN 3D)'s),
  * colour only: no relief, the game at its own speed (50 pictures a second,
  * the latest one shown at each wheel turn).
  *
@@ -309,7 +309,7 @@ static void target_update(void)
     if (need >= held || now - held_at > 4000000u) { held = need; held_at = now; }
     need = held;
     /* the title and the presentation at a steady 22 turns a second, as in
-       WEB WARP 3D and FORTRESS OF NARZOD 3D: its pictures change a lot from
+       WEB WARP (IN 3D) and FORTRESS OF NARZOD (IN 3D): its pictures change a lot from
        one second to the next (the "3D" logo is heavy, all in blue), and a
        wheel that kept changing speed for them was seen with stray red
        lines on the logo (blue lines drawn while the other eye was in its
@@ -329,7 +329,7 @@ static void target_update(void)
 /* ------------------------------------------------------------------ */
 /* where the right-blue sector starts after the index edge, in tenths of a
    degree of wheel turn: an angle, so it stays right at any speed */
-static int32_t phase_dd = -77;   /* the value found with the mire on Narzod 3D: R -7.7 deg */
+static int32_t phase_dd = -77;   /* the value found with the mire on Narzod (in 3D): R -7.7 deg */
 /* the left eye's colours, in tenths of a degree, relative to half a turn
    after the right eye's: on a headset whose disc is not exactly centred
    between the eyes they do not come exactly 180 degrees later, and no
@@ -341,7 +341,7 @@ static void calib_load(void)
     FILE *f = fopen("stcolor.ini", "r");
     if (!f) {
         /* no settings of its own yet: the wheel calibration set for
-           Fortress of Narzod 3D (same headset, same disc, same driver, same
+           Fortress of Narzod (in 3D) (same headset, same disc, same driver, same
            file layout: phase, relief, left eye) */
         static const char *const OTHER[] = { "hc3d.ini", "nz3d.ini", "ss3d.ini", "pp3d.ini", "sh3d.ini", "ww3d.ini", 0 };
         FILE *g = 0;
@@ -359,7 +359,7 @@ static void calib_load(void)
     if (fgets(buf, sizeof buf, f)) { (void)atoi(buf); }      /* (relief: none in this program) */
     if (fgets(buf, sizeof buf, f)) { int e = atoi(buf); if (e >= -150 && e <= 150) eye_dd = e; }
     if (fgets(buf, sizeof buf, f)) { (void)atoi(buf); ww3d_set_wheel(WHEEL_NARROW); }   /* Narrow Escape only: the line is kept for the file's format */
-    /* 5th line (as STAR SHIP 3D): the convergence */
+    /* 5th line (as STAR SHIP (IN 3D)): the convergence */
     if (fgets(buf, sizeof buf, f)) { (void)atoi(buf); }      /* (convergence: none) */
     fclose(f);
 }
@@ -384,7 +384,7 @@ static unsigned rom_len;
    down) is not cut always at the same place: the next turn starts where
    this one stopped, so every line still shows, less often */
 /* ------------------------------------------------------------------ */
-/*  text: one shift-register sweep per pixel row (Web Warp 3D, as is) */
+/*  text: one shift-register sweep per pixel row (Web Warp (in 3D), as is) */
 /* ------------------------------------------------------------------ */
 /* a character cell lasts 36 cycles and a pixel 2 (the shift register),
    as in the system's own print loop: same letters as the original */
@@ -992,7 +992,7 @@ static void read_input(input_t *in, int *calibrating, int *quit_hold)
                half a second (one step every 2 turns, about 1 degree a
                second). The paused picture behind shows the effect at once */
             /* joystick up / down outside the mire: the convergence (as STAR
-               SHIP 3D), the whole game further back (up) or nearer (down),
+               SHIP (IN 3D)), the whole game further back (up) or nearer (down),
                one step a push; held, it repeats after half a second */
             if (0) {
                 int cd = in->jy > 60 ? 1 : in->jy < -60 ? -1 : 0;
@@ -1265,7 +1265,7 @@ static int find_bios(void)
 }
 
 /* a message on the screen, until the four buttons are held (back to the
-   menu). Drawn as Web Warp 3D does it (raster text, pipeline). The wheel is
+   menu). Drawn as Web Warp (in 3D) does it (raster text, pipeline). The wheel is
    stopped: the text is seen without the headset. */
 /* ---- diagnosis: what was found on the card, in ww3drom.txt -------------- */
 static char diag[4096];

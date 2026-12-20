@@ -1,7 +1,7 @@
-/* FORTRESS OF NARZOD 3D - derive de vecx (Valavan Manohararajah, GPLv3).
+/* FORTRESS OF NARZOD (IN 3D) - derive de vecx (Valavan Manohararajah, GPLv3).
  * Modifications Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL version 3 ou ulterieure. */
 /*
- * vxm.c - Vectrex machine model for NARZOD 3D: 6809 + VIA 6522 + PSG
+ * vxm.c - Vectrex machine model for NARZOD (IN 3D): 6809 + VIA 6522 + PSG
  * register file + analog vector generator. Derived from vecx by Valavan
  * Manohararajah (GPLv3). Instead of keeping a picture, it hands every
  * beam segment to the caller, and lets the caller follow the program

@@ -1,7 +1,7 @@
-/* STAR TREK 3D/STAR SHIP 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* STAR SHIP (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * Licence : GNU GPL version 3 ou ulterieure. */
 /*
- * The two 3D Imager wheels HYPERCHASE 3D knows.
+ * The two 3D Imager wheels HYPERCHASE (IN 3D) knows.
  *
  * Narrow Escape / Crazy Coaster wheel, as Vide models it: per eye blue 60,
  * green 64, red 56 degrees, then 180 degrees black while the other eye sees.

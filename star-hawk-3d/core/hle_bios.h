@@ -1,4 +1,4 @@
-/* STAR HAWK 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* STAR HAWK (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * Licence : GNU GPL version 3 ou ulterieure. */
 #ifndef HLE_BIOS_H
 #define HLE_BIOS_H

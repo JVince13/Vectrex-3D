@@ -68,7 +68,7 @@ three strings.
 ## Depth
 The ground is projected towards the horizon line (`$053B`): a ground point
 at screen distance h below it is at depth ~1/h, its disparity linear in h
-(HYPERCHASE 3D's model). Road: point by point. Cars, flags, billboards:
+(HYPERCHASE (IN 3D)'s model). Road: point by point. Cars, flags, billboards:
 the depth of their lowest point (for a billboard, board and legs together;
 for the player, body, wheels, marks and explosion together). Mountains and
 horizon: the farthest depth. Texts: on the screen.

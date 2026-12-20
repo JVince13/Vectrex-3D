@@ -1,4 +1,4 @@
-/* STAR HAWK 3D - derived from vecx (Valavan Manohararajah, GPLv3).
+/* STAR HAWK (IN 3D) - derived from vecx (Valavan Manohararajah, GPLv3).
  * Modifications Copyright (C) 2026 Jerome V. (J.Vince); GNU GPL version 3 or later. */
 #include <stdio.h>
 #include "e6809.h"

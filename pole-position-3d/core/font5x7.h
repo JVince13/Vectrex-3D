@@ -1,4 +1,4 @@
-/* POLE POSITION 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* POLE POSITION (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 #ifndef FONT5X7_H
 #define FONT5X7_H

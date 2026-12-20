@@ -101,7 +101,7 @@ void font_text(turn_t *t, int chan, const char *s, int x, int y, int cw, int pw,
     }
 }
 
-/* ---- raster text (Web Warp 3D's way) ------------------------------------ */
+/* ---- raster text (Web Warp (in 3D)'s way) ------------------------------------ */
 
 uint8_t ww3d_font_row(const uint8_t *bios, char c, int r)
 {

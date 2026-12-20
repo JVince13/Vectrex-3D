@@ -1,9 +1,9 @@
-/* POLE POSITION 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* POLE POSITION (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /*
- * POLE POSITION 3D - PiTrex (Pi Zero 2, Malban's bare-metal environment) layer.
- * HYPERCHASE 3D's driver (itself WEB WARP 3D's release 16 and FORTRESS OF
- * NARZOD 3D's release 33): the Narrow Escape wheel, the game at its own
+ * POLE POSITION (IN 3D) - PiTrex (Pi Zero 2, Malban's bare-metal environment) layer.
+ * HYPERCHASE (IN 3D)'s driver (itself WEB WARP (IN 3D)'s release 16 and FORTRESS OF
+ * NARZOD (IN 3D)'s release 33): the Narrow Escape wheel, the game at its own
  * pace (about 39 pictures a second, as on the console), each turn showing
  * the latest.
  *
@@ -312,8 +312,8 @@ static void target_update(void)
     uint32_t now = v_micros();
     if (need >= held || now - held_at > 4000000u) { held = need; held_at = now; }
     need = held;
-    /* the title and the presentation at a steady 22 turns a second, as in
-       WEB WARP 3D and FORTRESS OF NARZOD 3D: its pictures change a lot from
+    /* the title and the DISPLAY page at a steady 22 turns a second, as in
+       WEB WARP (IN 3D) and FORTRESS OF NARZOD (IN 3D): its pictures change a lot from
        one second to the next (the "3D" logo is heavy, all in blue), and a
        wheel that kept changing speed for them was seen with stray red
        lines on the logo (blue lines drawn while the other eye was in its
@@ -333,7 +333,7 @@ static void target_update(void)
 /* ------------------------------------------------------------------ */
 /* where the right-blue sector starts after the index edge, in tenths of a
    degree of wheel turn: an angle, so it stays right at any speed */
-static int32_t phase_dd = -77;   /* the value found with the mire on Narzod 3D: R -7.7 deg */
+static int32_t phase_dd = -77;   /* the value found with the mire on Narzod (in 3D): R -7.7 deg */
 /* the left eye's colours, in tenths of a degree, relative to half a turn
    after the right eye's: on a headset whose disc is not exactly centred
    between the eyes they do not come exactly 180 degrees later, and no
@@ -345,7 +345,7 @@ static void calib_load(void)
     FILE *f = fopen("pp3d.ini", "r");
     if (!f) {
         /* no settings of its own yet: the wheel calibration set for
-           Hyperchase 3D, else Web Warp 3D, else Fortress of Narzod 3D (same
+           Hyperchase (in 3D), else Web Warp (in 3D), else Fortress of Narzod (in 3D) (same
            headset, same disc, same driver, same file layout: phase, relief,
            left eye) */
         FILE *g = fopen("hc3d.ini", "r");
@@ -365,7 +365,7 @@ static void calib_load(void)
     if (fgets(buf, sizeof buf, f)) { int e = atoi(buf); if (e >= -150 && e <= 150) eye_dd = e; }
     /* 4th line: the wheel (always 0, Narrow Escape: same layout as hc3d.ini) */
     if (fgets(buf, sizeof buf, f)) { /* the wheel */ }
-    /* 5th line (as STAR SHIP 3D): the convergence */
+    /* 5th line (as STAR SHIP (IN 3D)): the convergence */
     if (fgets(buf, sizeof buf, f)) { int c = atoi(buf); if (c >= -5 && c <= 5) ww3d_conv = c; }
     fclose(f);
 }
@@ -390,7 +390,7 @@ static unsigned rom_len;
    down) is not cut always at the same place: the next turn starts where
    this one stopped, so every line still shows, less often */
 /* ------------------------------------------------------------------ */
-/*  text: one shift-register sweep per pixel row (Web Warp 3D, as is) */
+/*  text: one shift-register sweep per pixel row (Web Warp (in 3D), as is) */
 /* ------------------------------------------------------------------ */
 /* a character cell lasts 36 cycles and a pixel 2 (the shift register),
    as in the system's own print loop: same letters as the original */
@@ -722,7 +722,7 @@ static void draw_sector(int k, const dlist_t *d, uint32_t t_end, uint32_t motor_
         uint32_t lines_us = (uint32_t)np * line_q4[k] / 16u;
         /* blue begins as the other eye's red ends: a blue line drawn while
            that red filter is still partly in front of the other eye is seen
-           there in red. Blue starts late, as in HYPERCHASE 3D 0.9: two
+           there in red. Blue starts late, as in HYPERCHASE (IN 3D) 0.9: two
            thirds of what the sector leaves free come first, the rest is kept
            at the end (the "3D" logo, all in blue) */
         {
@@ -989,7 +989,7 @@ static void read_input(input_t *in, int *calibrating, int *quit_hold)
                half a second (one step every 2 turns, about 1 degree a
                second). The paused picture behind shows the effect at once */
             /* joystick up / down outside the mire: the convergence (as STAR
-               SHIP 3D), the whole game further back (up) or nearer (down),
+               SHIP (IN 3D)), the whole game further back (up) or nearer (down),
                one step a push; held, it repeats after half a second */
             colour_step = 0;
             if (!test_mode) {
@@ -1036,8 +1036,8 @@ static void read_input(input_t *in, int *calibrating, int *quit_hold)
 
     /* ---- buttons 1 and 2 together open the menu, once both are let go.
        Pole Position: button 1 low gear, button 2 high gear, button 3 or 4
-       the accelerator (so neither Web Warp 3D's button 2 alone nor
-       Hyperchase 3D's 2 + 3 would do: shifting up while accelerating with
+       the accelerator (so neither Web Warp (in 3D)'s button 2 alone nor
+       Hyperchase (in 3D)'s 2 + 3 would do: shifting up while accelerating with
        3 opened the menu). Both gears at once mean nothing in the game.
        Fingers never land together: a 1 or a 2 pressed alone is held back
        from the game for 0.12 s; if the other one comes meanwhile it is the
@@ -1073,7 +1073,7 @@ static void read_input(input_t *in, int *calibrating, int *quit_hold)
        (four: back to the PiTrex menu, above) */
     int nb = 0; for (int b = 0; b < 4; b++) if (now & (1 << b)) nb++;
     *quit_hold = 0;
-    /* POLE POSITION 3D: no three-button gesture. Buttons 1 + 2 (the menu)
+    /* POLE POSITION (IN 3D): no three-button gesture. Buttons 1 + 2 (the menu)
        are pressed while the accelerator (3 or 4) is held: three buttons,
        which the phase gesture took, and nothing opened. The phase is set
        in the menu's mire */
@@ -1114,7 +1114,7 @@ static void menu_overlay(turn_t *T, int relief, int mire)
     char buf[24]; snprintf(buf, sizeof buf, "-  3D %d  +", relief);
     dl_text(T, BLUE, buf, 99, -5200, -12900, 900, 1400, 1, 7, D, 127);
     /* under the gauge, the convergence (joystick up / down), as STAR SHIP
-       3D (POLE POSITION 3D knows only the Narrow Escape wheel: no wheel
+       3D (POLE POSITION (IN 3D) knows only the Narrow Escape wheel: no wheel
        line, no colour icons) */
     snprintf(buf, sizeof buf, "CONV %s%d", ww3d_conv > 0 ? "+" : "", ww3d_conv);
     dl_text(T, BLUE, buf, 99, -3600, -10300, 900, 1400, 1, 7, D, 127);
@@ -1281,7 +1281,7 @@ static int find_bios(void)
 }
 
 /* a message on the screen, until the four buttons are held (back to the
-   menu). Drawn as Web Warp 3D does it (raster text, pipeline). The wheel is
+   menu). Drawn as Web Warp (in 3D) does it (raster text, pipeline). The wheel is
    stopped: the text is seen without the headset. */
 /* ---- diagnosis: what was found on the card, in ww3drom.txt -------------- */
 static char diag[4096];
@@ -1351,21 +1351,21 @@ int main(int argc, char **argv)
        the top of the screen was seen as a red and a blue copy side by side) */
     MAX_CONSECUTIVE_DRAWS = 16;
     int ok = 0;
-    dprint("POLE POSITION 3D - files read\r\n");
+    dprint("POLE POSITION (IN 3D) - files read\r\n");
     for (int i = 0; ROMS[i] && !ok; i++) {
         int n = hal_load(ROMS[i], rom, sizeof rom);
         if (n >= 0) note_file(ROMS[i], n);
         if (is_game(n)) { rom_len = (unsigned)n; ok = 1; }
     }
     if (!ok) { dprint("searching vectrex/:\r\n"); ok = scan_dir("vectrex", 1); }
-    if (!ok) { dprint("no Pole Position ROM found (8192 bytes, CRC C10F37D8)\r\n"); diag_save(); message("POLE POSITION 3D", "NO POLE POSITION ROM"); }
-    if (!find_bios() && !rom_from_emulator(bios)) { dprint("system ROM not found\r\n"); diag_save(); message("POLE POSITION 3D", "NO SYSTEM ROM"); }
+    if (!ok) { dprint("no Pole Position ROM found (8192 bytes, CRC C10F37D8)\r\n"); diag_save(); message("POLE POSITION (IN 3D)", "NO POLE POSITION ROM"); }
+    if (!find_bios() && !rom_from_emulator(bios)) { dprint("system ROM not found\r\n"); diag_save(); message("POLE POSITION (IN 3D)", "NO SYSTEM ROM"); }
     int r = ww3d_init(rom, rom_len, bios, psg_out);
     dprint("ROM used: %u bytes, CRC %08X (expected C10F37D8)\r\n", rom_len, nz_crc32(rom, rom_len < PP_ROM_LEN ? rom_len : PP_ROM_LEN));
     dprint(r == 1 ? "ROM acceptee\r\n" : "ROM refusee\r\n");
     diag_save();
-    if (r == 0) message("POLE POSITION 3D", "UNKNOWN ROM VERSION");
-    if (r == 2) message("POLE POSITION 3D", "UNKNOWN SYSTEM ROM");
+    if (r == 0) message("POLE POSITION (IN 3D)", "UNKNOWN ROM VERSION");
+    if (r == 2) message("POLE POSITION (IN 3D)", "UNKNOWN SYSTEM ROM");
     calib_load();
     /* the timing journal is written only on request (a file ww3dlog.on on
        the card): writing it, some 50 s into the game, is the moment the
@@ -1593,7 +1593,7 @@ int main(int argc, char **argv)
             }
         }
         if (want_log) { want_log = 0; before_pause(); motor(0); mute(); log_write(); after_pause(); }   /* in the menu: the sound comes back when the game runs again */
-        if (want_save) { want_save = 0; before_pause(); motor(0); mute(); calib_save(); after_pause(); psg_restore(); }   /* the save cut the sound again (HYPERCHASE 3D's fix) */   /* ww3d.ini only (a few bytes), not the journal */
+        if (want_save) { want_save = 0; before_pause(); motor(0); mute(); calib_save(); after_pause(); psg_restore(); }   /* the save cut the sound again (HYPERCHASE (IN 3D)'s fix) */   /* ww3d.ini only (a few bytes), not the journal */
         cur_t ^= 1;
         base += p;
     }

@@ -1,16 +1,16 @@
-/* POLAR RESCUE 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* POLAR RESCUE (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /*
- * ww3d.h - POLAR RESCUE 3D: platform independent core (the names are
- * WEB WARP 3D's, from which it grew through HYPERCHASE 3D and POLE
- * POSITION 3D 0.9).
+ * ww3d.h - POLAR RESCUE (IN 3D): platform independent core (the names are
+ * WEB WARP (IN 3D)'s, from which it grew through HYPERCHASE (IN 3D) and POLE
+ * POSITION (IN 3D) 0.9).
  *
  * The untouched Polar Rescue ROM runs in an emulated Vectrex (vxm_vecx.c).
  * Every beam segment it draws is captured, tagged with the game routine
  * that drew it, given a colour and a depth, and redrawn on the real Vectrex
  * once per colour sector and per eye of the 3D Imager wheel.
- * The presentation ("in 3D", "and in COLOR"), the text helpers and the
- * PiTrex driver are FORTRESS OF NARZOD 3D's, which grew out of this one.
+ * The text helpers and the
+ * PiTrex driver are FORTRESS OF NARZOD (IN 3D)'s, which grew out of this one.
  *
  * Coordinates: beam units centred on the screen, x to the right, y up,
  * about +-16500 horizontally and +-20500 vertically.
@@ -62,8 +62,8 @@ typedef struct {
     uint8_t n;                /* characters */
     uint8_t prio;             /* 1: printed first in its sector, before every line (the score) */
     uint8_t fast;             /* 1: each row reached from zero instead of the sweep back */
-    uint8_t again;            /* 1: printed a second time at the same place: the same dots, twice the light (STAR SHIP 3D's messages) */
-    uint8_t rowsel;           /* 0: its 7 rows of dots; 1: rows 1, 3, 5, 7 only; 2: rows 2, 4, 6 only (POLAR RESCUE 3D's launch message, its rows shared between two colours) */
+    uint8_t again;            /* 1: printed a second time at the same place: the same dots, twice the light (STAR SHIP (IN 3D)'s messages) */
+    uint8_t rowsel;           /* 0: its 7 rows of dots; 1: rows 1, 3, 5, 7 only; 2: rows 2, 4, 6 only (POLAR RESCUE (IN 3D)'s launch message, its rows shared between two colours) */
     char s[24];
 } text_t;
 
@@ -100,7 +100,7 @@ typedef void (*psg_out_fn)(unsigned reg, unsigned val);
    Returns 1 if ready, 0 if the cartridge is not Polar Rescue, 2 if the
    system ROM does not look like one. */
 int  ww3d_init(const uint8_t *rom, unsigned romlen, const uint8_t *bios, psg_out_fn psg);
-/* advance the game (or the presentation) by 'cycles' 1.5 MHz cycles */
+/* advance the game by 'cycles' 1.5 MHz cycles */
 void ww3d_run(uint32_t cycles, const input_t *in);
 /* the six display lists of one wheel turn, from the latest picture */
 void ww3d_compose(turn_t *t);
@@ -115,11 +115,11 @@ int  ww3d_in_intro(void);
 void ww3d_skip_intro(void);
 
 /* relief intensity, 0 (flat: colour only) .. 10 (max); 8 = the tuned
-   default. Scales every depth the game draws (not the presentation's) */
+   default. Scales every depth the game draws (not the title page's) */
 extern int ww3d_relief;
 extern int ww3d_load_q8[3];   /* how full blue, green, red are (256 = full), set by the platform each turn */
 extern int ww3d_style;        /* the mountain: 0 classic (green), 1 improved (orange flanks, white snow) */
-/* 1: no wheel: the plain game, 2D, one colour (green), no presentation */
+/* 1: no wheel: the plain game, 2D, one colour (green) */
 extern int ww3d_flat;
 /* for the menu's preview: the colours (levels 0..16, blue, green, red)
    of the road, the other cars and the player's car with wheel w */

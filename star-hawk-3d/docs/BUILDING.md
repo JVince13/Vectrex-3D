@@ -1,4 +1,4 @@
-# Building Star Hawk 3D — Compiler Star Hawk 3D
+# Building Star Hawk (in 3D) — Compiler Star Hawk (in 3D)
 
 For developers only: players just need `sh3d.img` from the Releases page.
 Réservé aux développeurs : les joueurs n'ont besoin que de `sh3d.img` (page *Releases*).
@@ -23,15 +23,15 @@ L'empreinte de chaque `sh3d.img` publié est dans le CHANGELOG.
 
 | folder | content |
 |---|---|
-| `core/` | the emulator (from *vecx*), the capture of the game's vectors, colors and depth, the presentation / l'émulateur, la capture, couleurs et relief, la présentation |
+| `core/` | the emulator (from *vecx*), the capture of the game's vectors, colors and depth, the title page / l'émulateur, la capture, couleurs et relief, la page de titre |
 | `platform/pitrex/` | the wheel driver, the menu, the test pattern, the log, the SD card / le pilote de la roue, le menu, la mire, le journal, la carte SD |
 | `host/` | PC simulators used for the measurements (see [host/README.md](../host/README.md)) / simulateurs PC |
 | `docs/ROM-MAP.md` | what the port relies on in the cartridge (drawing sites, objects) / ce que le portage utilise dans la cartouche |
 | `tools/` | a small 6809 disassembler, a probe of the system ROM routines and a tracer that links each vector to the cartridge address that drew it / un petit désassembleur 6809, une sonde des routines de la ROM système et un traceur |
 
-The common parts (driver, presentation, renderer) are those of *Star Trek 3D/Star Ship 3D*
+The common parts (driver, renderer) are those of *Star Ship (in 3D)*
 0.9; only the game-specific part of `core/ww3d.c` differs.
-Les parties communes (pilote, présentation, rendu) sont celles de *Star Trek 3D/Star Ship
-3D* 0.9 ; seule la partie propre au jeu de `core/ww3d.c` diffère.
+Les parties communes (pilote, rendu) sont celles de *Star Ship (in 3D)*
+0.9 ; seule la partie propre au jeu de `core/ww3d.c` diffère.
 
 Never add a ROM (game or console) to the repository. / N'ajoutez jamais de ROM au dépôt.

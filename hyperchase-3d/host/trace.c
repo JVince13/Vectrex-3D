@@ -1,4 +1,4 @@
-/* HYPERCHASE 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* HYPERCHASE (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /* host only: runs the untouched Hyperchase image in the emulator and reports,
    for every vector drawn, which cartridge instruction drew it (the last PC

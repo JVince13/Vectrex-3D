@@ -1,4 +1,4 @@
-/* HYPERCHASE 3D - derive de vecx (Valavan Manohararajah, GPLv3).
+/* HYPERCHASE (IN 3D) - derive de vecx (Valavan Manohararajah, GPLv3).
  * Modifications Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL version 3 or later. */
 #include <string.h>
 #include <stdio.h>
@@ -1148,7 +1148,7 @@ const char *vecx_state_name(size_t off)
     return "?";
 }
 
-/* HYPERCHASE 3D: the game's refresh timer runs out now (one picture per
+/* HYPERCHASE (IN 3D): the game's refresh timer runs out now (one picture per
    wheel turn: the wheel is the clock, not the timer) */
 void vecx_t2_expire(void)
 {

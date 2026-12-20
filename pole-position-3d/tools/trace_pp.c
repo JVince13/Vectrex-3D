@@ -1,6 +1,6 @@
-/* POLE POSITION 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* POLE POSITION (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
-/* trace_pp.c - host probe for POLE POSITION 3D: runs the untouched cartridge
+/* trace_pp.c - host probe for POLE POSITION (IN 3D): runs the untouched cartridge
    in the emulated Vectrex, records for every beam segment the cartridge
    address that asked for it (the last PC in cartridge space before the
    system ROM), and writes per frame:

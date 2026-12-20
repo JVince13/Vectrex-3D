@@ -1,9 +1,9 @@
-/* HYPERCHASE 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* HYPERCHASE (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /*
- * HYPERCHASE 3D - core: emulation glue, capture, classification, depth,
+ * HYPERCHASE (IN 3D) - core: emulation glue, capture, classification, depth,
  * colours and the 6-sector stereo renderer. See ww3d.h and doc/ROM-MAP.md.
- * Grown out of WEB WARP 3D (same structure, same renderer).
+ * Grown out of WEB WARP (IN 3D) (same structure, same renderer).
  * GPLv3.
  */
 #include <string.h>
@@ -30,14 +30,14 @@ typedef uint8_t col_t;
 #define C_WHITE  RGB(3, 3, 3)
 
 int ww3d_relief = 8;        /* 0..10, from the menu */
-int ww3d_conv = 0;          /* -5..+5, from the menu: the whole game moved back (+) or forward (-), CONV_STEP a step (as STAR SHIP 3D) */
+int ww3d_conv = 0;          /* -5..+5, from the menu: the whole game moved back (+) or forward (-), CONV_STEP a step (as STAR SHIP (IN 3D)) */
 #define CAR_ZOOM 1
 #define CONV_STEP 300
 int ww3d_flat = 0;          /* no wheel: plain 2D game, green */
 int ww3d_last_counts[PH_N];
 uint32_t ww3d_frames;
 int ww3d_frame_lock = 1;    /* one game picture per wheel turn */
-static int stage = 0;       /* 0 console start + title, 1 presentation, 2 game */
+static int stage = 0;       /* 0 console start + title, 2 game */
 static int title_go = 0;    /* the console's title page (HYPERCHASE / (c) GCE 1982) is up */
 
 extern void (*e6809_pc_hook)(unsigned pc, unsigned s);
@@ -47,7 +47,7 @@ extern void vecx_t2_expire(void);
 
 /* depth, a strong relief: the horizon well behind the screen, the road
    comes forward and the player's car stands out of it */
-/* as strong as FORTRESS OF NARZOD 3D (+3200 far, -3100 near): the horizon
+/* as strong as FORTRESS OF NARZOD (IN 3D) (+3200 far, -3100 near): the horizon
    +3200, the bottom of the screen (about 21000 below the horizon, the
    player's car) -3100; the first version (+1200 / -1600) was found weaker
    than the other two games */
@@ -99,7 +99,7 @@ static const uint8_t SCEN_SHAPE[N_SHAPES] = {
 };
 
 /* mixed colours: the same line drawn in several sectors of the same eye
-   (same disparity, same relief); levels as in WEB WARP 3D's trophies */
+   (same disparity, same relief); levels as in WEB WARP (IN 3D)'s trophies */
 #define C_BROWN  RGB(2, 1, 0)      /* dark red with a little green */
 #define C_VIOLET RGB(2, 0, 3)      /* blue with some red ("purple") */
 #define C_PINK   RGB(3, 1, 2)      /* red, some blue, a touch of green (brighter, more pink than magenta) */
@@ -219,8 +219,7 @@ static void on_pc(unsigned pc, unsigned s)
         cur_site = pc;
         if (pc == 0x001D && !in_cart_boot) {
             in_cart_boot = 1; fr[fr_build].n = 0; fr[fr_build].ntx = 0; cur_obj = 0;
-            /* the cartridge starts: the presentation, while it waits there */
-            if (stage < 2 || restart_req) { restart_req = 0; stage = ww3d_flat ? 2 : 1; if (stage == 1) intro_start(); }
+            if (stage < 2 || restart_req) { restart_req = 0; stage = 2; }   /* the title page goes straight on to the game */
         }
         if (pc == 0x032D) {                                   /* a scenery object is created from the course */
             unsigned x = e6809_get_x() & 0xffff;
@@ -675,7 +674,6 @@ int ww3d_init(const uint8_t *game, unsigned romlen, const uint8_t *bios, psg_out
     memcpy(cart, game, 4096);                  /* the image is used as is */
     memcpy(rom, bios, 8192);
     font_init(rom);
-    intro_init(psg);
     e6809_pc_hook = on_pc;
     vec_hook = on_vec;
     psg_hook = on_psg;
@@ -700,21 +698,13 @@ static void feed_input(const input_t *in)
 
 void ww3d_run(uint32_t cycles, const input_t *in)
 {
-    static int hold_buttons;
     static const input_t none = { 0, 0, 0 };
-    if (stage == 1) {                          /* the presentation; the game waits */
-        if (!intro_run(cycles, in)) { stage = 2; hold_buttons = 1; frames_allowed = frames_done; }
-        return;
-    }
     if (stage == 0) {
         /* before the title page: not shown, not heard, run fast; the
            title page and its tune: at their own pace */
         feed_input(&none); vecx_emu(title_go ? (long)cycles : (long)cycles * 6); return;
     }
-    /* the button that skipped the presentation must not also answer the
-       game: nothing until it is let go */
-    if (hold_buttons && !(in->buttons & 0x0f)) hold_buttons = 0;
-    feed_input(hold_buttons ? &none : in);
+    feed_input(in);
     /* one picture per turn: the game stops at the end of its picture until
        the next turn allows another (short steps, so it stops right there) */
     while (cycles > 0) {
@@ -730,8 +720,7 @@ void ww3d_compose(turn_t *t)
 {
     for (int p = 0; p < PH_N; p++) t->ph[p].n = t->ph[p].nt = t->ph[p].np = t->ph[p].ns = 0;
     if (stage == 0) { if (title_go) intro_title(t, 99); goto out; }
-    if (stage == 1) { intro_compose(t); goto out; }
-    if (restart_req) goto out;      /* game over: the presentation comes again when the cartridge starts */
+    if (restart_req) goto out;      /* game over: the title page comes again when the cartridge starts */
     if (fr_show < 0) goto out;
     render_game(&fr[fr_show], t);
 out:
@@ -742,7 +731,7 @@ out:
 int ww3d_dbg_state(void) { return (int)(frames_done & 0xffff) | stage << 16; }
 
 /* ===================================================================== */
-/*  drawing order (FORTRESS OF NARZOD 3D's)                              */
+/*  drawing order (FORTRESS OF NARZOD (IN 3D)'s)                              */
 /* ===================================================================== */
 /* Lines that cost a whole positioning and show nothing: a zero-length line
    on a corner some other line already reaches, and the same segment drawn

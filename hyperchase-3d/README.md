@@ -1,4 +1,4 @@
-# Hyperchase 3D
+# Hyperchase (in 3D)
 
 **Stereoscopic 3D and color for the Vectrex, from the original, unmodified cartridge.**
 
@@ -63,7 +63,7 @@ Download `HYPERCHASE3D_PiTrex_v0.9.1.zip` from the
 3. Start the PiTrex and choose **GS BASIC** (or the entry borrowed) in its
    menu.
 4. Wheel timing: while there is no `hc3d.ini`, the program takes the timing of
-   *Fortress of Narzod 3D* (`nz3d.ini`) if it is on the card: same headset,
+   *Fortress of Narzod (in 3D)* (`nz3d.ini`) if it is on the card: same headset,
    same wheel. Otherwise use the test pattern below.
 
 If a message stays on the screen instead:
@@ -80,9 +80,8 @@ on the SD card: it lists the files that were read and why they were rejected.
 
 ## Playing
 
-- The wheel spins up, the cartridge's title page and its music appear, then the
-  presentation (*in 3D… and in color*), then the game's own selection page.
-  Any button skips the presentation.
+- The wheel spins up, the cartridge's title page and its music appear, then the game's own
+  selection page.
 - **In the game:** the original controls: **button 1** gear up, **button 2**
   gear down, **button 3** brake, **button 4** accelerate.
 - **Buttons 1 and 2 together** (press both, then release): pause and settings
@@ -138,8 +137,7 @@ bar and the texts stay on the glass. **If your eyes tire, try +2 or +3.**
 ### The test pattern
 
 The colors must be drawn exactly while the right filter passes in front of the
-screen. If not, lines get **colored fringes**, and the **"3D" logo of the
-presentation shows stray red lines**. The test pattern lets you fix it by eye:
+screen. If not, lines get **colored fringes** and **stray lines**. The test pattern lets you fix it by eye:
 open the menu (**buttons 1 + 2**), then **button 3**; button 3 again to leave.
 
 Each eye sees **three groups of 2 x 3 bars**: for each of its colors (blue,
@@ -165,7 +163,7 @@ found at another speed did not fit the game.
    fringe of another color on its edges and no bar missing.
 2. **Close your right eye.** The left eye reads `L x.x (CLOSE R)`. Same thing
    with the joystick **left / right**. **Take your time with the left eye**:
-   its setting is the one that clears the stray lines on the logo.
+   its setting is the one that clears the stray lines.
 3. Stay **in the middle** of the range where all the bars are pure. **Button
    4** saves, **button 1** cancels.
 
@@ -173,7 +171,7 @@ It is usually done once. Do it again if the colors bleed.
 
 ## Credits
 
-- **Jerome V. (J.Vince)**: idea, art direction (colors, relief, presentation),
+- **Jerome V. (J.Vince)**: idea, art direction (colors, relief),
   code, all the tests on the console, every decision.
 - **Malban**: the PiTrex bare-metal SDK, the text routine, the emulator whose
   system ROM is used, and many examples.
@@ -189,9 +187,8 @@ It is usually done once. Do it again if the colors bleed.
 - **Madtronix**: for bringing the 3D Imager back.
 - The authors of the libraries included in Malban's SDK, and the xPack project
   (ARM compiler).
-- The same author's earlier PiTrex 3D projects (*Fortress of Narzod 3D*,
-  *Star Ship 3D*), from which the logo animation, the settings menu and the
-  signature come.
+- The same author's earlier PiTrex 3D projects (*Fortress of Narzod (in 3D)*,
+  *Star Ship (in 3D)*), from which the settings menu comes.
 - Everyone in the Vectrex community who keeps this machine alive.
 
 ## Rights

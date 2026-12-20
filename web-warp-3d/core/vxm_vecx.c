@@ -1,4 +1,4 @@
-/* WEB WARS 3D/WEB WARP 3D - derived from vecx (Valavan Manohararajah, GPLv3).
+/* WEB WARS (IN 3D)/WEB WARP (IN 3D) - derived from vecx (Valavan Manohararajah, GPLv3).
  * Modifications Copyright (C) 2026 Jerome V. (J.Vince); GNU GPL version 3 or later. */
 #include <string.h>
 #include <stdio.h>

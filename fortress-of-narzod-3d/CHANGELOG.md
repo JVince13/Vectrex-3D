@@ -1,4 +1,4 @@
-# Fortress of Narzod 3D — Changelog / Journal des versions
+# Fortress of Narzod (in 3D) — Changelog / Journal des versions
 
 Versioning: `MAJOR.MINOR.PATCH` ([semver](https://semver.org)). The number is in
 `VERSION`; each release is a git tag `narzod-vX.Y.Z` (the repository holds several
@@ -7,6 +7,23 @@ games) and a zip named
 Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro est dans `VERSION`, chaque
 version est un tag git `narzod-vX.Y.Z` (le dépôt contient plusieurs jeux) et un zip `NARZOD3D_PiTrex_vX.Y.Z.zip` dont
 l'empreinte MD5 de `nz3d.img` est donnée ci-dessous.
+
+## 0.9.4 — 2026-12-21
+
+`nz3d.img` MD5 `5a67561e0b306485faa65a242d5de272` (PiTrex, Pi Zero 2; not yet tested on a console / pas encore essayée sur console).
+
+- The title page goes straight on to the game: the *in 3D* and *AND IN COLOR*
+  pages, and the signature, are gone.
+- The pause and settings menu now opens with buttons 1 and 2 together, as in
+  the other games (button 2 alone used to open it).
+- Name: the original name followed by “(in 3D)”.
+- Nothing else changed: same game, same 3D, same colors, same settings.
+- La page de titre s'enchaîne directement avec le jeu : les pages *in 3D* et
+  *AND IN COLOR*, et la signature, sont retirées.
+- Le menu de pause et de réglage s'ouvre désormais avec les boutons 1 et 2
+  ensemble, comme dans les autres jeux (auparavant le bouton 2 seul).
+- Nom : le nom d'origine suivi de « (in 3D) ».
+- Rien d'autre ne change : même jeu, même 3D, mêmes couleurs, mêmes réglages.
 
 ## 0.9.3 — 2026-12-13
 
@@ -30,7 +47,7 @@ l'empreinte MD5 de `nz3d.img` est donnée ci-dessous.
 
 ## 0.9.2 — 2026-12-06
 
-`nz3d.img` MD5 `2e167f27cd9c0c4d3ac858f09a749c8b` (PiTrex; the button fix is Star Ship 3D's code, checked there in simulation / la correction des boutons est le code de Star Ship 3D, vérifié en simulation).
+`nz3d.img` MD5 `2e167f27cd9c0c4d3ac858f09a749c8b` (PiTrex; the button fix is Star Ship (in 3D)'s code, checked there in simulation / la correction des boutons est le code de Star Ship (in 3D), vérifié en simulation).
 
 - Buttons 1 + 2 pressed again while the settings menu is open do nothing (button 1 closed it and the changes were lost) /
   les boutons 1 + 2 pressés de nouveau dans le menu des réglages n'ont plus

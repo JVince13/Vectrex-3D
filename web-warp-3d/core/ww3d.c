@@ -1,7 +1,7 @@
-/* WEB WARS 3D/WEB WARP 3D - Copyright (C) 2026 Jerome V. (J.Vince)
+/* WEB WARS (IN 3D)/WEB WARP (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
  * License: GNU GPL version 3 or later. */
 /*
- * WEB WARS 3D/WEB WARP 3D - core: emulation glue, capture, classification, depth,
+ * WEB WARS (IN 3D)/WEB WARP (IN 3D) - core: emulation glue, capture, classification, depth,
  * colour schemes and the 6-sector stereo renderer. See ww3d.h.
  * GPLv3.
  */
@@ -31,7 +31,7 @@ typedef uint8_t col_t;
 #define C_WHITE  RGB(3, 3, 3)
 
 int ww3d_relief = 8;        /* 0..10, from the menu; 8 by default */
-int ww3d_conv = 0;          /* -5..+5, from the menu (as STAR SHIP 3D): the whole game moved back (+) or forward (-), CONV_STEP a step */
+int ww3d_conv = 0;          /* -5..+5, from the menu (as STAR SHIP (IN 3D)): the whole game moved back (+) or forward (-), CONV_STEP a step */
 #define CONV_STEP 300
 int ww3d_flat = 0;          /* no wheel: plain 2D game, green */
 int ww3d_colours = 1;       /* the colour combination 1..6, chosen in the menu */
@@ -39,9 +39,8 @@ int ww3d_unlocked = 0;
 int ww3d_save_req = 0;      /* the platform writes the settings now (set once, the platform clears it) */      /* the choice is open: 20 creatures delivered in one game (kept in ww3d.ini) */
 int ww3d_last_counts[PH_N];
 uint32_t ww3d_frames;
-static int stage = 0;       /* 0 console start + title, 1 presentation, 2 game */
+static int stage = 0;       /* 0 console start + title, 1 COLORS page, 2 game */
 static int title_go = 0;    /* the console's title page (WEB WARP / (c) GCE 1983) is up */
-static int finale = 0;      /* the presentation again, as the end screen */
 
 extern void (*e6809_pc_hook)(unsigned pc, unsigned s);
 extern unsigned e6809_get_x(void);
@@ -183,11 +182,11 @@ static void on_pc(unsigned pc, unsigned s)
         cur_site = pc;
         if (pc == 0x001D && !in_cart_boot) {
             in_cart_boot = 1; fr[fr_build].n = 0; fr[fr_build].ntx = 0; cur_obj = 0;
-            /* the cartridge starts: the presentation, while it waits there */
-            /* after a game (the console restarted by the program), with the
-               choice open: the COLORS page at once, the presentation left out */
-            if (stage < 2 || restart_req) { int after = restart_req; restart_req = 0; stage = ww3d_flat ? 2 : 1; finale = 0;
-                if (stage == 1) { intro_colors_page = ww3d_unlocked; intro_start(); if (after && ww3d_unlocked) intro_choose(); } }
+            /* the title page goes straight on to the game, or to the COLORS
+               page once the choice is open */
+            if (stage < 2 || restart_req) { restart_req = 0;
+                stage = !ww3d_flat && ww3d_unlocked ? 1 : 2;
+                if (stage == 1) { intro_colors_page = 1; intro_start(); intro_choose(); } }
         }
 #ifdef WW_FORCECAP
         { static double nxt = -1; double ts = cyc_total / 1.5e6; if (nxt < 0) nxt = atof(getenv("FORCECAP") ? getenv("FORCECAP") : "20");
@@ -504,15 +503,13 @@ static void room_enter(void)
 
 static int rounds_done = 0;         /* creatures delivered in this game */
 static int colors_now = 0;          /* the choice has just opened: the COLORS page as the room is left */
-static int end_pending = 0;         /* show the end screen */
-static int end_shown = 0;           /* once per game */
 #ifdef WW_FORCECAP
 void ww_dbg_rounds19(void) { rounds_done = 19; }
 #endif
 #ifdef WW_TEST2
 void ww_test2(void) { if (rounds_done == 1) { rounds_done = 19; write8_bus(0xC8BE, 20); } }
 #endif
-static void game_reset(void) { colors_now = 0; round_no = rounds_done = 0; room_visits = 0; dealt = 0; was_in_room = 0; end_pending = 0; end_shown = 0; }
+static void game_reset(void) { colors_now = 0; round_no = rounds_done = 0; room_visits = 0; dealt = 0; was_in_room = 0; }
 static unsigned trophies(void) { return vecx_ram_read(0xC8BE) & 0x7F; }
 
 static void room_leave(void)
@@ -524,14 +521,13 @@ static void room_leave(void)
     rounds_done++;
     /* the colours no longer change by themselves: 20 creatures delivered in
        one and the same game open the choice of the colour combinations in
-       the menu, for good. After 120 creatures, the end screen */
+       the menu, for good */
     /* left before the 3 s (a button): the choice opens now, written at once
        too, as the room gives way to the web */
     /* counted on the player's own creatures ($C8BE, swapped with the
        other player's at each change of player): in a game for two, each
        must deliver his 20; the two players' together do not count */
     if (trophies() >= 20 && !ww3d_unlocked) { ww3d_unlocked = 1; ww3d_save_req = 1; colors_now = 1; }
-    if (rounds_done >= 120) end_pending = 1;
 }
 
 /* ===================================================================== */
@@ -991,7 +987,7 @@ int ww3d_stage(void) { return stage; }
 int ww3d_title_ready(void) { return title_go; }         /* the console's title page is up */
 int ww3d_in_game(void) { return stage == 2 && in_cart_boot; }
 int ww3d_in_intro(void) { return stage < 2; }
-void ww3d_skip_intro(void) { stage = 2; finale = 0; }
+void ww3d_skip_intro(void) { stage = 2; }
 int ww3d_scheme_now(void) { return ww3d_unlocked && ww3d_colours >= 1 && ww3d_colours <= 6 ? ww3d_colours - 1 : 0; }
 void ww3d_scheme_levels(int k, uint8_t lev[3][3])
 {
@@ -1030,8 +1026,8 @@ int ww3d_init(const uint8_t *game, unsigned romlen, const uint8_t *bios, psg_out
        starts at once */
     vecx_ram()[0x3FE] = 0x73; vecx_ram()[0x3FF] = 0x21;
     in_cart_boot = 0; restart_req = 0; fr_show = -1; fr[0].n = fr[1].n = 0;
-    round_no = rounds_done = 0; room_visits = 0; dealt = 0; was_in_room = 0; end_pending = 0; end_shown = 0;
-    stage = 0; finale = 0; title_go = 0;
+    round_no = rounds_done = 0; room_visits = 0; dealt = 0; was_in_room = 0;
+    stage = 0; title_go = 0;
     return 1;
 }
 
@@ -1047,8 +1043,8 @@ void ww3d_run(uint32_t cycles, const input_t *in)
 {
     static int hold_buttons;
     static const input_t none = { 0, 0, 0 };
-    if (stage == 1) {                          /* the presentation; the game waits */
-        if (!intro_run(cycles, in)) { stage = 2; hold_buttons = 1; finale = 0;
+    if (stage == 1) {                          /* the COLORS page; the game waits */
+        if (!intro_run(cycles, in)) { stage = 2; hold_buttons = 1;
 #ifdef WW_FORCECAP
             fprintf(stderr, "INTRO END at %.1f s\n", cyc_total / 1.5e6);
 #endif
@@ -1060,7 +1056,7 @@ void ww3d_run(uint32_t cycles, const input_t *in)
            title page and its tune: at their own pace */
         feed_input(&none); vecx_emu(title_go ? (long)cycles : (long)cycles * 6); return;
     }
-    /* the button that skipped the presentation must not also answer the
+    /* the button that left the COLORS page must not also answer the
        game: nothing until it is let go */
     if (hold_buttons && !(in->buttons & 0x0f)) hold_buttons = 0;
     if (!dealt && !hold_buttons && (in->buttons & 0x0f)) deal_now();   /* the player starts the game */
@@ -1088,7 +1084,7 @@ void ww3d_run(uint32_t cycles, const input_t *in)
            COLORS page, button 4 takes it up again where it was, in the
            colours chosen */
         if (colors_now && fr_show >= 0 && !fr[fr_show].trophy_room && !ww3d_flat) {
-            colors_now = 0; stage = 1; finale = 0; intro_colors_page = 1; intro_start(); intro_choose();
+            colors_now = 0; stage = 1; intro_colors_page = 1; intro_start(); intro_choose();
 #ifdef WW_FORCECAP
             fprintf(stderr, "COLORS PAGE at %.1f s\n", cyc_total / 1.5e6);
 #endif
@@ -1107,9 +1103,9 @@ void ww3d_compose(turn_t *t)
     if (stage == 0) { if (title_go) intro_title(t, 99); goto out; }
     if (stage == 1) { intro_compose(t); goto out; }
     if (restart_req) {
-        /* game over: the program restarts the console; the presentation
+        /* game over: the program restarts the console; its title page
            comes again when the cartridge starts */
-        round_no = rounds_done = 0; room_visits = 0; dealt = 0; was_in_room = 0; end_pending = 0; end_shown = 0;
+        round_no = rounds_done = 0; room_visits = 0; dealt = 0; was_in_room = 0;
         goto out;
     }
     if (fr_show < 0) goto out;
@@ -1118,13 +1114,6 @@ void ww3d_compose(turn_t *t)
         if (f->trophy_room && !was_in_room) room_enter();
         if (!f->trophy_room && was_in_room) room_leave();
         was_in_room = f->trophy_room;
-        if (end_pending && !end_shown && !ww3d_flat) {
-            /* every combination played (120 creatures): the presentation
-               again as the end screen, then the game goes on */
-            end_pending = 0; end_shown = 1; finale = 1; stage = 1; intro_colors_page = 0; intro_start();
-            intro_compose(t);
-            goto out;
-        }
         render_game(f, t);
     }
 out:
@@ -1132,10 +1121,10 @@ out:
     for (int p = 0; p < PH_N; p++) ww3d_last_counts[p] = t->ph[p].n;
 }
 
-int ww3d_dbg_state(void) { return was_in_room | round_no << 4 | (int)trophies() << 8 | end_pending << 16; }
+int ww3d_dbg_state(void) { return was_in_room | round_no << 4 | (int)trophies() << 8; }
 
 /* ===================================================================== */
-/*  drawing order (FORTRESS OF NARZOD 3D's)                              */
+/*  drawing order (FORTRESS OF NARZOD (IN 3D)'s)                              */
 /* ===================================================================== */
 /* Lines that cost a whole positioning and show nothing: a zero-length line
    on a corner some other line already reaches, and the same segment drawn
