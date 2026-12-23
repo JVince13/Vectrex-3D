@@ -31,7 +31,7 @@
  *     lowered just enough, smoothly, instead of letting a picture spill into
  *     the next colour.
  *   - phase: the expected time of the next index is predicted from the
- *     last ones; calibration (buttons 1+2+3 + joystick left/right) moves
+ *     last ones; calibration (buttons 1+2 + joystick left/right) moves
  *     every sector by the same offset, saved to pr3d.ini.
  *
  * FILES (on the SD card, as for Malban's Vectrex emulators):
@@ -973,11 +973,11 @@ static int32_t menu_was_phase, menu_was_eye; static int menu_was_relief, menu_wa
 static int colour_step = 0, conv_step = 0;
 static uint8_t prev_buttons = 0;
 static int relief_step = 0, phase_step = 0;
-static int gest23 = 0;                    /* buttons 2 + 3 held together: the menu, once let go */
-static uint8_t held_back = 0;             /* 2 or 3 just pressed alone, not yet given to the game */
+static int gest12 = 0;                    /* buttons 1 + 2 held together: the menu, once let go */
+static uint8_t held_back = 0;             /* 1 or 2 just pressed alone, not yet given to the game */
 static uint32_t held_since = 0;
 static uint8_t pulse_mask = 0; static uint32_t pulse_until = 0;   /* a short press given to the game late */
-#define GESTURE_US 120000u                /* the other one of 2 + 3 may come this long after the first */
+#define GESTURE_US 120000u                /* the other one of 1 + 2 may come this long after the first */
 static int want_save = 0;                 /* settings to write (done between two turns) */
 static uint8_t menu_held = 0;              /* buttons held from the game when the menu opened */
 static int want_log = 0;                  /* the journal to write (button 2 in the menu) */
@@ -1101,24 +1101,22 @@ static void read_input(input_t *in, int *calibrating, int *quit_hold)
         return;
     }
 
-    /* ---- buttons 1, 2 and 3 together open the menu, once all are let go.
-       Polar Rescue uses button 1 (pause), 2 and 3 (reverse and forward
-       thrust) and 4 (fire): with 1 + 2 (POLE POSITION (IN 3D)'s gesture) the
-       menu opened in a game, and its button 2 wrote the journal (black
-       screen, wheel stopped). A 1, 2 or 3 alone reaches the game 0.12 s
-       late; the menu opens even while button 4 is held.
-       Fingers never land together: a 1 or a 2 pressed alone is held back
-       from the game for 0.12 s; if the other one comes meanwhile it is the
-       menu and the game sees neither, otherwise the game gets it then. The
-       shield and the lasers are never held back ---- */
+    /* ---- buttons 1 and 2 together open the menu, once both are let go
+       (the gesture of the other games). Polar Rescue uses button 1 (pause),
+       2 and 3 (reverse and forward thrust) and 4 (fire). Fingers never land
+       together: a 1 or a 2 pressed alone is held back from the game for
+       0.12 s; if the other one comes meanwhile it is the menu and the game
+       sees neither, otherwise the game gets it then. The forward thrust and
+       the fire are never held back, and while one of them is held 1 + 2 does
+       not open the menu ---- */
     {
         uint32_t tn = v_micros();
-        uint8_t new12 = (uint8_t)(now & ~was & 0x07);
-        if ((now & 0x07) == 0x07 && !ww3d_flat) { gest23 = 1; held_back = 0; }   /* buttons 1 + 2 + 3: 1 and 2 are the pause and the reverse thrust, often pressed together in a game */
-        if (gest23) {
-            in->buttons &= (uint8_t)~0x07;
-            if (!(now & 0x07)) {               /* all three let go: the menu */
-                gest23 = 0; menu_page = 1; relief_step = 0; menu_held = now;
+        uint8_t new12 = (uint8_t)(now & ~was & 0x03);
+        if ((now & 0x03) == 0x03 && !ww3d_flat && !(now & 0x0C)) { gest12 = 1; held_back = 0; }
+        if (gest12) {
+            in->buttons &= (uint8_t)~0x03;
+            if (!(now & 0x03)) {               /* both let go: the menu */
+                gest12 = 0; menu_page = 1; relief_step = 0; menu_held = now;
                 menu_was_phase = phase_dd; menu_was_eye = eye_dd; menu_was_relief = ww3d_relief; menu_was_conv = ww3d_conv; menu_was_wheel = ww3d_wheel; colour_step = 0; conv_step = 0;
                 mute();
             }

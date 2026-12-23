@@ -6,6 +6,21 @@ Versioning: `MAJOR.MINOR.PATCH` ([semver](https://semver.org)). The number is in
 Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro est dans `VERSION`, chaque
 version est un tag git `polar-rescue-vX.Y.Z` et un zip `POLARRESCUE3D_PiTrex_vX.Y.Z.zip`.
 
+## 0.9.2 — 2026-12-23
+
+`pr3d.img` MD5 `9607f971eba7d123e531eca2bec88148` (PiTrex, Pi Zero 2).
+
+- The pause and settings menu now opens with buttons 1 and 2 together, as in
+  the other games (it took buttons 1, 2 and 3). It does not open while button
+  3 or 4 is held.
+- Button 3 (forward thrust) reaches the game at once: it is no longer held
+  back for 0.12 s.
+- Le menu de pause et de réglage s'ouvre désormais avec les boutons 1 et 2
+  ensemble, comme dans les autres jeux (il fallait les boutons 1, 2 et 3). Il
+  ne s'ouvre pas tant que le bouton 3 ou 4 est enfoncé.
+- Le bouton 3 (marche avant) arrive tout de suite au jeu : il n'est plus
+  retenu 0,12 s.
+
 ## 0.9.1 — 2026-12-21
 
 `pr3d.img` MD5 `c83e22c7b0704215ad44bb0da33b539c` (PiTrex, Pi Zero 2; tested on a console / essayée sur console).

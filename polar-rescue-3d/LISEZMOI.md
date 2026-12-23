@@ -86,9 +86,9 @@ sur la carte SD : il liste les fichiers lus et la raison d'un refus.
   cartouche et le jeu.
 - **Dans le jeu :** les commandes d'origine : joystick pour diriger et
   plonger, **bouton 1** la pause, **boutons 2 et 3** la marche arrière et la poussée avant, **bouton 4**
-  pour tirer. Un bouton 1, 2 ou 3 appuyé seul arrive au jeu avec 0,12 s de retard
+  pour tirer. Un bouton 1 ou 2 appuyé seul arrive au jeu avec 0,12 s de retard
   (le temps de le distinguer du geste du menu).
-- **Boutons 1, 2 et 3 ensemble** (appuyez sur les trois, puis relâchez) : pause et
+- **Boutons 1 et 2 ensemble** (appuyez sur les deux, puis relâchez) : pause et
   menu de réglage.
 - **Les quatre boutons ensemble :** retour au menu du PiTrex.
 - **Sans le casque :** au bout de 4 secondes, le jeu normal démarre, en 2D.
@@ -153,7 +153,7 @@ sur la carte SD : il liste les fichiers lus et la raison d'un refus.
 | **bouton 2** | écrit le journal `pr3dlog.txt` (les dernières secondes du calage de la roue), pour signaler un défaut de couleur |
 | **bouton 4** | garder et enregistrer les réglages, reprendre |
 | **bouton 1** | annuler les changements, reprendre |
-| boutons **1 + 2 + 3** | rien (le menu reste ouvert) |
+| boutons **1 + 2** | rien (le menu reste ouvert) |
 
 L'image en pause montre chaque changement aussitôt. Les réglages sont
 enregistrés dans `pr3d.ini` sur la carte SD.
@@ -192,7 +192,7 @@ yeux fatiguent, essayez +2 ou +3.**
 
 Les couleurs doivent être tracées exactement pendant que le bon filtre passe
 devant l'écran. Sinon, les traits ont des **franges colorées**. La mire permet
-de le corriger à l'œil : ouvrez le menu (**boutons 1 + 2 + 3**), puis **bouton 3** ;
+de le corriger à l'œil : ouvrez le menu (**boutons 1 + 2**), puis **bouton 3** ;
 bouton 3 à nouveau pour en sortir.
 
 Chaque œil voit **ses barres bleues, vertes et rouges aux bords mêmes de leur

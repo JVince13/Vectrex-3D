@@ -82,9 +82,9 @@ the SD card: it lists the files read and why they were refused.
   page and the game.
 - **In the game:** the original controls: joystick to steer and dive,
   **button 1** pause, **buttons 2 and 3** reverse and forward thrust, **button 4** to
-  fire. A button 1, 2 or 3 pressed alone reaches the game 0.12 s late (the
+  fire. A button 1 or 2 pressed alone reaches the game 0.12 s late (the
   time to tell it from the menu's gesture).
-- **Buttons 1, 2 and 3 together** (press all three, then let go): pause and settings
+- **Buttons 1 and 2 together** (press both, then let go): pause and settings
   menu.
 - **All four buttons together:** back to the PiTrex menu.
 - **Without the headset:** after 4 seconds, the normal game starts, in 2D.
@@ -144,7 +144,7 @@ the SD card: it lists the files read and why they were refused.
 | **button 2** | writes the log `pr3dlog.txt` (the last seconds of the wheel timing), to report a color fault |
 | **button 4** | keep and save the settings, resume |
 | **button 1** | cancel the changes, resume |
-| buttons **1 + 2 + 3** | nothing (the menu stays open) |
+| buttons **1 + 2** | nothing (the menu stays open) |
 
 The paused picture shows each change at once. The settings are saved in
 `pr3d.ini` on the SD card.
@@ -181,7 +181,7 @@ stay on the glass. **If your eyes tire, try +2 or +3.**
 
 Colors must be drawn exactly while the right filter is in front of the screen.
 Otherwise, lines get **colored fringes**. The test pattern lets you correct it
-by eye: open the menu (**buttons 1 + 2 + 3**), then **button 3**; button 3 again to
+by eye: open the menu (**buttons 1 + 2**), then **button 3**; button 3 again to
 leave it.
 
 Each eye sees **its blue, green and red bars at the very edges of their color**
