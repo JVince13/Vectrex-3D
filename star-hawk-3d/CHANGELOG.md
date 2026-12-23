@@ -8,7 +8,7 @@ version est un tag git `star-hawk-vX.Y.Z` et un zip `STARHAWK3D_PiTrex_vX.Y.Z.zi
 
 ## 0.9.1 — 2026-12-21
 
-`sh3d.img` MD5 `4d5a59192a74c042cf4cb7021ef688ff` (PiTrex, Pi Zero 2; not yet tested on a console / pas encore essayée sur console).
+`sh3d.img` MD5 `4d5a59192a74c042cf4cb7021ef688ff` (PiTrex, Pi Zero 2; tested on a console / essayée sur console).
 
 - The title page goes straight on to the game: the *in 3D* and *AND IN COLOR*
   pages, and the signature, are gone.

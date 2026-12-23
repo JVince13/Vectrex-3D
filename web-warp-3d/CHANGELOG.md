@@ -11,7 +11,7 @@ première version publique « 0.9 ».
 
 ## 0.9.2 — 2026-12-21
 
-`ww3d.img` MD5 `ce290009def93d64e7f9fcdbb8a28dd8` (PiTrex, Pi Zero 2; not yet tested on a console / pas encore essayée sur console).
+`ww3d.img` MD5 `ce290009def93d64e7f9fcdbb8a28dd8` (PiTrex, Pi Zero 2; tested on a console / essayée sur console).
 
 - The title page goes straight on to the game (or to the COLORS page once the
   choice is open): the *in 3D* and *AND IN COLOR* pages, and the signature,

@@ -8,7 +8,7 @@ version est un tag git `polar-rescue-vX.Y.Z` et un zip `POLARRESCUE3D_PiTrex_vX.
 
 ## 0.9.1 — 2026-12-21
 
-`pr3d.img` MD5 `c83e22c7b0704215ad44bb0da33b539c` (PiTrex, Pi Zero 2; not yet tested on a console / pas encore essayée sur console).
+`pr3d.img` MD5 `c83e22c7b0704215ad44bb0da33b539c` (PiTrex, Pi Zero 2; tested on a console / essayée sur console).
 
 - The title page goes straight on to the game: the *in 3D* and *AND IN COLOR*
   pages, and the signature, are gone.

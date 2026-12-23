@@ -11,7 +11,7 @@ première version publique « 0.9 ».
 
 ## 0.9.3 — 2026-12-21
 
-`hc3d.img` MD5 `3fd8980a56f04777ce3506184208883d` (PiTrex, Pi Zero 2; not yet tested on a console / pas encore essayée sur console).
+`hc3d.img` MD5 `3fd8980a56f04777ce3506184208883d` (PiTrex, Pi Zero 2; tested on a console / essayée sur console).
 
 - The title page goes straight on to the game: the *in 3D* and *AND IN COLOR*
   pages, and the signature, are gone.

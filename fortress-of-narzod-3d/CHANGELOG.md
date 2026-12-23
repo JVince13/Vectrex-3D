@@ -10,7 +10,7 @@ l'empreinte MD5 de `nz3d.img` est donnée ci-dessous.
 
 ## 0.9.4 — 2026-12-21
 
-`nz3d.img` MD5 `5a67561e0b306485faa65a242d5de272` (PiTrex, Pi Zero 2; not yet tested on a console / pas encore essayée sur console).
+`nz3d.img` MD5 `5a67561e0b306485faa65a242d5de272` (PiTrex, Pi Zero 2; tested on a console / essayée sur console).
 
 - The title page goes straight on to the game: the *in 3D* and *AND IN COLOR*
   pages, and the signature, are gone.

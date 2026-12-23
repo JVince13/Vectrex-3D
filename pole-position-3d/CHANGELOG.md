@@ -12,7 +12,7 @@ donnée ci-dessous. Le jeu appelle cette première version publique « 0.9 ».
 
 ## 0.9.3 — 2026-12-21
 
-`pp3d.img` MD5 `a3f40d6cf966eb3a73751eb428b9d8c5` (PiTrex, Pi Zero 2; not yet tested on a console / pas encore essayée sur console).
+`pp3d.img` MD5 `a3f40d6cf966eb3a73751eb428b9d8c5` (PiTrex, Pi Zero 2; tested on a console / essayée sur console).
 
 - The title page goes straight on to the DISPLAY page: the *in 3D* and *AND IN
   COLOR* pages, and the signature, are gone.
