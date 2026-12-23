@@ -35,7 +35,7 @@ relief brings it out of the screen.
 
 ## Installation
 
-Download `HYPERCHASE3D_PiTrex_v0.9.1.zip` from the
+Download `HYPERCHASE3D_PiTrex_v0.9.3.zip` from the
 [Releases page](https://github.com/JVince13/vectrex-3D/releases) (it contains
 `hc3d.img`), then:
 

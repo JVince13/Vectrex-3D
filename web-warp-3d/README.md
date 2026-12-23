@@ -37,7 +37,7 @@ sound. Only the picture is new.
 
 ## Installation
 
-Download `WEBWARP3D_PiTrex_v0.9.0.zip` from the
+Download `WEBWARS3D_WEBWARP3D_PiTrex_v0.9.2.zip` from the
 [Releases page](https://github.com/JVince13/vectrex-3D/releases) (it contains
 `ww3d.img`), then:
 

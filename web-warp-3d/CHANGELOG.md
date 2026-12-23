@@ -2,10 +2,10 @@
 
 Versioning: `MAJOR.MINOR.PATCH` ([semver](https://semver.org)). The number is in
 `VERSION`; each release is a git tag `web-warp-vX.Y.Z` (the repository holds
-several games) and a zip named `WEBWARP3D_PiTrex_vX.Y.Z.zip` whose `ww3d.img`
+several games) and a zip named `WEBWARS3D_WEBWARP3D_PiTrex_vX.Y.Z.zip` whose `ww3d.img`
 checksum is listed below. The game calls this first public version “0.9”.
 Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro est dans `VERSION`, chaque
-version est un tag git `web-warp-vX.Y.Z` et un zip `WEBWARP3D_PiTrex_vX.Y.Z.zip`
+version est un tag git `web-warp-vX.Y.Z` et un zip `WEBWARS3D_WEBWARP3D_PiTrex_vX.Y.Z.zip`
 dont l'empreinte MD5 de `ww3d.img` est donnée ci-dessous. Le jeu appelle cette
 première version publique « 0.9 ».
 

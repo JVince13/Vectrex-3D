@@ -34,9 +34,9 @@ sound. Only the picture is new.
 
   | version | title on the console | CRC32 |
   |---|---|---|
+  | *Star Ship* | STAR SHIP | `7967A8CB` |
   | *Star Trek: The Motion Picture* (the usual image) | STAR TREK - THE GAME | `3768D8C3` |
   | *Star Trek: The Motion Picture* (the other image, "[a1]") | STAR TREK | `563F846B` |
-  | *Star Ship* | STAR SHIP | `7967A8CB` |
 
   The usual *Star Trek* image is another build of the program (the same game,
   its code moved): it has its own map of addresses in the port. The "[a1]"
@@ -48,15 +48,15 @@ sound. Only the picture is new.
 
 ## Installation
 
-Download `STARTREK3D_STARSHIP3D_PiTrex_v0.9.0.zip` from the
+Download `STARSHIP3D_PiTrex_v0.9.3.zip` from the
 [Releases](https://github.com/JVince13/vectrex-3D/releases) page (it holds
 `ss3d.img`), then:
 
 1. Copy your image into the **`vectrex`** folder of the SD card. Its name
    does not matter (for example `starship.bin` or `startrek.bin`, `.bin` or
    `.vec`): the program recognizes the game and its version by its content.
-   If several versions are there, it takes **Star Trek** first (the usual
-   image, then the "[a1]" one), then *Star Ship*. The title page shows the title of the cartridge used; `ss3drom.txt` names it.
+   If several versions are there, it takes **Star Ship** first, then *Star
+   Trek* (the usual image, then the "[a1]" one). The title page shows the title of the cartridge used; `ss3drom.txt` names it.
 2. The PiTrex menu cannot take a new entry, so the game takes the place of an
    existing one: **GS BASIC** (`gsbasic.img`), for example, or any other
    program of the same group of the menu (the computer icon) that is not a

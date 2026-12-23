@@ -1252,9 +1252,9 @@ static const char *const ROMS[] = {
     "vectrex/Star Trek - The Motion Picture (1982).vec", "vectrex/Star Trek - The Motion Picture (1982).bin", 0 };
 /* the game is recognised by its content, in one of its versions (0 STAR
    SHIP, 1 STAR TREK [a1], 2 STAR TREK - THE GAME). When several are on the
-   card, STAR TREK goes first (the author's choice): the usual dump, then the
-   other one, then STAR SHIP */
-static const int VERSION_RANK[3] = { 1, 2, 3 };
+   card, STAR SHIP goes first (the author's choice), then STAR TREK: the
+   usual dump, then the other one */
+static const int VERSION_RANK[3] = { 3, 1, 2 };
 static uint8_t best_rom[4096];
 static int best_v = -1;
 static char best_path[300];
@@ -1393,7 +1393,7 @@ int main(int argc, char **argv)
         if (n >= 0) note_file(ROMS[i], n);
         consider(ROMS[i], n);
     }
-    if (best_v != 2) { dprint("searching vectrex/:\r\n"); scan_dir("vectrex", 1); }   /* a better version may be there */
+    if (best_v != 0) { dprint("searching vectrex/:\r\n"); scan_dir("vectrex", 1); }   /* a better version may be there */
     ok = best_v >= 0;
     if (!ok) { dprint("no Star Ship / Star Trek ROM found (4096 bytes, CRC 7967A8CB, 563F846B or 3768D8C3)\r\n"); diag_save(); message("STAR SHIP (IN 3D)", "NO ROM"); }
     memcpy(rom, best_rom, sizeof best_rom); rom_len = sizeof best_rom;

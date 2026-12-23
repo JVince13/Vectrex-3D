@@ -35,9 +35,9 @@ même son. Seule l'image est nouvelle.
 
   | version | titre affiché par la console | CRC32 |
   |---|---|---|
+  | *Star Ship* | STAR SHIP | `7967A8CB` |
   | *Star Trek: The Motion Picture* (l'image habituelle) | STAR TREK - THE GAME | `3768D8C3` |
   | *Star Trek: The Motion Picture* (l'autre image, « [a1] ») | STAR TREK | `563F846B` |
-  | *Star Ship* | STAR SHIP | `7967A8CB` |
 
   L'image habituelle de *Star Trek* est une autre version du programme (le
   même jeu, son code déplacé) : elle a sa propre table d'adresses dans le
@@ -50,15 +50,15 @@ même son. Seule l'image est nouvelle.
 
 ## Installation
 
-Téléchargez `STARTREK3D_STARSHIP3D_PiTrex_v0.9.0.zip` sur la page
+Téléchargez `STARSHIP3D_PiTrex_v0.9.3.zip` sur la page
 [Releases](https://github.com/JVince13/vectrex-3D/releases) (il contient
 `ss3d.img`), puis :
 
 1. Copiez votre image dans le dossier **`vectrex`** de la carte SD. Le nom
    importe peu (par exemple `starship.bin` ou `startrek.bin`, en `.bin` ou
    `.vec`) : le programme reconnaît le jeu et sa version à leur contenu. S'il
-   y en a plusieurs, il prend **Star Trek** en premier (l'image habituelle,
-   puis « [a1] »), puis *Star Ship*. La page de titre affiche le titre de la cartouche utilisée ; `ss3drom.txt` l'indique.
+   y en a plusieurs, il prend **Star Ship** en premier, puis *Star Trek*
+   (l'image habituelle, puis « [a1] »). La page de titre affiche le titre de la cartouche utilisée ; `ss3drom.txt` l'indique.
 2. Le menu du PiTrex ne peut pas recevoir de nouvelle entrée : le jeu prend la
    place d'une entrée existante, **GS BASIC** (`gsbasic.img`) par exemple, ou
    tout autre programme du même groupe du menu (l'icône de l'ordinateur) qui

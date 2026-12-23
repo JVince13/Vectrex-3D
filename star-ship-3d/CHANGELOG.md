@@ -2,12 +2,25 @@
 
 Versioning: `MAJOR.MINOR.PATCH` ([semver](https://semver.org)). The number is in
 `VERSION`; each release is a git tag `star-ship-vX.Y.Z` (the repository holds
-several games) and a zip named `STARTREK3D_STARSHIP3D_PiTrex_vX.Y.Z.zip` whose `ss3d.img`
+several games) and a zip named `STARSHIP3D_PiTrex_vX.Y.Z.zip` whose `ss3d.img`
 checksum is listed below. The game calls this first public version “0.9”.
 Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro est dans `VERSION`, chaque
-version est un tag git `star-ship-vX.Y.Z` et un zip `STARTREK3D_STARSHIP3D_PiTrex_vX.Y.Z.zip`
+version est un tag git `star-ship-vX.Y.Z` et un zip `STARSHIP3D_PiTrex_vX.Y.Z.zip`
 dont l'empreinte MD5 de `ss3d.img` est donnée ci-dessous. Le jeu appelle cette
 première version publique « 0.9 ».
+
+## 0.9.3 — 2026-12-23
+
+`ss3d.img` MD5 `074ea6b58e8af0ae3e3ff055c287ac30` (PiTrex, Pi Zero 2).
+
+- When several versions of the cartridge are on the card, *Star Ship* is now
+  taken first, then *Star Trek: The Motion Picture* (it was the other way
+  round). *Star Trek* alone on the card still plays as before.
+- The zip is now named `STARSHIP3D_PiTrex_vX.Y.Z.zip`.
+- Si plusieurs versions de la cartouche sont sur la carte, *Star Ship* passe
+  désormais en premier, puis *Star Trek: The Motion Picture* (c'était
+  l'inverse). *Star Trek* seul sur la carte se joue toujours comme avant.
+- Le zip s'appelle désormais `STARSHIP3D_PiTrex_vX.Y.Z.zip`.
 
 ## 0.9.2 — 2026-12-21
 

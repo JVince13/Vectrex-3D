@@ -37,7 +37,7 @@ sortir de l'écran.
 
 ## Installation
 
-Téléchargez `HYPERCHASE3D_PiTrex_v0.9.1.zip` sur la page
+Téléchargez `HYPERCHASE3D_PiTrex_v0.9.3.zip` sur la page
 [Releases](https://github.com/JVince13/vectrex-3D/releases) (il contient
 `hc3d.img`), puis :
 

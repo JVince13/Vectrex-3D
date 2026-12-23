@@ -34,7 +34,7 @@ sound. Only the picture is new.
 
 ## Installation
 
-Download `POLEPOSITION3D_PiTrex_v0.9.1.zip` from the
+Download `POLEPOSITION3D_PiTrex_v0.9.3.zip` from the
 [Releases page](https://github.com/JVince13/vectrex-3D/releases) (it contains
 `pp3d.img`), then:
 

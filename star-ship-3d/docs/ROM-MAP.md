@@ -84,9 +84,9 @@ when several are on the card, takes them in this order:
 
 | image | title (header) | CRC32 | map |
 |---|---|---|---|
+| *Star Ship* | STAR SHIP (letters `$50` wide) | `7967A8CB` | above |
 | *Star Trek*, usual image | STAR TREK - THE GAME (letters `$40` wide) | `3768D8C3` | its own, below |
 | *Star Trek*, "[a1]" image | STAR TREK | `563F846B` | *Star Ship*'s (only the 4 title bytes `$0016`–`$0019` differ) |
-| *Star Ship* | STAR SHIP (letters `$50` wide) | `7967A8CB` | above |
 
 ### STAR TREK - THE GAME
 

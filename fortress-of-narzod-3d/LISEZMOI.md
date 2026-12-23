@@ -34,7 +34,7 @@ Le jeu lui-même ne change pas : mêmes niveaux, mêmes commandes, même son.
 
 ## Installation
 
-Téléchargez `NARZOD3D_PiTrex_v0.9.2.zip` sur la
+Téléchargez `NARZOD3D_PiTrex_v0.9.4.zip` sur la
 [page Releases](https://github.com/JVince13/vectrex-3D/releases) (il contient
 `nz3d.img`), puis :
 
