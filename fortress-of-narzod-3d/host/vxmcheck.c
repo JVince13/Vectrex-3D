@@ -1,5 +1,5 @@
 /* FORTRESS OF NARZOD (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
- * Licence : GNU GPL version 3 ou ulterieure. */
+ * License: GNU GPL version 3 or later. */
 /* checks that the batched cycles of vxm.c (steps_fast) give exactly what
    the cycle by cycle emulation gives: the same game played twice, once each
    way, every turn's display lists and the console's RAM compared. Also the

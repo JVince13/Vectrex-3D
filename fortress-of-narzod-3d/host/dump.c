@@ -1,5 +1,5 @@
 /* FORTRESS OF NARZOD (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
- * Licence : GNU GPL version 3 ou ulterieure. */
+ * License: GNU GPL version 3 or later. */
 /* dump.c - host only: writes each sector's lines of one turn to a text file. */
 #include <stdio.h>
 #include <stdlib.h>

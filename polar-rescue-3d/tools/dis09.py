@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # POLAR RESCUE (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
-# Licence : GNU GPL version 3 ou ulterieure.
+# License: GNU GPL version 3 or later.
 """Small 6809 disassembler (enough for reading a Vectrex cartridge).
 usage: dis09.py image start end"""
 import sys

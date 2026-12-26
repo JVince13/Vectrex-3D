@@ -1,4 +1,4 @@
-<!-- STAR HAWK (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 ou ulterieure. -->
+<!-- STAR HAWK (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince); GNU GPL v3 or later. -->
 # Star Hawk (1982, GCE) — what the port relies on
 
 Cartridge image: 4096 bytes, CRC32 `4DE1F06B`. The image is never modified:

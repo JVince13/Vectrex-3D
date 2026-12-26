@@ -1,5 +1,5 @@
 /* FORTRESS OF NARZOD (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
- * Licence : GNU GPL version 3 ou ulterieure. */
+ * License: GNU GPL version 3 or later. */
 /*
  * nz3d.c - FORTRESS OF NARZOD (IN 3D) core: runs the untouched ROM, captures and
  * classifies its vectors, and composes the six wheel phases of a turn.

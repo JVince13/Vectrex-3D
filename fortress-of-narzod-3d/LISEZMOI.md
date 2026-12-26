@@ -1,94 +1,89 @@
 # Fortress of Narzod (in 3D)
 
-**La 3D stéréoscopique et la couleur sur Vectrex, à partir de la cartouche d'origine, non modifiée.**
+**Un classique du Vectrex en relief et en couleurs, à partir de la cartouche
+d'origine, non modifiée.**
 
 *Read this in English: [README.md](README.md)*
 
-> Version 0.9.3 · gratuit, non commercial · GPL v3 · fourni en l'état, sans garantie (voir [Avertissement](#avertissement))
+> Version 0.9.4 · gratuit, non commercial · GPL v3 · fourni en l'état, sans garantie (voir [Avertissement](#avertissement))
 
-## Ce que c'est
+## Présentation
 
-*Fortress of Narzod* (GCE, 1982) est un jeu Vectrex plat, en noir et blanc. Ce
-programme fait tourner **votre propre copie de la cartouche, sans en modifier
-un seul octet**, dans un Vectrex émulé sur un PiTrex, et redessine tout ce
-qu'elle affiche à travers le casque **3D Imager** (avec sa roue de couleurs de *Narrow Escape*) : **en relief**, avec une
-image différente pour chaque œil, et **en couleurs**, pas seulement le bleu,
-le vert et le rouge de la roue, mais aussi les couleurs obtenues en les
-mélangeant (bleu ciel, jaune, violet…).
+*Fortress of Narzod* (GCE, 1982) est un jeu de tir en noir et blanc, sans relief.
+Ce programme exécute **votre propre copie de la cartouche, sans en modifier un
+seul octet**, dans un Vectrex émulé sur un PiTrex. Il en redessine
+l'image pour le casque **3D Imager** : **en relief**, avec une vue différente pour
+chaque œil, et **en couleurs**, y compris des teintes obtenues par mélange (bleu
+ciel, jaune, violet…).
 
-Le jeu lui-même ne change pas : mêmes niveaux, mêmes commandes, même son.
+Le jeu reste le même : mêmes niveaux, mêmes commandes, même son. Seule l'image
+change.
 
-## Ce qu'il faut
+## Matériel nécessaire
 
-- **Un Vectrex** avec le **3D Imager** (le casque GCE d'origine) sur la prise
-  manette 2, et un joystick sur la prise 1. Sa **roue de couleurs est celle de
-  *Narrow Escape***, le jeu pour lequel le 3D Imager a été conçu : des filtres
-  bleu, vert et rouge qui tournent devant l'écran. C'est la seule roue que ce
-  programme pilote.
+- **Un Vectrex** équipé du **3D Imager**, le casque d'origine de GCE, branché sur
+  la prise manette 2, et une manette sur la prise 1. Le casque doit être muni du
+  **disque de couleurs de *Narrow Escape*** (filtres bleu, vert et rouge) : c'est
+  le seul que ce programme sait piloter.
 - **Un PiTrex** (OmberTech) avec un **Raspberry Pi Zero 2 W** et la carte SD de
-  Malban (celle du menu du PiTrex, dossier `piZero2/`).
-- **Votre propre image de la cartouche *Fortress of Narzod*.** Elle n'est **pas
-  fournie** : vous devez posséder le jeu.
-- La ROM système du Vectrex est lue dans l'émulateur de Malban, déjà présent sur
-  la carte SD ; rien d'autre à ajouter.
+  Malban, celle qui contient le menu du PiTrex et le dossier `piZero2/`.
+- **La ROM de votre cartouche *Fortress of Narzod***. Elle n'est **pas fournie** :
+  vous devez posséder le jeu.
+- Pour la ROM système du Vectrex, vous n'avez rien à faire. Le PiTrex utilise
+  celle de l'émulateur de Malban, déjà présente sur sa carte SD.
 
 ## Installation
 
-Téléchargez `NARZOD3D_PiTrex_v0.9.4.zip` sur la
-[page Releases](https://github.com/JVince13/vectrex-3D/releases) (il contient
-`nz3d.img`), puis :
+Téléchargez `NARZOD3D_PiTrex_v0.9.4.zip` sur la page
+[Releases](https://github.com/JVince13/vectrex-3D/releases). Il contient
+`nz3d.img`. Ensuite :
 
-1. Copiez votre image de *Fortress of Narzod* dans le dossier **`vectrex`** de
-   la carte SD. Le nom du fichier n'a pas d'importance (par exemple
-   `narzod.bin`).
-2. Le menu du PiTrex ne peut pas recevoir de nouvelle entrée : le jeu prend la
-   place d'une entrée existante, **GS BASIC** (`gsbasic.img`) par exemple, ou
-   tout autre programme du même groupe du menu (l'icône de l'ordinateur) qui
-   n'est pas un jeu, comme **VTERM** (`vterm.img`). Pour GS BASIC :
+1. Copiez la ROM de *Fortress of Narzod* dans le dossier **`vectrex`** de la carte
+   SD. Vous pouvez lui donner le nom de votre choix (`narzod.bin`, par exemple) :
+   le programme reconnaît le jeu à son contenu.
+2. Le menu du PiTrex n'accepte pas de nouvelle entrée. Le jeu prend donc la place
+   d'un programme existant : **GS BASIC** (`gsbasic.img`) par exemple, ou un autre
+   programme du même groupe (celui de l'icône d'ordinateur), comme **VTERM**
+   (`vterm.img`). Pour GS BASIC :
    - renommez `piZero2/gsbasic.img` en `gsbasic.img.bak` ;
    - copiez `nz3d.img` dans `piZero2/` et renommez-le `gsbasic.img`.
 
-   Pour une autre entrée, faites de même avec son nom de fichier. Pour revenir
-   en arrière, remettez l'ancien fichier. Rien d'autre n'est touché sur la
-   carte.
+   La marche à suivre est la même pour un autre programme. Pour revenir en
+   arrière, il suffit de remettre le fichier d'origine : rien d'autre n'est
+   modifié sur la carte.
 
-   Pourquoi ces entrées ? Le menu du PiTrex ne lance un programme que sous le
-   nom de fichier d'une de ses entrées, et on ne peut pas en ajouter : le jeu
-   doit donc en emprunter une. GS BASIC et VTERM sont des outils, pas des
-   jeux : les jeux du menu sont l'œuvre de leurs auteurs et on n'y touche pas.
-   Pour garder plusieurs jeux 3D sur la carte, gardez chaque `.img` sous son
-   propre nom dans `piZero2/` et copiez celui que vous voulez jouer à la place
-   de l'entrée empruntée (les réglages de chaque jeu restent dans son propre
-   `.ini`). L'intitulé du menu ne change pas : il affiche toujours
-   « GS BASIC » (ou le nom de l'entrée empruntée).
-3. Démarrez le PiTrex et choisissez **GS BASIC** (ou l'entrée empruntée) dans
-   son menu.
+   Ces programmes sont des outils, non des jeux : le travail des autres auteurs
+   reste ainsi intact. Le menu continue d'afficher « GS BASIC ». Si vous avez
+   plusieurs jeux 3D, gardez tous les fichiers `.img` dans `piZero2/` sous leur
+   propre nom, et copiez à la place de GS BASIC celui auquel vous voulez jouer.
+   Chaque jeu conserve ses réglages dans son propre fichier `.ini`.
+3. Démarrez le PiTrex et choisissez **GS BASIC** (ou le programme remplacé).
 
-Si un message reste affiché à la place :
+Si un message s'affiche au lieu du jeu :
 
 | message | signification |
 |---|---|
-| `NO NARZOD ROM` | aucune image de *Fortress of Narzod* dans `vectrex/` |
-| `UNKNOWN ROM VERSION` | c'est bien le jeu, mais une version que le programme ne connaît pas |
-| `NO SYSTEM ROM` | l'émulateur de Malban manque dans `piZero2/` (ou mettez la ROM système dans `vectrex/bios.bin`) |
-| `UNKNOWN SYSTEM ROM` | une ROM système a été trouvée, mais pas celle attendue |
+| `NO NARZOD ROM` | aucune ROM de *Fortress of Narzod* dans `vectrex/` |
+| `UNKNOWN ROM VERSION` | c'est bien le jeu, mais dans une version que le programme ne connaît pas |
+| `NO SYSTEM ROM` | l'émulateur de Malban est introuvable dans `piZero2/` (vous pouvez aussi placer la ROM système dans `vectrex/bios.bin`) |
+| `UNKNOWN SYSTEM ROM` | la ROM système trouvée n'est pas celle attendue |
 
-La dernière ligne, `SEE NZ3DROM.TXT`, renvoie au fichier `nz3drom.txt` écrit
-sur la carte SD : il liste les fichiers lus et la raison d'un refus (en
-anglais).
+La dernière ligne de l'écran, `SEE NZ3DROM.TXT`, renvoie au fichier `nz3drom.txt`,
+créé sur la carte SD. Il indique, en anglais, les fichiers examinés, et pourquoi
+ils ont été refusés.
 
 ## Jouer
 
-- La roue démarre, le titre et sa musique apparaissent, puis la page
-  **PLAYER / GAME** : appuyez sur le **bouton 4** pour commencer.
-- **Dans le jeu :** les commandes de l'original (joystick, **bouton 4** pour
-  tirer).
-- **Boutons 1 et 2 ensemble** (appuyez sur les deux, puis relâchez) : pause et
-  menu des réglages. Un bouton 1 ou 2 pressé seul va bien au jeu (il est retenu
-  un dixième de seconde, le temps de voir si l'autre suit). Le réglage des
-  couleurs (la mire) s'y trouve aussi, avec le bouton 3.
-- **Les quatre boutons ensemble :** retour au menu du PiTrex.
-- **Sans le casque :** au bout de 4 secondes, le jeu normal démarre, en 2D.
+- La roue prend sa vitesse, la page de titre et sa musique apparaissent, puis
+  vient la page **PLAYER / GAME** : appuyez sur le **bouton 4** pour commencer.
+- **Les commandes** sont celles d'origine : **joystick** pour diriger, **bouton
+  4** pour tirer.
+- **Boutons 1 et 2 ensemble**, puis relâchés : pause et menu des réglages. Pressé
+  seul, le bouton 1 ou 2 garde son rôle dans le jeu ; il est simplement pris en
+  compte un dixième de seconde plus tard, le temps de vérifier que l'autre ne suit
+  pas.
+- **Les quatre boutons ensemble** : retour au menu du PiTrex.
+- **Sans le casque**, le jeu d'origine démarre en 2D au bout de 4 secondes.
 
 ### Le menu des réglages
 
@@ -97,134 +92,121 @@ anglais).
                 CONV 0
 ```
 
-| commande | réglage |
+| commande | effet |
 |---|---|
-| joystick **gauche / droite** | **relief**, de 0 à 10 |
-| joystick **haut / bas** | **convergence**, de −5 à +5 |
-| **bouton 3** | la **mire** (calage des couleurs) |
-| **bouton 4** | garder et enregistrer les réglages, reprendre |
-| **bouton 1** | annuler les changements, reprendre |
-| boutons **1 + 2** | rien (le menu reste ouvert) |
+| joystick **gauche / droite** | règle le **relief**, de 0 à 10 |
+| joystick **haut / bas** | règle la **convergence**, de −5 à +5 |
+| **bouton 3** | affiche la **mire** (réglage des couleurs) |
+| **bouton 4** | enregistre les réglages et reprend la partie |
+| **bouton 1** | annule les changements et reprend la partie |
+| **boutons 1 + 2** | aucun effet : le menu reste ouvert |
 
-L'image en pause montre chaque changement tout de suite. Les réglages sont
-enregistrés dans `nz3d.ini` sur la carte SD.
+Le jeu, en pause derrière le menu, montre aussitôt l'effet de chaque réglage. Les
+réglages sont enregistrés sur la carte SD, dans `nz3d.ini`.
 
 ## Les réglages de la 3D
 
-### Le relief (0 à 10)
+### Le relief (de 0 à 10)
 
-La force de l'effet 3D. **0** = pas de relief (la couleur seulement), **8** =
-le réglage pour lequel le jeu a été mis au point, **10** = le plus fort.
-Baissez-le si vos yeux fatiguent ou si vous voyez double ; montez-le pour une
-image plus spectaculaire.
+C'est la force de l'effet 3D : **0** pour les couleurs seules, **8** pour le
+réglage conseillé, **10** pour l'effet le plus marqué. Votre vaisseau, en bas de
+l'image, sort de l'écran ; les montagnes, en haut, s'enfoncent au loin. Baissez le
+relief si vos yeux fatiguent ou si vous voyez double.
 
-Ce qui est en bas de l'écran (votre vaisseau) sort vers vous ; ce qui est en
-haut (les montagnes) s'enfonce dans l'écran.
+### La convergence (de −5 à +5)
 
-### La convergence (−5 à +5)
+La convergence rapproche ou éloigne **toute l'image**, sans modifier la force du
+relief.
 
-Rapproche ou éloigne **toute la scène d'un bloc**, sans changer le relief
-lui-même (les distances entre les objets restent les mêmes).
+- **0** : le réglage d'origine.
+- **Valeur positive** (joystick vers le haut) : l'image recule **derrière**
+  l'écran. C'est en général le plus reposant pour les yeux.
+- **Valeur négative** (joystick vers le bas) : l'image avance **vers vous**.
+  L'effet est plus spectaculaire, mais aussi plus fatigant.
 
-- **0** : comme prévu. Le milieu de l'écran est au niveau de la vitre.
-- **Positif** (joystick en haut) : la scène passe **derrière** l'écran, comme
-  vue par une fenêtre. En général le plus confortable, et il y a moins
-  d'images doubles sur votre vaisseau.
-- **Négatif** (joystick en bas) : la scène vient **vers vous**. Plus
-  spectaculaire, mais plus fatigant.
-
-**Pourquoi ?** Les filtres du casque laissent passer un peu de lumière d'un œil
-à l'autre, ce qui donne de légères images doubles. Elles sont les plus fortes
-sur ce qui est loin devant ou loin derrière l'écran, et disparaissent sur ce
-qui est au niveau de la vitre. La convergence permet de choisir ce qui est à ce
-niveau : l'action que vous regardez. **Si vos yeux fatiguent, essayez +2 ou
-+3.**
+Aucun filtre n'est parfait : chaque œil perçoit un peu de l'image destinée à
+l'autre, d'où de légers dédoublements. Ils sont nuls au niveau de l'écran et
+d'autant plus visibles qu'un objet s'en éloigne, vers l'avant comme vers
+l'arrière. La convergence permet donc de placer à ce niveau la partie de l'image
+que vous regardez le plus. **Si vos yeux fatiguent, essayez +2 ou +3.**
 
 ### La mire
 
-Les couleurs doivent être tracées exactement pendant que le bon filtre passe
-devant l'écran. Sinon, les lignes ont des **liserés de couleur** (du bleu sur
-les murs verts, des points verts dans les tirs rouges). La mire permet de le
-corriger à l'œil : ouvrez le menu (**boutons 1 + 2**), puis **bouton 3** ; de
-nouveau le bouton 3 pour sortir.
+Chaque couleur doit être tracée au moment précis où son filtre passe devant
+l'écran. Si le réglage est décalé, les traits se bordent de **franges colorées**.
+La mire permet de corriger ce décalage à l'œil. Pour l'afficher, ouvrez le menu
+(**boutons 1 + 2**), puis appuyez sur le **bouton 3** ; le même bouton permet d'en
+sortir.
 
-Chaque œil voit **trois groupes de 2 x 3 barres** : pour chacune de ses
-couleurs (bleu, vert, rouge), un groupe de trois barres tout au **début** de la
-couleur et un groupe de trois tout à sa **fin**, côte à côte.
+Chaque œil voit trois groupes de six barres : un bleu, un vert et un rouge. Dans
+chaque groupe, les trois premières barres sont tracées au tout **début** du
+passage du filtre, les trois autres à la toute **fin**. Le moindre décalage est
+donc immédiatement visible : les premières prennent un peu de la couleur
+précédente, ou les dernières un peu de la suivante.
 
-**Pourquoi plus de barres qu'avant :** les barres étaient dessinées au milieu
-de leur couleur, où la marge est large : elles restaient pures même avec un
-calage nettement faux, et la mire ne pouvait pas montrer une petite erreur.
-Dessinées tout au bord de leur couleur, la moindre erreur se voit aussitôt :
-une trace de la couleur d'avant sur le premier groupe, de la couleur d'après
-sur le second. C'est aussi pourquoi elles changent de couleur dès que vous
-bougez la tête vers le haut ou le bas : le bord entre deux filtres traverse
-l'écran progressivement. Réglez la tête dans votre position de jeu
-habituelle ; dans le jeu, aucun trait n'est dessiné aussi près des bords, et
-bouger la tête n'y change pas les couleurs.
+1. **Fermez l'œil gauche.** L'œil droit lit `R x.x (CLOSE L)`. Avec le joystick,
+   **vers le haut ou vers le bas**, cherchez la position où toutes les barres sont
+   visibles et **d'une couleur bien pure**, sans frange.
+2. **Fermez l'œil droit.** L'œil gauche lit `L x.x (CLOSE R)`. Recommencez, cette
+   fois **vers la gauche ou vers la droite**.
+3. Si plusieurs positions conviennent, choisissez celle **du milieu**. Le **bouton
+   4** enregistre, le **bouton 1** annule.
 
-La mire tourne maintenant **à la vitesse de la roue pendant le jeu** : le
-calage est un angle de la roue, mais les retards qu'il compense sont des
-durées, et un réglage trouvé à une autre vitesse ne convenait pas au jeu.
+Gardez la tête dans votre position de jeu : si vous la levez ou la baissez, les
+barres changent de couleur. C'est normal, car elles sont tracées à la limite des
+filtres. Dans le jeu, aucun trait n'en est aussi proche.
 
-1. **Fermez l'œil gauche.** L'œil droit lit `R x.x (CLOSE L)`. Poussez le
-   joystick **en haut / en bas** jusqu'à ce que chaque barre soit **d'une seule
-   couleur pure**, sans liseré d'une autre couleur sur ses bords et sans barre
-   manquante.
-2. **Fermez l'œil droit.** L'œil gauche lit `L x.x (CLOSE R)`. Même chose avec
-   le joystick **à gauche / à droite**.
-3. Restez **au milieu** de la plage où toutes les barres sont pures. **Bouton
-   4** enregistre, **bouton 1** annule.
-
-On ne le fait en général qu'une fois. Recommencez si les couleurs bavent.
+Ce réglage se fait en principe une fois pour toutes. Refaites-le si les couleurs
+se mettent à baver.
 
 ## Signaler un problème
 
-Appuyez sur le **bouton 1 avant le début de la partie** (pendant la musique du titre). Une cinquantaine de secondes après le début de la
-partie, le programme écrit `nz3dlog.txt` sur la carte SD (l'image s'arrête un
-instant). Joignez ce fichier à votre signalement, dans les *Issues* de cette
-page. Sans bouton 1, rien n'est écrit.
+Appuyez sur le **bouton 1** pendant la musique du titre, avant
+le début de la partie. Une cinquantaine de secondes après le début du jeu, le
+programme écrit `nz3dlog.txt` sur la carte SD ; l'image s'interrompt un instant.
+
+Joignez ce fichier à votre message, dans la rubrique *Issues* de cette page.
 
 ## Crédits
 
-- **Jerome V. (J.Vince)** : l'idée, la direction artistique (couleurs,
-  relief), tous les essais sur la console, chaque décision.
-- **Malban** : le SDK bare-metal du PiTrex, la routine des textes, l'émulateur
-  dont la ROM système est utilisée, et de nombreux exemples.
-- **OmberTech** : le matériel du PiTrex.
-- **Valavan Manohararajah** : *vecx*, l'émulateur Vectrex au cœur de ce
+- **Jerome V. (J.Vince)** : l'idée, la direction artistique (couleurs et relief),
+  les essais sur la console et l'ensemble des choix.
+- **Malban** : le SDK « bare metal » du PiTrex, la routine d'affichage des textes,
+  l'émulateur dont la ROM système est utilisée, et de nombreux exemples.
+- **Graham Toal** et **Kevin Koster** (**OmberTech**) : le PiTrex, de l'idée à la
+  carte.
+- **Valavan Manohararajah** : *vecx*, l'émulateur Vectrex sur lequel repose ce
   programme.
-- **Fred Taft** : le désassemblage de *Narrow Escape*, qui explique comment la
-  roue du 3D Imager est pilotée.
+- **Fred Taft** : le désassemblage de *Narrow Escape*, qui a permis de comprendre
+  comment piloter la roue du 3D Imager.
 - **GCE / Milton Bradley** : le Vectrex, le 3D Imager, *Narrow Escape* et
   *Fortress of Narzod*.
-- **Madtronix** : pour avoir fait revenir le 3D Imager.
-- Les auteurs des bibliothèques incluses dans le SDK de Malban, et le projet
-  xPack (compilateur ARM).
-- Les précédents projets 3D du même auteur pour le PiTrex (*Star
-  Ship (in 3D)*, *Pole Position (in 3D)*), d'où vient la convergence.
-- Toute la communauté Vectrex qui fait vivre cette machine.
+- **Madtronix** : la renaissance du 3D Imager.
+- Les auteurs des bibliothèques utilisées par le SDK de Malban, et le projet xPack (compilateur ARM).
+- Mes projets 3D précédents pour le PiTrex, *Star Ship (in 3D)* et *Pole Position
+  (in 3D)*, d'où vient le réglage de la convergence.
+- **James Watt** et **Jon Day** : leurs expérimentations avec le 3D Imager.
+- Toute la communauté Vectrex, qui fait vivre cette machine.
 
 ## Droits
 
-Projet de fan gratuit et non commercial, **sans lien** avec GCE, Milton Bradley
-ni aucun détenteur de droits sur le Vectrex ou ses jeux. Il ne contient **ni la
-ROM du jeu ni celle de la console**. *Fortress of Narzod* et la ROM système du
-Vectrex appartiennent à leurs ayants droit : **ne les partagez jamais ici.**
+Ce projet de passionné est gratuit et non commercial. Il n'a **aucun lien** avec
+GCE, Milton Bradley ni aucun autre détenteur de droits sur le Vectrex ou ses jeux.
+Il ne contient **ni la ROM du jeu, ni celle de la console**. *Fortress of Narzod*
+et la ROM système du Vectrex appartiennent à leurs ayants droit : **ne les
+partagez jamais ici.**
 
-Code : Copyright © 2026 Jerome V. (J.Vince), **GNU GPL version 3 ou
-ultérieure** ([LICENSE](../LICENSE)). Le cœur de l'émulateur vient de *vecx*
-(GPL v3). Pour compiler le programme vous-même :
-[docs/BUILDING.md](docs/BUILDING.md).
+Code : Copyright © 2026 Jerome V. (J.Vince), sous licence **GNU GPL version 3 ou
+ultérieure** ([LICENSE](../LICENSE)). L'émulateur est dérivé de *vecx* (GPL v3).
+Pour compiler le programme vous-même, voir [docs/BUILDING.md](docs/BUILDING.md).
 
 ## Avertissement
 
 Ce programme est fourni **« en l'état », sans aucune garantie**, expresse ou
-implicite, y compris, sans s'y limiter, les garanties de qualité marchande,
-d'adéquation à un usage particulier et d'absence de contrefaçon. Il peut encore
-contenir des bogues. **Vous l'utilisez à vos propres risques.** En aucun cas
-l'auteur ou les contributeurs ne pourront être tenus responsables d'une
-réclamation, d'un dommage ou de toute autre responsabilité, y compris d'un
-dommage à votre console, à votre 3D Imager, à votre PiTrex, à votre carte SD ou
-à ses données, découlant de l'utilisation de ce programme ou de l'impossibilité
-de l'utiliser. Voir les articles 15 et 16 de la [licence GNU GPL](../LICENSE).
+implicite, notamment de qualité marchande, d'adéquation à un usage particulier ou
+d'absence de contrefaçon. Il peut encore contenir des bogues. **Vous l'utilisez à
+vos risques et périls.** L'auteur et les contributeurs ne pourront en aucun cas
+être tenus responsables d'un quelconque dommage, notamment à votre console, à
+votre 3D Imager, à votre PiTrex, à votre carte SD ou aux données
+qu'elle contient, lié à l'utilisation de ce programme ou à l'impossibilité de
+l'utiliser. Voir les articles 15 et 16 de la [licence GNU GPL](../LICENSE).

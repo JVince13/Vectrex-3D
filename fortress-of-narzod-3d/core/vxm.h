@@ -1,5 +1,5 @@
-/* FORTRESS OF NARZOD (IN 3D) - derive de vecx (Valavan Manohararajah, GPLv3).
- * Modifications Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL version 3 ou ulterieure. */
+/* FORTRESS OF NARZOD (IN 3D) - derived from vecx (Valavan Manohararajah, GPLv3).
+ * Modifications Copyright (C) 2026 Jerome V. (J.Vince); GNU GPL version 3 or later. */
 #ifndef VXM_H
 #define VXM_H
 #include <stdint.h>

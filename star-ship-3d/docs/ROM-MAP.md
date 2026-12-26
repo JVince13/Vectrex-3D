@@ -1,4 +1,4 @@
-<!-- STAR SHIP (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 ou ulterieure. -->
+<!-- STAR SHIP (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince); GNU GPL v3 or later. -->
 # Star Ship (1982, GCE) — what the port relies on
 
 Cartridge image: 4096 bytes, CRC32 `7967A8CB`. The image is never modified:

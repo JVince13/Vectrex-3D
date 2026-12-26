@@ -5,93 +5,101 @@ Versioning: `MAJOR.MINOR.PATCH` ([semver](https://semver.org)). The number is in
 holds several games) and a zip named `POLEPOSITION3D_PiTrex_vX.Y.Z.zip` whose
 `pp3d.img` checksum is listed below. The game calls this first public version
 “0.9”.
-Numérotation `MAJEUR.MINEUR.CORRECTIF` : le numéro est dans `VERSION`, chaque
-version est un tag git `pole-position-vX.Y.Z` et un zip
-`POLEPOSITION3D_PiTrex_vX.Y.Z.zip` dont l'empreinte MD5 de `pp3d.img` est
-donnée ci-dessous. Le jeu appelle cette première version publique « 0.9 ».
+
+Les versions sont numérotées `MAJEUR.MINEUR.CORRECTIF`. Le numéro figure dans `VERSION` ; chaque version
+correspond à une étiquette git `pole-position-vX.Y.Z` et à un zip `POLEPOSITION3D_PiTrex_vX.Y.Z.zip`. La somme de contrôle MD5 de chaque image est indiquée ci-dessous.
 
 ## 0.9.3 — 2026-12-21
 
-`pp3d.img` MD5 `a3f40d6cf966eb3a73751eb428b9d8c5` (PiTrex, Pi Zero 2; tested on a console / essayée sur console).
+`pp3d.img` MD5 `a3f40d6cf966eb3a73751eb428b9d8c5` (PiTrex, Pi Zero 2; tested on a console).
 
 - The title page goes straight on to the DISPLAY page: the *in 3D* and *AND IN
   COLOR* pages, and the signature, are gone.
 - Name: the original name followed by “(in 3D)”.
 - Nothing else changed: same game, same 3D, same colors, same settings.
-- La page de titre s'enchaîne directement avec la page DISPLAY : les pages *in
-  3D* et *AND IN COLOR*, et la signature, sont retirées.
-- Nom : le nom d'origine suivi de « (in 3D) ».
-- Rien d'autre ne change : même jeu, même 3D, mêmes couleurs, mêmes réglages.
+
+**En français**
+
+- La page de titre mène directement à la page DISPLAY. Les pages *in 3D* et *AND IN COLOR*, ainsi que
+  la signature, ont été supprimées.
+- Le jeu porte désormais son nom d'origine, suivi de « (in 3D) ».
+- Le jeu, le relief, les couleurs et les réglages sont inchangés.
 
 ## 0.9.2 — 2026-12-13
 
-`pp3d.img` MD5 `8142d6d2551139e30b09b127dbb91c13` (PiTrex, tested on a console / essayée sur console).
+`pp3d.img` MD5 `8142d6d2551139e30b09b127dbb91c13` (PiTrex, tested on a console).
 
-- Test pattern: for each color, a group of three bars at the very start of
-  its sector and a group of three at its very end (three groups of 2 x 3 bars
-  for each eye), instead of three bars in the middle: any timing error shows.
-- Test pattern at the game's own wheel speed: a setting found at another
-  speed did not fit the game.
+- Test pattern: for each color, a group of three bars at the very start of its
+  sector and a group of three at its very end (three groups of 2 x 3 bars for each
+  eye), instead of three bars in the middle: any timing error shows.
+- Test pattern at the game's own wheel speed: a setting found at another speed did
+  not fit the game.
 - Its readings (R x.x, L x.x) never drawn over the bars any more (they were
   sometimes missing).
 - The cartridge's title centred on the title page.
-- Mire : pour chaque couleur, un groupe de trois barres tout au début de son
-  secteur et un groupe de trois tout à sa fin (trois groupes de 2 x 3 barres
-  par œil), au lieu de trois barres au milieu : la moindre erreur de calage
-  se voit.
-- Mire à la vitesse de la roue pendant le jeu : un réglage trouvé à une autre
-  vitesse ne convenait pas au jeu.
-- Ses textes (R x.x, L x.x) ne sont plus dessinés sur les barres (ils
-  manquaient parfois).
-- Le titre de la cartouche centré sur la page de titre.
+
+**En français**
+
+- Nouvelle mire : chaque couleur est encadrée par deux groupes de trois barres, l'un au début du
+  passage du filtre, l'autre à la fin. Le moindre décalage devient visible.
+- La mire tourne à la même vitesse que le jeu : ses réglages sont donc directement valables.
+- Les valeurs affichées (R x.x, L x.x) ne recouvrent plus les barres et ne disparaissent plus.
+- Le titre de la cartouche est centré sur la page de titre.
 
 ## 0.9.1 — 2026-12-06
 
-`pp3d.img` MD5 `7a60d9dfbfd3dd6d5f522eae50b16371` (PiTrex; the button fix is Star Ship (in 3D)'s code, checked there in simulation / la correction des boutons est le code de Star Ship (in 3D), vérifié en simulation).
+`pp3d.img` MD5 `7a60d9dfbfd3dd6d5f522eae50b16371` (PiTrex; the button fix is Star Ship (in 3D)'s code, checked there in simulation).
 
-- Buttons 1 + 2 pressed again while the settings menu is open do nothing (they closed it and wrote the log at the same time, and the game restarted) /
-  les boutons 1 + 2 pressés de nouveau dans le menu des réglages n'ont plus
-  aucun effet (ils le fermaient en écrivant le journal, et le jeu redémarrait).
-- Installation: the game now takes the place of **GS BASIC** (`gsbasic.img`),
-  for example, or of another program of the same group of the menu that is
-  not a game (such as VTERM), so that no one else's game is replaced /
-  installation : le jeu prend désormais la place de **GS BASIC** par exemple,
-  ou d'un autre programme du même groupe du menu qui n'est pas un jeu (comme
-  VTERM), pour ne remplacer le jeu de personne.
+- Buttons 1 + 2 pressed again while the settings menu is open do nothing (they
+  closed it and wrote the log at the same time, and the game restarted).
+- Installation: the game now takes the place of **GS BASIC** (`gsbasic.img`), for
+  example, or of another program of the same group of the menu that is not a game
+  (such as VTERM), so that no one else's game is replaced.
+
+**En français**
+
+- Dans le menu des réglages, appuyer à nouveau sur les boutons 1 + 2 n'a plus aucun effet. Le menu se
+  fermait en écrivant le journal, et le jeu redémarrait.
+- Installation : le jeu remplace désormais **GS BASIC**, ou un autre outil du même groupe du menu
+  (comme VTERM), afin de ne prendre la place d'aucun jeu.
 
 ## 0.9.0 — 2026-12-04 — first public version / première version publique
 
-`pp3d.img` MD5 `dc45f333a5e7c6ba25e5f078b6be7dc3` (PiTrex, tested on a console / essayée sur console).
+`pp3d.img` MD5 `dc45f333a5e7c6ba25e5f078b6be7dc3` (PiTrex, tested on a console).
 
-- Original cartridge run unmodified, at its own speed; 3D and colors added
-  through the 3D Imager wheel (Narrow Escape) / cartouche d'origine non
-  modifiée, à sa vitesse ; 3D et couleurs par la roue du 3D Imager (Narrow
-  Escape).
-- Road blue, horizon and hills green, your car red, start flags red and
-  yellow, billboards green, oil slicks orange / route bleue, horizon et
-  collines verts, votre voiture rouge, drapeaux rouges et jaunes, panneaux
-  verts, taches d'huile orange.
-- Other cars in seven colors, each drawn at random among those the wheel has
-  room for at that moment / autres voitures en sept couleurs, tirées au hasard
-  parmi celles que la roue peut encore tracer.
+- Original cartridge run unmodified, at its own speed; 3D and colors added through
+  the 3D Imager wheel (Narrow Escape).
+- Road blue, horizon and hills green, your car red, start flags red and yellow,
+  billboards green, oil slicks orange.
+- Other cars in seven colors, each drawn at random among those the wheel has room
+  for at that moment.
 - DISPLAY page before each game: COLOR+ (snowy mountain, orange flanks, white
-  snow, sky blue messages; default) or 3D IMAGER BOX (all-green mountain, as
-  on the box) / page DISPLAY avant chaque partie : COLOR+ (par défaut) ou
-  3D IMAGER BOX.
+  snow, sky blue messages; default) or 3D IMAGER BOX (all-green mountain, as on
+  the box).
 - Panel in vector digits; messages at full brightness; the scrolling message
-  follows its steady speed / tableau de bord en chiffres vectoriels ; messages
-  à pleine intensité ; le texte qui défile suit sa vitesse régulière.
-- Settings menu opened with buttons 1 + 2 (even while accelerating): relief
-  0–10, convergence −5…+5, test pattern for the wheel timing, log / menu de
-  réglage ouvert par les boutons 1 + 2 (même en accélérant) : relief 0–10,
-  convergence −5…+5, mire de calage, journal.
+  follows its steady speed.
+- Settings menu opened with buttons 1 + 2 (even while accelerating): relief 0–10,
+  convergence −5…+5, test pattern for the wheel timing, log.
 - Presentation: “in 3D … and in color” (from Hyperchase (in 3D) 0.9), signature
-  “3D BY J.VINCE” / présentation reprise d'Hyperchase (in 3D) 0.9, signature.
-- Engine sound kept after leaving the menu / bruit du moteur conservé après le
-  menu.
-- On-screen messages and the `pp3drom.txt` diagnostic file in English
-  (`NO POLE POSITION ROM`, `UNKNOWN ROM VERSION`, `NO SYSTEM ROM`,
-  `UNKNOWN SYSTEM ROM`, `SEE PP3DROM.TXT`) / messages à l'écran et fichier de
-  diagnostic en anglais.
-- No wheel: plain 2D game; four buttons: back to the PiTrex menu / sans roue :
-  jeu 2D ; quatre boutons : retour au menu du PiTrex.
+  “3D BY J.VINCE”.
+- Engine sound kept after leaving the menu.
+- On-screen messages and the `pp3drom.txt` diagnostic file in English (`NO POLE
+  POSITION ROM`, `UNKNOWN ROM VERSION`, `NO SYSTEM ROM`, `UNKNOWN SYSTEM ROM`,
+  `SEE PP3DROM.TXT`).
+- No wheel: plain 2D game; four buttons: back to the PiTrex menu.
+
+**En français**
+
+- La cartouche d'origine fonctionne sans modification et à sa vitesse normale ; le relief et les couleurs sont
+  ajoutés grâce à la roue du 3D Imager (disque de *Narrow Escape*).
+- Route bleue, horizon et collines verts, voiture du joueur rouge, drapeaux rouges et jaunes, panneaux verts,
+  taches d'huile orange.
+- Les autres voitures reçoivent au hasard l'une de sept couleurs, parmi celles que la roue a le temps de tracer.
+- Page DISPLAY avant chaque partie : COLOR+ (montagne enneigée, messages bleu ciel, choix par défaut) ou 3D IMAGER
+  BOX (montagne verte, comme sur la boîte).
+- Tableau de bord en chiffres vectoriels, messages à pleine luminosité, défilement régulier du texte.
+- Menu des réglages (boutons 1 + 2, même en accélérant) : relief de 0 à 10, convergence de −5 à +5, mire, journal.
+- Présentation reprise d'*Hyperchase (in 3D)* 0.9, avec signature.
+- Le bruit du moteur reprend normalement à la sortie du menu.
+- Messages à l'écran et fichier de diagnostic `pp3drom.txt` en anglais.
+- Sans la roue, le jeu démarre en 2D ; les quatre boutons ensemble ramènent au menu du PiTrex.

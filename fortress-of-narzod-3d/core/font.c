@@ -1,5 +1,5 @@
 /* FORTRESS OF NARZOD (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
- * Licence : GNU GPL version 3 ou ulterieure. */
+ * License: GNU GPL version 3 or later. */
 /*
  * font.c - the Vectrex's own 5x7 character set, read from the console's
  * system ROM and turned into strokes once at start-up.

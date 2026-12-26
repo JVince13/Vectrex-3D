@@ -1,5 +1,5 @@
 /* FORTRESS OF NARZOD (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
- * Licence : GNU GPL version 3 ou ulterieure. */
+ * License: GNU GPL version 3 or later. */
 /*
  * FORTRESS OF NARZOD (IN 3D) - PiTrex (same wheel driver as WEB WARP (IN 3D))
  * WEB WARP (IN 3D) - PiTrex (Pi Zero 2, Malban's bare-metal environment) layer

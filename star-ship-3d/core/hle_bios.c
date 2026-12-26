@@ -1,5 +1,5 @@
 /* STAR SHIP (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
- * Licence : GNU GPL version 3 ou ulterieure. */
+ * License: GNU GPL version 3 or later. */
 /*
  * WEB WARP (IN 3D) - the Vectrex system routines Web Warp calls, rewritten in C
  *

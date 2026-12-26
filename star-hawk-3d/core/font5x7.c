@@ -1,5 +1,5 @@
 /* STAR HAWK (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
- * Licence : GNU GPL version 3 ou ulterieure. */
+ * License: GNU GPL version 3 or later. */
 /*
  * WEB WARP (IN 3D) - a 5x7 dot font of its own (not the console's).
  * One byte per pixel row, bit 7 = leftmost column; columns 5-7 are the gap

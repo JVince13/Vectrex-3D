@@ -1,5 +1,5 @@
 /* STAR HAWK (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
- * Licence : GNU GPL version 3 ou ulterieure. */
+ * License: GNU GPL version 3 or later. */
 /*
  * The two 3D Imager wheels HYPERCHASE (IN 3D) knows.
  *

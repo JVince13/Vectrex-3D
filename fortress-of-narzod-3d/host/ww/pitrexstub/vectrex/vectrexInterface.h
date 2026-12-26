@@ -1,5 +1,5 @@
 /* FORTRESS OF NARZOD (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
- * Licence : GNU GPL version 3 ou ulterieure. */
+ * License: GNU GPL version 3 or later. */
 /* host only: stand-in for the PiTrex SDK header, for the simulator. */
 /* Host stub of Malban's vectrexInterface for the PiTrex layer simulation.
    Only what platform/pitrex/main.c uses; timing modelled in wwsim.c. */

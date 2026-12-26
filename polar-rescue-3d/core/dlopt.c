@@ -1,5 +1,5 @@
 /* POLAR RESCUE (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince)
- * Licence : GNU GPL version 3 ou ulterieure. */
+ * License: GNU GPL version 3 or later. */
 /*
  * WEB WARP (IN 3D) - display list optimiser ("draw faster, game at normal speed")
  *

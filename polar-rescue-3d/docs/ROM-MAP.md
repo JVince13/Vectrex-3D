@@ -1,4 +1,4 @@
-<!-- POLAR RESCUE (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince) ; GNU GPL v3 ou ulterieure. -->
+<!-- POLAR RESCUE (IN 3D) - Copyright (C) 2026 Jerome V. (J.Vince); GNU GPL v3 or later. -->
 # Polar Rescue (1983, GCE) — what the port relies on
 
 Cartridge image: 8192 bytes, two versions known. The image is never modified:

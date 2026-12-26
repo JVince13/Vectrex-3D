@@ -4,7 +4,7 @@
 
 *Lisez-moi en français : [LISEZMOI.md](LISEZMOI.md)*
 
-> Version 0.9.3 · free, non-commercial · GPL v3 · provided as is, without warranty (see [Disclaimer](#disclaimer))
+> Version 0.9.4 · free, non-commercial · GPL v3 · provided as is, without warranty (see [Disclaimer](#disclaimer))
 
 ## What it is
 
@@ -28,8 +28,8 @@ The game itself is unchanged: same levels, same controls, same sound.
   (the one with the PiTrex menu, folder `piZero2/`).
 - **Your own image of the *Fortress of Narzod* cartridge.** It is **not
   provided**: you must own the game.
-- The Vectrex system ROM is read from Malban's emulator already on the SD card;
-  nothing else to add.
+- The Vectrex system ROM: nothing to add. It is read from Malban's
+  emulator, already on the SD card.
 
 ## Installation
 
@@ -101,7 +101,7 @@ on the SD card: it lists the files that were read and why they were rejected.
 | buttons **1 + 2** | nothing (the menu stays open) |
 
 The paused picture shows each change immediately. Settings are saved in
-`nz3d.ini` on the SD card.
+`nz3d.ini` on the SD card .
 
 ## The 3D settings
 
@@ -180,7 +180,8 @@ written.
   all the tests on the console, every decision.
 - **Malban**: the PiTrex bare-metal SDK, the text routine, the emulator whose
   system ROM is used, and many examples.
-- **OmberTech**: the PiTrex hardware.
+- **Graham Toal** and **Kevin Koster** (**OmberTech**): the PiTrex, from the idea
+  to the board.
 - **Valavan Manohararajah**: *vecx*, the Vectrex emulator at the heart of this
   program.
 - **Fred Taft**: the disassembly of *Narrow Escape*, which explains how the
@@ -192,6 +193,7 @@ written.
   (ARM compiler).
 - The same author's earlier PiTrex 3D projects (*Star Ship (in 3D)*,
   *Pole Position (in 3D)*), from which the convergence comes.
+- **James Watt** and **Jon Day**: their experiments with the 3D Imager.
 - Everyone in the Vectrex community who keeps this machine alive.
 
 ## Rights
